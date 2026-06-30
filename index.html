@@ -502,6 +502,24 @@
     }
     .ht-foot strong { color: var(--text); font-weight: 600; }
 
+    /* Temimah division figure */
+    .ht-figure {
+      margin: 34px 0 10px;
+      max-width: 760px;
+      border-radius: 20px;
+      overflow: hidden;
+      border: 1px solid rgba(212,168,48,0.25);
+      box-shadow: 0 30px 80px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.03);
+    }
+    .ht-figure img { display: block; width: 100%; height: auto; }
+    .ht-figure figcaption {
+      font-size: 0.72rem; color: var(--muted);
+      letter-spacing: 0.04em; text-align: center;
+      padding: 11px 14px;
+      background: rgba(255,255,255,0.02);
+      border-top: 1px solid var(--border);
+    }
+
     /* ── RESPONSIVE ── */
     @media (max-width: 900px) {
       nav { padding: 16px 24px; }
@@ -684,6 +702,11 @@
       <strong>Temimah</strong> imprint — named for the Psalm that calls the Torah of the LORD
       <em>temimah</em>: whole, sound, complete.
     </p>
+
+    <figure class="ht-figure">
+      <img src="holytexts/temima.png" alt="Temimah — preserving the unbroken chains of Scripture" loading="lazy">
+      <figcaption>Temimah · Preserving the unbroken chains of Scripture — letter by letter, yod by stroke.</figcaption>
+    </figure>
 
     <p class="ht-body">
       We work at one of the most sensitive seams in religious publishing: faithfully
