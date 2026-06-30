@@ -1,0 +1,762 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tiqqunei Sopherim · 말라기 1:13 — Temimah</title>
+<meta name="description" content="티쿠네이 소페림(서기관들의 티쿤·완곡 교정) 연구 — 말라기 1:13. 마소라 본문과 원형 재구성, 랍비 증언, 고대 역본. Temimah, a Holy Texts studio of Yerim Works." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:        #0b0f1a;
+    --ink-soft:   #141a2b;
+    --gold:       #c8a24a;
+    --gold-soft:  #e3c97f;
+    --gold-deep:  #8a6d2a;
+    --violet:     #4b3b6b;
+    --parchment:  #faf7f0;
+    --card:       #ffffff;
+    --line:       #e7e0d2;
+    --text:       #20242e;
+    --text-soft:  #5a6072;
+    --he-serif:   'Frank Ruhl Libre', 'Times New Roman', serif;
+    --en-serif:   'EB Garamond', Georgia, serif;
+    --ko-serif:   'Noto Serif KR', serif;
+    --pro:        #1f7a4d;
+    --tikkun:     #b07a16;
+    --none:       #8b8f9a;
+    --ketiv:      #b23b3b;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--parchment);
+    color: var(--text);
+    font-family: var(--ko-serif);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== Top brand bar ===== */
+  .topbar {
+    background: var(--ink);
+    color: #d9dce6;
+    font-size: .8rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    padding: .6rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(200,162,74,.25);
+  }
+  .topbar .he { font-family: var(--he-serif); font-size: 1.05rem; letter-spacing: 0; color: var(--gold-soft); }
+  .topbar a { color: var(--gold-soft); text-decoration: none; }
+
+  /* ===== Hero ===== */
+  .hero {
+    background:
+      radial-gradient(120% 140% at 50% -20%, rgba(75,59,107,.55), transparent 60%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color: #f3efe4;
+    text-align: center;
+    padding: 4.5rem 1.5rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .hero .eyebrow {
+    font-family: var(--en-serif);
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    font-size: .82rem;
+    color: var(--gold-soft);
+    margin-bottom: 1.4rem;
+  }
+  .hero h1 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    margin: 0 0 .4rem;
+    letter-spacing: .01em;
+  }
+  .hero .he-verse {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+    font-weight: 500;
+    color: #fff;
+    margin: 1.6rem auto .6rem;
+    max-width: 30ch;
+    line-height: 1.6;
+  }
+  .hero .ref {
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #c6cbd9;
+    font-size: 1.05rem;
+  }
+  .hero .ref a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid rgba(227,201,127,.4); }
+  .hero .motto {
+    margin-top: 2.2rem;
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #aeb4c4;
+    font-size: 1rem;
+  }
+  .hero .motto .he { font-family: var(--he-serif); font-style: normal; color: var(--gold-soft); }
+
+  /* ===== Layout ===== */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  section { margin-bottom: 4rem; }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: .7rem;
+    margin-bottom: 1.8rem;
+  }
+  .sec-head h2 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--ink);
+  }
+  .sec-head .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    color: var(--gold-deep);
+    font-size: 1.4rem;
+  }
+  .sec-head .num {
+    font-family: var(--en-serif);
+    color: var(--gold);
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .lead {
+    font-size: 1.05rem;
+    color: var(--text-soft);
+    max-width: 70ch;
+    margin: 0 0 1.5rem;
+  }
+
+  /* ===== Verse card ===== */
+  .verse-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 10px 30px -22px rgba(11,15,26,.4);
+    margin-bottom: 1.5rem;
+  }
+  .verse-card .label {
+    font-family: var(--en-serif);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    font-size: .75rem;
+    color: var(--gold-deep);
+    margin-bottom: .6rem;
+  }
+  .verse-card .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--ink);
+  }
+  .verse-card .keys {
+    margin-top: 1rem;
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.05rem;
+    color: var(--text-soft);
+  }
+  .verse-card .keys .lbl { font-family: var(--ko-serif); color: var(--gold-deep); font-size: .8rem; letter-spacing:.1em; direction:ltr; display:inline-block; margin-bottom:.2rem;}
+
+  /* ===== Tables ===== */
+  .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 760px; }
+  thead th {
+    background: var(--ink);
+    color: var(--gold-soft);
+    font-family: var(--en-serif);
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-align: left;
+    padding: .85rem 1rem;
+    position: sticky; top: 0;
+  }
+  tbody td {
+    padding: .9rem 1rem;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: #fcfaf4; }
+  td.he { font-family: var(--he-serif); direction: rtl; text-align: right; font-size: 1.05rem; line-height: 1.7; }
+  td.he b { color: var(--ketiv); }
+  td.auth { font-family: var(--en-serif); font-weight: 600; white-space: nowrap; }
+  td.auth a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+  td.auth a:hover { color: var(--gold-deep); }
+  td.auth .ext { color: var(--gold); font-size: .8em; }
+  td.muted, .muted { color: var(--none); font-style: italic; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--en-serif);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: .18rem .6rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .b-tikkun { background: rgba(176,122,22,.12); color: var(--tikkun); border: 1px solid rgba(176,122,22,.3); }
+  .b-none   { background: rgba(139,143,154,.12);color: var(--none);   border: 1px solid rgba(139,143,154,.3); }
+  .b-ketiv  { background: rgba(178,59,59,.1);   color: var(--ketiv);  border: 1px solid rgba(178,59,59,.3); }
+  .b-qere   { background: rgba(31,122,77,.1);   color: var(--pro);    border: 1px solid rgba(31,122,77,.3); }
+  .b-acad   { background: rgba(75,59,107,.1);   color: var(--violet); border: 1px solid rgba(75,59,107,.3); }
+
+  /* verdict dots for versions */
+  .dot { font-size: .9em; }
+
+  /* ===== Callout ===== */
+  .callout {
+    background: linear-gradient(180deg, #fff 0%, #fcf8ee 100%);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 1.4rem 1.6rem;
+    margin: 1.5rem 0;
+  }
+  .callout .he { font-family: var(--he-serif); direction: rtl; color: var(--ink); }
+
+  /* ===== Series index ===== */
+  .idx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .8rem; margin-top: 1.2rem; }
+  .idx-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; background: #fff; transition: .18s ease; position: relative; }
+  a.idx-card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(176,122,22,.12); transform: translateY(-2px); }
+  .idx-card .idx-num { font-family: var(--en-serif); font-size: .72rem; color: var(--gold-deep); letter-spacing: .1em; }
+  .idx-card .idx-ref { font-family: var(--ko-serif); color: var(--ink); font-weight: 600; margin: .15rem 0 .1rem; }
+  .idx-card .idx-he { font-family: var(--he-serif); direction: rtl; color: var(--text-soft); font-size: .95rem; }
+  .idx-card.current { border-color: var(--gold); background: #fcf8ee; }
+  .idx-card.locked { background: #faf8f2; opacity: .72; cursor: default; }
+  .idx-card.locked .idx-ref { color: var(--none); font-weight: 500; }
+  .idx-tag { font-family: var(--en-serif); font-size: .6rem; text-transform: uppercase; letter-spacing: .1em; border-radius: 999px; padding: .12rem .45rem; position: absolute; top: .7rem; right: .7rem; }
+  .idx-tag.now  { color: var(--gold-deep); border: 1px solid rgba(176,122,22,.35); background: rgba(176,122,22,.1); }
+  .idx-tag.soon { color: var(--none); border: 1px solid rgba(139,143,154,.3); }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--ink);
+    color: #aeb4c4;
+    padding: 3rem 1.5rem 2.4rem;
+    font-size: .9rem;
+  }
+  footer .inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  footer h4 { font-family: var(--en-serif); color: var(--gold-soft); letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin: 0 0 .9rem; }
+  footer a { color: #c6cbd9; text-decoration: none; display: block; margin-bottom: .35rem; }
+  footer a:hover { color: var(--gold-soft); }
+  footer .brand-he { font-family: var(--he-serif); color: var(--gold-soft); font-size: 1.3rem; }
+  footer .legal { max-width: 1180px; margin: 2.2rem auto 0; padding-top: 1.4rem; border-top: 1px solid rgba(200,162,74,.2); font-size: .8rem; color: #7e8499; line-height: 1.7; }
+  footer .legal a { display: inline; color: var(--gold-soft); }
+
+  @media (max-width: 760px) {
+    footer .inner { grid-template-columns: 1fr; }
+    .verse-card { padding: 1.5rem; }
+  }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Temimah · Holy Texts Studio</span>
+  <span class="he">תְּמִימָה</span>
+  <span><a href="https://yerimworks.com/#holy-texts">Yerim Works ↗</a></span>
+</div>
+
+<header class="hero">
+  <div class="eyebrow">Tiqqunei Sopherim · 서기관들의 티쿤 · 13</div>
+  <h1>The Scribes&rsquo; Emendations</h1>
+  <div class="he-verse">וְהִפַּחְתֶּם אוֹתוֹ</div>
+  <div class="ref">Malachi 1:13 ·
+    <a href="https://www.sefaria.org/Malachi.1.13" target="_blank" rel="noopener">말라기 1:13 원문 보기 ↗</a>
+  </div>
+  <div class="motto">
+    &ldquo;letter by letter, yod by stroke&rdquo; —
+    <span class="he">תּוֹרַת יְהוָה תְּמִימָה</span> · Psalm 19:8
+  </div>
+</header>
+
+<main>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>이 본문은 무엇인가</h2>
+      <span class="he">תִּקּוּן סוֹפְרִים</span>
+    </div>
+    <p class="lead">
+      <strong>티쿤 소페림(Tiqqun Soferim, 서기관들의 티쿤)</strong> 18선의 <em>전통 순서 열셋째</em> 자리입니다(본 시리즈 13 · 논쟁 항목).
+      말라기는 제사장들의 타락을 책망하며, 그들이 흠 있는 제물(눈먼·저는·병든 짐승)을 바치면서도
+      여호와의 상(<span style="font-family:var(--he-serif)">שֻׁלְחַן ה׳</span>)을 업신여긴다고 고발합니다.
+      13절에서 제사장들은 제단 봉사를 두고 &ldquo;보라, 이 얼마나 성가신 일인가&rdquo;(<span style="font-family:var(--he-serif)">הִנֵּה מַתְּלָאָה</span>)라며,
+      마소라 본문 그대로라면 &ldquo;<strong>그것을</strong> 향해 콧방귀를 뀌었다(<span style="font-family:var(--he-serif)">וְהִפַּחְתֶּם אוֹתוֹ</span>)&rdquo;고 적혀 있습니다.
+      그러나 전통은 본래 표현이 &ldquo;<strong>나를</strong>(곧 하나님을) 향해 콧방귀를 뀌었다(<span style="font-family:var(--he-serif)">אוֹתִי</span>)&rdquo;였고,
+      그 멸시가 하나님께 직접 향한다는 사실이 무엄해 보여 서기관들이 한 글자(<span style="font-family:var(--he-serif)">י→ו</span>)만 바꾸어 &lsquo;그것을&rsquo;로 완곡하게 고쳐 적었다고 증언합니다.
+    </p>
+
+    <div class="verse-card">
+      <div class="label">Masoretic Text (MT)</div>
+      <div class="he">וַאֲמַרְתֶּם הִנֵּה מַתְּלָאָה וְהִפַּחְתֶּם אוֹתוֹ אָמַר ה׳ צְבָאוֹת׃</div>
+      <div class="keys">
+        <span class="lbl">검색키 (search keys)</span><br />
+        הפחתם אותו · הפחתם אותי · מתלאה · אותו · אותי
+      </div>
+    </div>
+
+    <div class="callout">
+      <div style="margin-bottom:.55rem"><strong>용어 노트 — &lsquo;티쿤(תיקון, tiqqun)&rsquo;의 이중 의미</strong></div>
+      <p style="margin:0;color:var(--text-soft);font-size:.97rem;line-height:1.85">
+        티쿤은 어근 <span class="he">ת־ק־ן</span>(&lsquo;바로 세우다·고치다&rsquo;)에서 온 말로, 흔히 &lsquo;회복&rsquo;으로 옮기지만
+        이 문맥에서는 두 방향이 한 단어에 겹쳐 있어 그대로 &lsquo;회복&rsquo;이라 번역하면 정반대로 오해됩니다.
+        <br />① <strong>행위로서의 티쿤</strong> — 서기관들이 무엄해 보이는 표현을 경외심에서 <em>완곡하게 고쳐 적은</em> 그 손길(예: &ldquo;이것은 <span class="he">תיקון סופרים</span>이다&rdquo;).
+        <br />② <strong>원형으로서의 티쿤</strong> — 그 고침을 <em>되돌려야 할 본래의 올바른 본문</em>(예: <span class="he">כְּתִיקּוּנָם</span> &ldquo;그 티쿤대로&rdquo;).
+        <br />그래서 본 페이지는 tikkun을 &lsquo;회복&rsquo;·&lsquo;수정&rsquo; 한쪽으로 못박지 않고 <strong>&lsquo;티쿤&rsquo;</strong>으로 음역합니다.
+        Temimah의 일은, 전통이 스스로 가리켰던 그 &lsquo;티쿤(원형)&rsquo;을 다시 본문으로 회복하는 것입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN EVIDENCE TABLE -->
+  <section id="witnesses">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>증언 모음 — 랍비 문헌</h2>
+      <span class="he">עֵדֻיּוֹת</span>
+    </div>
+    <p class="lead">
+      각 권위자 이름·좌표를 클릭하면 Sefaria의 해당 원문으로 연결됩니다. 분류는 두 가지입니다 —
+      <span class="badge b-tikkun">TIKKUN</span> 서기관들의 티쿤(tiqqun soferim, 완곡 교정)을 인정·증언함 ·
+      <span class="badge b-none">NO MENTION</span> 해당 자료에는 본 절을 서기관 티쿤으로 다룬 직접 언급이 없음.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>권위자</th>
+            <th>분류</th>
+            <th>발췌 (히브리어)</th>
+            <th>한국어 번역</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Rashi_on_Malachi.1.13" target="_blank" rel="noopener">Rashi<span class="ext"> ↗</span></a><br /><span class="muted" style="font-size:.8em">(명시 거명)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he"><b>וְהִפַּחְתֶּם אוֹתוֹ.</b> זוֹ אַחַת מִשְּׁמוֹנֶה עֶשְׂרֵה תֵּבוֹת שֶׁל תִּקּוּן סוֹפְרִים. הִפַּחְתֶּם אוֹתוֹ — אוֹתִי נִכְתַּב, אֶלָּא שֶׁכִּנָּה הַכָּתוּב וּכְתָבוֹ אוֹתוֹ. אוֹתִי — וְאֶת שֻׁלְחָנִי.</td>
+            <td>&ldquo;그리고 너희가 그것을 향해 콧방귀를 뀌었다&rdquo; &mdash; <strong>이것은 서기관들의 티쿤(tiqqun soferim) 열여덟 단어 가운데 하나다.</strong> &lsquo;그것을(<span class="he">אוֹתוֹ</span>)&rsquo;은 본래 &lsquo;<strong>나를</strong>(<span class="he">אוֹתִי</span>)&rsquo;이라 기록되어야 했으나, 성경이 완곡하게 바꾸어 &lsquo;그것을&rsquo;로 적었다. &lsquo;나를&rsquo;은 곧 &lsquo;나의 상(<span class="he">שֻׁלְחָנִי</span>)&rsquo;을 가리킨다. <span class="muted">(라시가 본 절을 18선의 하나로 직접 거명 &mdash; 합 1:12·욥 7:20에 이은 세 번째 라시 명시 자리)</span></td>
+          </tr>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Midrash_Tanchuma,_Beshalach.15.1" target="_blank" rel="noopener">Tanchuma<span class="ext"> ↗</span></a><br /><span class="muted" style="font-size:.8em">(18-list anchor)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">&hellip; שֶׁהוּא תִּקּוּן סוֹפְרִים אַנְשֵׁי כְּנֶסֶת הַגְּדוֹלָה. כַּיּוֹצֵא בּוֹ: וַאֲמַרְתֶּם הִנֵּה מַתְּלָאָה וְהִפַּחְתֶּם אוֹתוֹ <small>(מלאכי א, יג)</small>, אֶלָּא שֶׁכִּנָּהוּ הַכָּתוּב.</td>
+            <td>본 절을 &lsquo;큰 회의 사람들(<span class="he">אַנְשֵׁי כְּנֶסֶת הַגְּדוֹלָה</span>)의 서기관 티쿤&rsquo; 목록의 한 사례로 든다. &ldquo;너희가 말하기를 &lsquo;보라, 이 얼마나 성가신가&rsquo; 하며 그것을 향해 콧방귀를 뀌었다(말 1:13)&rdquo; &mdash; 그러나 성경이 그 표현을 완곡하게 바꾸어 적었다고 명시한다.</td>
+          </tr>
+          <tr>
+            <td class="auth">Mekhilta DeRabbi Yishmael<br /><span class="muted" style="font-size:.8em">(Tractate Shirah 5)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">אַתְּ אוֹמֵר: <small>(מלאכי א,יג)</small> &ldquo;וַאֲמַרְתֶּם הִנֵּה מַתְּלָאָה וְהִפַּחְתֶּם אוֹתוֹ&rdquo;, אֶלָּא שֶׁכִּנָּה הַכָּתוּב.</td>
+            <td>&ldquo;너희가 말하기를 &lsquo;보라, 이 얼마나 성가신가&rsquo; 하며 그것을 향해 콧방귀를 뀌었다&rdquo;(말 1:13) &mdash; 다만 성경이 완곡하게 바꾸어 적었을 뿐이다. 사무엘상 3:13 등 같은 어법의 예와 나란히 다룬다.</td>
+          </tr>
+          <tr>
+            <td class="auth">Aaron ben Asher<br /><span class="muted" style="font-size:.8em">(Diqduqei §57 · Baer&ndash;Strack 1879, p.44)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">וְהִפַּחְתֶּם אוֹתוֹ — אוֹתִי הָיָה, אֶלָּא שֶׁכִּנָּה הַכָּתוּב׃</td>
+            <td>§57이 18선을 절별로 열거하며 본 절을 든다: &ldquo;&lsquo;그것을(<span class="he">אוֹתוֹ</span>)&rsquo;은 본래 &lsquo;<strong>나를</strong>(<span class="he">אוֹתִי</span>)&rsquo;였으나, 성경이 완곡히 바꾸어 적었다.&rdquo; <span class="muted">(§57은 18수를 채우려 말 1:13을 1:12 <span class="he">מְחַלְלִים אוֹתוֹ</span>와 함께 <strong>두 번 계수</strong>한다 &mdash; 아래 §03 참조)</span></td>
+          </tr>
+          <tr>
+            <td class="auth">Sifrei Bamidbar<br /><span class="muted" style="font-size:.8em">(§84:3 anchor)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">시프레이 바미드바르 §84:3의 18선 anchor 본문은 본 절(말라기)을 명시 인용하지 않는다.</td>
+          </tr>
+          <tr>
+            <td class="auth">Tanchuma Buber<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">이 자료에는 본 절을 직접 다룬 단락이 발견되지 않음.</td>
+          </tr>
+          <tr>
+            <td class="auth">Mekhilta DeRabbi Shimon b. Yochai<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">이 자료에는 본 절을 직접 다룬 단락이 발견되지 않음.</td>
+          </tr>
+          <tr>
+            <td class="auth">Sifrei Devarim<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">본 절은 이 자료(신명기 미드라쉬)의 범위 밖.</td>
+          </tr>
+          <tr>
+            <td class="auth">Midrash haGadol<br /><span class="muted" style="font-size:.8em">(Schechter, 1902)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">Schechter 1902 판은 창세기까지만 PD이며, 본 절(말라기)은 책 범위 밖.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- QERE RECONSTRUCTION -->
+  <section id="reconstruction">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>원형 재구성 — 증언과 근거</h2>
+      <span class="he">שִׁחְזוּר</span>
+    </div>
+    <div class="callout">
+      <div style="margin-bottom:.6rem"><strong>후보 원형</strong></div>
+      <div class="he" style="font-size:1.5rem; margin-bottom:.4rem">וַאֲמַרְתֶּם הִנֵּה מַתְּלָאָה וְהִפַּחְתֶּם אוֹתִי</div>
+      <div style="color:var(--text-soft)">&ldquo;너희가 말하기를 &lsquo;보라, 이 얼마나 성가신가&rsquo; 하며 <strong>나를</strong>(곧 나의 상을) 향해 콧방귀를 뀌었다&rdquo;</div>
+      <hr style="border:none;border-top:1px solid var(--line);margin:1rem 0" />
+      <div style="font-size:.95rem;color:var(--text-soft);line-height:1.9">
+
+        <strong>티쿤 증언(TIKKUN)</strong> Rashi · Ben Asher · Mekhilta · Tanḥuma &mdash; 모두 한 자음의 교체(<span class="he">אוֹתִי→אוֹתוֹ</span>, 곧 <span class="he">י→ו</span>)를 지목한다.<br />
+        <strong>라시의 명시(강점)</strong> 라시는 본 절을 &lsquo;<span class="he">שְׁמוֹנֶה עֶשְׂרֵה תֵּבוֹת שֶׁל תִּקּוּן סוֹפְרִים</span>(서기관 티쿤 열여덟 단어)&rsquo;의 하나로 <strong>직접 거명</strong>한다. 시리즈 전체에서 라시가 &lsquo;티쿤 소페림&rsquo;을 콕 집어 부르는 자리는 합 1:12·욥 7:20과 더불어 <strong>세 곳뿐</strong>이며, 본 절이 그 하나다.<br />
+        <strong>내적 정합</strong> 바로 앞 12절은 &lsquo;<span class="he">וְאַתֶּם מְחַלְלִים אוֹתוֹ &hellip; שֻׁלְחַן אֲדֹנָי מְגֹאָל הוּא</span>(너희가 그것을 더럽히며 &hellip; 주의 상이 더럽혀졌다)&rsquo;로, 멸시의 대상이 <strong>여호와의 상</strong>임을 분명히 한다. 라시가 원형 &lsquo;나를(<span class="he">אוֹתִי</span>)&rsquo;을 곧 &lsquo;나의 상(<span class="he">שֻׁלְחָנִי</span>)&rsquo;으로 풀이하는 것이 이 12절과 곧장 맞물린다.<br />
+        <strong>단일 자음</strong> 변화는 모음 부호가 아니라 <em>자음 한 글자</em>(<span class="he">י↔ו</span>)다. 형태상으로는 가장 단순하고 깔끔한 교체에 속한다.
+      </div>
+    </div>
+
+    <div class="callout" style="border-left-color:var(--violet)">
+      <div style="margin-bottom:.6rem">
+        <span class="badge b-acad">정직한 한계 · 왜 본문 회복에 신중한가</span>
+      </div>
+      <div style="font-size:.95rem;color:var(--text-soft);line-height:1.9">
+        본 절은 &lsquo;유력 11선&rsquo;이 아니라 <strong>논쟁 항목</strong>에 둡니다. 라비 증언(특히 라시 명시)은 강하지만, 본문비평적 회복에는 세 가지 제동이 있습니다.<br />
+        <strong>① 역본의 침묵</strong> 바로 앞 민 12:12에서는 세 타르굼이 한목소리로 원형을 지지했으나, 여기서는 <strong>타르굼 요나단과 LXX가 모두 마소라(<span class="he">אוֹתוֹ</span>)를 따른다</strong>(아래 §04). 원형 <span class="he">אוֹתִי</span>을 보존한 고대 역본 증언이 <strong>하나도 없다</strong> &mdash; 회복의 외적 사본·역본 근거가 비어 있다.<br />
+        <strong>② 벤 아셰르의 중복 계수</strong> §57은 18이라는 수를 채우기 위해 말라기 1장에서 두 자리(1:12 <span class="he">מְחַלְלִים אוֹתוֹ</span>, 1:13 <span class="he">הִפַּחְתֶּם אוֹתוֹ</span>)를 <strong>각각 한 항목으로 센다</strong>. &lsquo;18&rsquo;이라는 목록의 경계가 전승마다 흔들렸음을 보여 주는 신호다.<br />
+        <strong>③ 자체로 정합적인 MT</strong> &lsquo;그것을(<span class="he">אוֹתוֹ</span>)&rsquo;을 &lsquo;제단·제물&rsquo;을 가리키는 것으로 읽으면 본문은 그 자체로 매끄럽다(&ldquo;그 봉사를 향해 콧방귀를 뀌었다&rdquo;). 곧 원형 독법은 <em>본문비평적 필연</em>이 아니라 &lsquo;멸시가 결국 하나님께 향한다&rsquo;는 <em>신학적 추론</em>에 더 기댄다.<br />
+        <strong>요컨대</strong> 우리는 전통이 한결같이 가리키는 <span class="he">אוֹתִי</span>을 <strong>유력한 원형 후보</strong>로 기록하되, 역본 증언의 부재와 목록 자체의 가변성 때문에 본 절을 &lsquo;본문으로 곧장 회복&rsquo;하기보다 <strong>논쟁 항목으로 정직하게 남겨</strong> 둡니다.
+      </div>
+    </div>
+  </section>
+
+  <!-- ANCIENT VERSIONS -->
+  <section id="versions">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>고대 역본 증언</h2>
+      <span class="he">תַּרְגּוּמִים</span>
+    </div>
+    <p class="lead">각 행은 실제 역본 본문의 <em>verbatim 부분 문자열 매칭</em>으로 판정했습니다. 말라기는 예언서이므로 토라 전용 타르굼(옹켈로스·위요나단·예루살렘)이 아니라 <strong>타르굼 요나단</strong>이 적용됩니다.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>역본</th>
+            <th>판정</th>
+            <th>핵심 근거 · 본문</th>
+            <th>한국어 번역</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Targum_Jonathan_on_Malachi.1.13" target="_blank" rel="noopener">Targum Jonathan<span class="ext"> ↗</span></a></td>
+            <td><span class="badge b-ketiv"><span class="dot">🔴</span> MT(ketiv)</span></td>
+            <td class="he">&hellip; הָא דְאַיְתֵינָא מִלֵאוּתָנָא וְשַׁנֵיקְתּוּן יָתֵיהּ אֲמַר יְיָ צְבָאוֹת &hellip;</td>
+            <td>&ldquo;&hellip; 너희가 &lsquo;이것은 우리 수고로 가져온 것&rsquo;이라 하며 <strong>그것을(<span class="he">יָתֵיהּ</span>, 3인칭 단수)</strong> 향해 코웃음 쳤다 &hellip;&rdquo; <span class="muted">(아람어 &lsquo;그것을&rsquo; = MT ketiv <span class="he">אוֹתוֹ</span> 보존. 원형 <span class="he">אוֹתִי</span>을 지지하지 않음)</span></td>
+          </tr>
+          <tr>
+            <td class="auth">Septuagint (LXX)<br /><span class="muted" style="font-size:.8em">(Brenton, 1851)</span></td>
+            <td><span class="badge b-ketiv"><span class="dot">🔴</span> MT(ketiv)</span></td>
+            <td style="font-family:var(--en-serif);font-size:1.05rem">&hellip; καὶ ἐξεφύσησα αὐτὰ, λέγει Κύριος παντοκράτωρ &hellip;</td>
+            <td>&ldquo;&hellip; 내가 <strong>그것들을(<span style="font-family:var(--en-serif)">αὐτὰ</span>, 중성 복수=제물들)</strong> 불어 날려 버렸다 &hellip;&rdquo; &mdash; 3인칭 대상(제물)을 가리키며 MT <span class="he">אוֹתוֹ</span> 계열을 따른다. 원형 <span class="he">אוֹתִי</span>(나를)을 가리키는 1인칭 목적 표지가 없다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:1rem;font-size:.9rem">
+      <strong>관찰</strong> &mdash; 본 절은 시리즈에서 <strong>역본 증언이 원형을 전혀 받쳐 주지 않는</strong> 자리입니다. 타르굼 요나단은 &lsquo;그것을(<span class="he">יָתֵיהּ</span>)&rsquo;로,
+      LXX는 &lsquo;그것들을(<span style="font-family:var(--en-serif)">αὐτὰ</span>)&rsquo;로 옮겨 둘 다 마소라의 3인칭을 따릅니다. 곧 원형 <span class="he">אוֹתִי</span>의 근거는
+      <strong>오롯이 랍비·마소라 전승</strong>에 있으며, 번역 전통은 이미 완곡된 <span class="he">אוֹתוֹ</span>를 전제로 자리 잡았습니다. 이 역본의 침묵이 본 절을 &lsquo;논쟁 항목&rsquo;에 두는 가장 큰 이유입니다.
+    </p>
+  </section>
+
+  <!-- MODERN CRITICAL SCHOLARSHIP -->
+  <section id="scholarship">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>근현대 본문비평 — 유대·기독교 학계</h2>
+      <span class="he">בִּקֹּרֶת הַנֻּסַּח</span>
+    </div>
+    <p class="lead">
+      이 자리는 새로 발견된 것이 아닙니다. 1,800년 랍비 전승(메킬타·탄후마 → 라시)에서
+      <strong>19세기 기독교 비평학(긴즈버그·맥클린톡)</strong>을 거쳐 <strong>20세기 단행본(매카시)</strong>에 이르기까지,
+      유대·기독교 학계가 공히 다뤄 온 마소라 본문비평의 정식 항목입니다. 다만 본문 무오를 강조하는 대중
+      경건 주석서가 이 주제를 회피·축소해 온 탓에 &ldquo;없는 것처럼&rdquo; 보일 뿐입니다.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>학자 · 저작</th>
+            <th>진영</th>
+            <th>발췌 · 요지</th>
+            <th>한국어</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth">C. D. Ginsburg<br /><span class="muted" style="font-size:.8em">Introduction to the Massoretico-Critical Edition (London, 1897)</span></td>
+            <td><span class="badge b-acad">기독교 비평</span></td>
+            <td>마소라 자료를 집대성해 서기관 티쿤 18선을 표로 정리하고, 본 절의 원형을 <span class="he">אוֹתִי</span>(나를)로 등재하며, 멸시가 본디 하나님께 향했음을 적시한다.</td>
+            <td>개종한 유대인 출신의 마소라 학자. 그의 비평본은 오늘날까지 티쿤 연구의 표준 출발점이다.</td>
+          </tr>
+          <tr>
+            <td class="auth">McClintock &amp; Strong<br /><span class="muted" style="font-size:.8em">Cyclopaedia, s.v. &ldquo;Tikkun Sopherim&rdquo;</span></td>
+            <td><span class="badge b-acad">기독교 백과</span></td>
+            <td>티쿤 소페림 18선을 항목별로 정리하며 본 절을 포함한다: 본래 &lsquo;나를(<span class="he">אוֹתִי</span>) 향해 콧방귀를 뀌었다&rsquo;가, 멸시를 하나님께 직접 돌리는 것이 온당치 않게 여겨져 &lsquo;그것을(<span class="he">אוֹתוֹ</span>)&rsquo;로 고쳐졌다고 기술한다.</td>
+            <td>19세기 영어권 표준 신학 백과. 티쿤을 후대 서기관의 경건한 본문 손질로 정리한다.</td>
+          </tr>
+          <tr>
+            <td class="auth">W. Emery Barnes<br /><span class="muted" style="font-size:.8em">JTS 1 (1900) 387–414</span></td>
+            <td><span class="badge b-acad">기독교 비평</span></td>
+            <td><em>&ldquo;Ancient Corrections in the Text of the Old Testament (Tikkun Sopherim)&rdquo;</em> &mdash; 영어권 최초의 본격 비평 연구로 18선을 통람하며 본 절을 포함한다.</td>
+            <td>성공회 신학자. 티쿤을 후대 서기관의 실제 본문 교정으로 다룬다.</td>
+          </tr>
+          <tr>
+            <td class="auth">Carmel McCarthy<br /><span class="muted" style="font-size:.8em">The Tiqqune Sopherim (OBO 36; Freiburg/Göttingen, 1981)</span></td>
+            <td><span class="badge b-acad">기독교 학계</span></td>
+            <td>이 주제의 표준 단행본. 본 절을 &lsquo;반(反)신성모독적 완곡화&rsquo; 계열로 분석하되, 고대 역본이 모두 <span class="he">אוֹתוֹ</span>를 지지한다는 점에서 그 본문비평적 지위를 신중히 가늠한다.</td>
+            <td>가톨릭 성서학자. 본 절의 완곡 교정 성격과 그 외적 증거의 한계를 함께 검토한다.</td>
+          </tr>
+          <tr>
+            <td class="auth">Emanuel Tov<br /><span class="muted" style="font-size:.8em">Textual Criticism of the Hebrew Bible</span></td>
+            <td><span class="badge b-acad">현대 본문비평</span></td>
+            <td>티쿤들은 초기 사본·중세 사본에는 나타나지 않고 <em>마소라 주석 장치(아파라투스)</em>에만 보존되었다고 정리한다. 본 절처럼 역본 지지가 없는 경우 그 점이 더욱 두드러진다.</td>
+            <td>현대 본문비평의 표준 교과서. 티쿤 전승의 전달 경로를 사료비판적으로 위치 짓는다.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:1rem;font-size:.9rem">
+      <strong>요지</strong> &mdash; 본 절(<span class="he">אוֹתִי → אוֹתוֹ</span>)의 독법은 긴즈버그·맥클린톡이 이미 명문화했고,
+      매카시의 단행본이 학적으로 검토한 표준 항목입니다. 다만 <strong>고대 역본이 한결같이 <span class="he">אוֹתוֹ</span>를 따른다</strong>는 사실이
+      이 자리를 &lsquo;강한 후보이되 신중히 다룰 항목&rsquo;으로 자리매김합니다. Temimah의 몫은 새 발견이 아니라,
+      이 오래된 증언을 <strong>12절(<span class="he">שֻׁלְחַן אֲדֹנָי</span>)과의 내적 정합</strong>으로 또렷이 제시하되 그 한계를 함께 밝히는 데 있습니다.
+    </p>
+  </section>
+
+  <!-- OUR WORK -->
+  <section id="our-work">
+    <div class="callout" style="border-left-color:var(--violet)">
+      <div class="sec-head" style="border:none;margin-bottom:.9rem;padding:0">
+        <span class="num">06</span>
+        <h2 style="font-size:1.4rem">우리의 일 — 티쿤을, 티쿤으로</h2>
+        <span class="he">תִּיקּוּן הַתִּיקּוּן</span>
+      </div>
+      <p style="margin:0;color:var(--text-soft);line-height:1.9">
+        히브리어가 더는 일상의 모국어가 아니던 유랑의 오랜 세월, 서기관들은 두려움과 경외 속에서 본문을 지켜냈습니다.
+        무엄해 보이는 표현 앞에서 그들은 &lsquo;티쿤(완곡한 고침)&rsquo;을 택했고, 동시에 <em>되돌려야 할 티쿤(원형)</em>이 따로 있음을 증언으로 남겼습니다.
+        <br />Temimah는 그 증언을 이어, 그들이 스스로 가리켰던 더 이른 원형을 드러내되 &mdash; 본 절처럼 역본 증언이 비어 있는 자리는
+        <strong>정직하게 &lsquo;논쟁 항목&rsquo;으로 표시</strong>합니다. 회복하되, 회복의 근거가 어디까지인지를 함께 적는 것 &mdash; 그것이 티쿤을 티쿤하는 일입니다.
+      </p>
+    </div>
+  </section>
+
+  <!-- SERIES INDEX -->
+  <section id="series">
+    <div class="sec-head">
+      <span class="num">07</span>
+      <h2>티쿠네이 소페림 — 전체 목록</h2>
+      <span class="he">שְׁמוֹנָה עָשָׂר תִּיקּוּנִים</span>
+    </div>
+    <p class="lead">전통이 전하는 열여덟의 서기관 티쿤. 본 시리즈는 <strong>본문·역본 증거가 뚜렷한 유력 11선</strong>을 앞세우고, 사본 증거 없이 전승에만 기대는 <strong>논쟁 항목</strong>을 뒤에 둡니다.</p>
+    <h3 style="font-family:var(--en-serif);font-size:1.05rem;letter-spacing:.04em;color:var(--gold-deep);margin:.4rem 0 .9rem;font-weight:600;text-transform:uppercase">유력 11선 · 본문으로 회복</h3>
+    <div class="idx-grid">
+      <a class="idx-card" href="tiq_01_genesis_18_22.html">
+        <span class="idx-num">01</span>
+        <div class="idx-ref">창세기 18:22</div>
+        <div class="idx-he">בְּרֵאשִׁית י״ח כ״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_02_1samuel_3_13.html">
+        <span class="idx-num">02</span>
+        <div class="idx-ref">사무엘상 3:13</div>
+        <div class="idx-he">שְׁמוּאֵל א׳ ג׳ י״ג</div>
+      </a>
+      <a class="idx-card" href="tiq_03_jeremiah_2_11.html">
+        <span class="idx-num">03</span>
+        <div class="idx-ref">예레미야 2:11</div>
+        <div class="idx-he">יִרְמְיָה ב׳ י״א</div>
+      </a>
+      <a class="idx-card" href="tiq_04_ezekiel_8_17.html">
+        <span class="idx-num">04</span>
+        <div class="idx-ref">에스겔 8:17</div>
+        <div class="idx-he">יְחֶזְקֵאל ח׳ י״ז</div>
+      </a>
+      <a class="idx-card" href="tiq_05_hosea_4_7.html">
+        <span class="idx-num">05</span>
+        <div class="idx-ref">호세아 4:7</div>
+        <div class="idx-he">הוֹשֵׁעַ ד׳ ז׳</div>
+      </a>
+      <a class="idx-card" href="tiq_06_habakkuk_1_12.html">
+        <span class="idx-num">06</span>
+        <div class="idx-ref">하박국 1:12</div>
+        <div class="idx-he">חֲבַקּוּק א׳ י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_07_zechariah_2_12.html">
+        <span class="idx-num">07</span>
+        <div class="idx-ref">스가랴 2:12</div>
+        <div class="idx-he">זְכַרְיָה ב׳ י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_08_psalms_106_20.html">
+        <span class="idx-num">08</span>
+        <div class="idx-ref">시편 106:20</div>
+        <div class="idx-he">תְּהִלִּים ק״ו כ׳</div>
+      </a>
+      <a class="idx-card" href="tiq_09_job_7_20.html">
+        <span class="idx-num">09</span>
+        <div class="idx-ref">욥기 7:20</div>
+        <div class="idx-he">אִיּוֹב ז׳ כ׳</div>
+      </a>
+      <a class="idx-card" href="tiq_10_2samuel_16_12.html">
+        <span class="idx-num">10</span>
+        <div class="idx-ref">사무엘하 16:12</div>
+        <div class="idx-he">שְׁמוּאֵל ב׳ ט״ז י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_11_numbers_11_15.html">
+        <span class="idx-num">11</span>
+        <div class="idx-ref">민수기 11:15</div>
+        <div class="idx-he">בְּמִדְבַּר י״א ט״ו</div>
+      </a>
+    </div>
+    <h3 style="font-family:var(--en-serif);font-size:1.05rem;letter-spacing:.04em;color:var(--text-soft);margin:1.8rem 0 .9rem;font-weight:600;text-transform:uppercase">논쟁 목록 · 본문 미변경(전승만 증언)</h3>
+    <div class="idx-grid">
+      <a class="idx-card" href="tiq_12_numbers_12_12.html">
+        <span class="idx-num">12</span>
+        <div class="idx-ref">민수기 12:12</div>
+        <div class="idx-he">בְּמִדְבַּר י״ב י״ב</div>
+      </a>
+      <a class="idx-card current" href="#intro">
+        <span class="idx-tag now">현재</span>
+        <span class="idx-num">13</span>
+        <div class="idx-ref">말라기 1:13</div>
+        <div class="idx-he">מַלְאָכִי א׳ י״ג</div>
+      </a>
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">14</span>
+        <div class="idx-ref">욥기 32:3</div>
+        <div class="idx-he">אִיּוֹב ל״ב ג׳</div>
+      </div>
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">15</span>
+        <div class="idx-ref">예레미야애가 3:20</div>
+        <div class="idx-he">אֵיכָה ג׳ כ׳</div>
+      </div>
+      <a class="idx-card" href="tiq_16_1kings_12_16.html">
+        <span class="idx-num">16</span>
+        <div class="idx-ref">열왕기상 12:16</div>
+        <div class="idx-he">מְלָכִים א׳ י״ב ט״ז</div>
+      </a>
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">17</span>
+        <div class="idx-ref">역대하 10:16</div>
+        <div class="idx-he">דִבְּרֵי הַיָּמִים ב׳ י׳ ט״ז</div>
+      </div>
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">18</span>
+        <div class="idx-ref">민수기 21:5</div>
+        <div class="idx-he">בְּמִדְבַּר כ״א ה׳</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- VARIANTS PLACEHOLDER -->
+  <section id="variants">
+    <div class="sec-head">
+      <span class="num">08</span>
+      <h2>18선 밖의 본문 변이</h2>
+      <span class="he">חִילּוּפֵי נֻסְחָאוֹת</span>
+    </div>
+    <p class="lead">서기관 티쿤 18선에 들지 않으나 자음·모음 차원에서 검토가 필요한 본문들. (목록 준비 중)</p>
+    <div class="idx-grid">
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">자음 오류</span>
+        <div class="idx-ref">— 사례 추가 예정 —</div>
+      </div>
+      <div class="idx-card locked">
+        <span class="idx-tag soon">준비 중</span>
+        <span class="idx-num">모음 오류</span>
+        <div class="idx-ref">— 사례 추가 예정 —</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="inner">
+    <div>
+      <h4>Temimah <span class="brand-he">תְּמִימָה</span></h4>
+      <p style="margin:.2rem 0 1rem;color:#9aa0b2">
+        A Holy Texts studio of Yerim Works Inc., Software Division.<br />
+        Toward the whole text — letter by letter, yod by stroke.
+      </p>
+    </div>
+    <div>
+      <h4>Sources</h4>
+      <a href="https://www.sefaria.org/Malachi.1.13" target="_blank" rel="noopener">Sefaria — Malachi 1:13 ↗</a>
+      <a href="https://www.sefaria.org/Rashi_on_Malachi.1.13" target="_blank" rel="noopener">Rashi on Malachi ↗</a>
+      <a href="https://www.sefaria.org/Targum_Jonathan_on_Malachi.1.13" target="_blank" rel="noopener">Targum Jonathan on Malachi ↗</a>
+      <a href="tiq_12_numbers_12_12.html">← 민수기 12:12 (시리즈 #12)</a>
+    </div>
+    <div>
+      <h4>Yerim Works</h4>
+      <a href="https://yerimworks.com/#holy-texts" target="_blank" rel="noopener">Holy Texts ↗</a>
+      <a href="https://yerimworks.com/software.html" target="_blank" rel="noopener">Software Division ↗</a>
+      <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a>
+    </div>
+  </div>
+  <div class="legal">
+    히브리어·아람어 원문 및 출처 표기는
+    <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria.org</a>로 딥링크합니다.
+    Sefaria의 본문은 판본별 라이선스(Public Domain / CC0 / CC-BY 등)를 따르며, 본 페이지는 원문을 재호스팅하지 않고
+    출처로 연결합니다. LXX 본문은 Brenton(1851, Public Domain).
+    &copy; 2026 Yerim Works Inc. (예림웍스 주식회사) · Temimah. 해설·번역·편집 부분에 한함.
+  </div>
+</footer>
+
+</body>
+</html>
