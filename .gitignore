@@ -3,3 +3,6 @@
 
 # Working / internal notes — keep out of the published site
 *.md
+
+# One-off helper scripts for holytexts edits
+holytexts/_*.py
