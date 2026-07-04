@@ -14,20 +14,20 @@
     --ink-soft:   #141a2b;
     --gold:       #c8a24a;
     --gold-soft:  #e3c97f;
-    --gold-deep:  #8a6d2a;
-    --violet:     #4b3b6b;
-    --parchment:  #faf7f0;
-    --card:       #ffffff;
-    --line:       #e7e0d2;
-    --text:       #20242e;
-    --text-soft:  #5a6072;
+    --gold-deep:  #d0aa55;
+    --violet:     #b39ddb;
+    --parchment:  #0b0f1a;
+    --card:       #141a2b;
+    --line:       rgba(255,255,255,0.09);
+    --text:       #ece7da;
+    --text-soft:  #a6adbf;
     --he-serif:   'Frank Ruhl Libre', 'Times New Roman', serif;
     --en-serif:   'EB Garamond', Georgia, serif;
     --ko-serif:   'Noto Serif KR', serif;
-    --pro:        #1f7a4d;
-    --tikkun:     #b07a16;
+    --pro:        #48b98a;
+    --tikkun:     #d9a53a;
     --none:       #8b8f9a;
-    --ketiv:      #b23b3b;
+    --ketiv:      #e86b6b;
   }
 
   * { box-sizing: border-box; }
@@ -138,7 +138,7 @@
     font-weight: 600;
     font-size: 1.7rem;
     margin: 0;
-    color: var(--ink);
+    color: var(--text);
   }
   .sec-head .he {
     font-family: var(--he-serif);
@@ -182,7 +182,7 @@
     direction: rtl;
     font-size: 1.9rem;
     line-height: 1.7;
-    color: var(--ink);
+    color: var(--text);
   }
   .verse-card .keys {
     margin-top: 1rem;
@@ -211,11 +211,11 @@
     border-top: 1px solid var(--line);
     vertical-align: top;
   }
-  tbody tr:nth-child(even) { background: #fcfaf4; }
+  tbody tr:nth-child(even) { background: rgba(255,255,255,0.035); }
   td.he { font-family: var(--he-serif); direction: rtl; text-align: right; font-size: 1.05rem; line-height: 1.7; }
   td.he b { color: var(--ketiv); }
   td.auth { font-family: var(--en-serif); font-weight: 600; white-space: nowrap; }
-  td.auth a { color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--gold); }
+  td.auth a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--gold); }
   td.auth a:hover { color: var(--gold-deep); }
   td.auth .ext { color: var(--gold); font-size: .8em; }
   td.muted, .muted { color: var(--none); font-style: italic; }
@@ -241,24 +241,24 @@
 
   /* ===== Callout ===== */
   .callout {
-    background: linear-gradient(180deg, #fff 0%, #fcf8ee 100%);
+    background: linear-gradient(180deg, #12182a 0%, #171d30 100%);
     border: 1px solid var(--line);
     border-left: 4px solid var(--gold);
     border-radius: 10px;
     padding: 1.4rem 1.6rem;
     margin: 1.5rem 0;
   }
-  .callout .he { font-family: var(--he-serif); direction: rtl; color: var(--ink); }
+  .callout .he { font-family: var(--he-serif); direction: rtl; color: var(--text); }
 
   /* ===== Series index ===== */
   .idx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .8rem; margin-top: 1.2rem; }
-  .idx-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; background: #fff; transition: .18s ease; position: relative; }
+  .idx-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; background: var(--card); transition: .18s ease; position: relative; }
   a.idx-card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(176,122,22,.12); transform: translateY(-2px); }
   .idx-card .idx-num { font-family: var(--en-serif); font-size: .72rem; color: var(--gold-deep); letter-spacing: .1em; }
-  .idx-card .idx-ref { font-family: var(--ko-serif); color: var(--ink); font-weight: 600; margin: .15rem 0 .1rem; }
+  .idx-card .idx-ref { font-family: var(--ko-serif); color: var(--text); font-weight: 600; margin: .15rem 0 .1rem; }
   .idx-card .idx-he { font-family: var(--he-serif); direction: rtl; color: var(--text-soft); font-size: .95rem; }
-  .idx-card.current { border-color: var(--gold); background: #fcf8ee; }
-  .idx-card.locked { background: #faf8f2; opacity: .72; cursor: default; }
+  .idx-card.current { border-color: var(--gold); background: rgba(200,162,74,0.12); }
+  .idx-card.locked { background: rgba(255,255,255,0.03); opacity: .72; cursor: default; }
   .idx-card.locked .idx-ref { color: var(--none); font-weight: 500; }
   .idx-tag { font-family: var(--en-serif); font-size: .6rem; text-transform: uppercase; letter-spacing: .1em; border-radius: 999px; padding: .12rem .45rem; position: absolute; top: .7rem; right: .7rem; }
   .idx-tag.now  { color: var(--gold-deep); border: 1px solid rgba(176,122,22,.35); background: rgba(176,122,22,.1); }
