@@ -1,0 +1,717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tiqqunei Sopherim · 1 Samuel 3:13 — Temimah</title>
+<meta name="description" content="A study of the Tiqqunei Sopherim (the scribes' pious emendations) — 1 Samuel 3:13. The unforgivable judgment on the house of Eli and the original reading &lsquo;blaspheming God&rsquo;. Masoretic Text, reconstruction of the original, rabbinic testimony, and the ancient versions (LXX). Temimah, a Holy Texts studio of Yerim Works." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:        #0b0f1a;
+    --ink-soft:   #141a2b;
+    --gold:       #c8a24a;
+    --gold-soft:  #e3c97f;
+    --gold-deep:  #d0aa55;
+    --violet:     #b39ddb;
+    --parchment:  #0b0f1a;
+    --card:       #141a2b;
+    --line:       rgba(255,255,255,0.09);
+    --text:       #ece7da;
+    --text-soft:  #a6adbf;
+    --he-serif:   'Frank Ruhl Libre', 'Times New Roman', serif;
+    --en-serif:   'EB Garamond', Georgia, serif;
+    --ko-serif:   'Noto Serif KR', serif;
+    --pro:        #48b98a;
+    --tikkun:     #d9a53a;
+    --none:       #8b8f9a;
+    --ketiv:      #e86b6b;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--parchment);
+    color: var(--text);
+    font-family: var(--en-serif);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== Top brand bar ===== */
+  .topbar {
+    background: var(--ink);
+    color: #d9dce6;
+    font-size: .8rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    padding: .6rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(200,162,74,.25);
+  }
+  .topbar .he { font-family: var(--he-serif); font-size: 1.05rem; letter-spacing: 0; color: var(--gold-soft); }
+  .topbar a { color: var(--gold-soft); text-decoration: none; }
+
+  /* ===== Hero ===== */
+  .hero {
+    background:
+      radial-gradient(120% 140% at 50% -20%, rgba(75,59,107,.55), transparent 60%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color: #f3efe4;
+    text-align: center;
+    padding: 4.5rem 1.5rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .hero .eyebrow {
+    font-family: var(--en-serif);
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    font-size: .82rem;
+    color: var(--gold-soft);
+    margin-bottom: 1.4rem;
+  }
+  .hero h1 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    margin: 0 0 .4rem;
+    letter-spacing: .01em;
+  }
+  .hero .he-verse {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+    font-weight: 500;
+    color: #fff;
+    margin: 1.6rem auto .6rem;
+    max-width: 30ch;
+    line-height: 1.6;
+  }
+  .hero .ref {
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #c6cbd9;
+    font-size: 1.05rem;
+  }
+  .hero .ref a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid rgba(227,201,127,.4); }
+  .hero .motto {
+    margin-top: 2.2rem;
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #aeb4c4;
+    font-size: 1rem;
+  }
+  .hero .motto .he { font-family: var(--he-serif); font-style: normal; color: var(--gold-soft); }
+
+  /* ===== Layout ===== */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  section { margin-bottom: 4rem; }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: .7rem;
+    margin-bottom: 1.8rem;
+  }
+  .sec-head h2 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--text);
+  }
+  .sec-head .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    color: var(--gold-deep);
+    font-size: 1.4rem;
+  }
+  .sec-head .num {
+    font-family: var(--en-serif);
+    color: var(--gold);
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .lead {
+    font-size: 1.05rem;
+    color: var(--text-soft);
+    max-width: 70ch;
+    margin: 0 0 1.5rem;
+  }
+
+  /* ===== Verse card ===== */
+  .verse-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 10px 30px -22px rgba(11,15,26,.4);
+    margin-bottom: 1.5rem;
+  }
+  .verse-card .label {
+    font-family: var(--en-serif);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    font-size: .75rem;
+    color: var(--gold-deep);
+    margin-bottom: .6rem;
+  }
+  .verse-card .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .verse-card .keys {
+    margin-top: 1rem;
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.05rem;
+    color: var(--text-soft);
+  }
+  .verse-card .keys .lbl { font-family: var(--en-serif); color: var(--gold-deep); font-size: .8rem; letter-spacing:.1em; direction:ltr; display:inline-block; margin-bottom:.2rem;}
+
+  /* ===== Tables ===== */
+  .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 760px; }
+  thead th {
+    background: var(--ink);
+    color: var(--gold-soft);
+    font-family: var(--en-serif);
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-align: left;
+    padding: .85rem 1rem;
+    position: sticky; top: 0;
+  }
+  tbody td {
+    padding: .9rem 1rem;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: rgba(255,255,255,0.035); }
+  td.he { font-family: var(--he-serif); direction: rtl; text-align: right; font-size: 1.05rem; line-height: 1.7; }
+  td.he b { color: var(--ketiv); }
+  td.auth { font-family: var(--en-serif); font-weight: 600; white-space: nowrap; }
+  td.auth a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--gold); }
+  td.auth a:hover { color: var(--gold-deep); }
+  td.auth .ext { color: var(--gold); font-size: .8em; }
+  td.muted, .muted { color: var(--none); font-style: italic; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--en-serif);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: .18rem .6rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .b-tikkun { background: rgba(176,122,22,.12); color: var(--tikkun); border: 1px solid rgba(176,122,22,.3); }
+  .b-none   { background: rgba(139,143,154,.12);color: var(--none);   border: 1px solid rgba(139,143,154,.3); }
+  .b-ketiv  { background: rgba(178,59,59,.1);   color: var(--ketiv);  border: 1px solid rgba(178,59,59,.3); }
+  .b-qere   { background: rgba(31,122,77,.1);   color: var(--pro);    border: 1px solid rgba(31,122,77,.3); }
+  .b-acad   { background: rgba(75,59,107,.1);   color: var(--violet); border: 1px solid rgba(75,59,107,.3); }
+
+  /* verdict dots for versions */
+  .dot { font-size: .9em; }
+
+  /* ===== Callout ===== */
+  .callout {
+    background: linear-gradient(180deg, #12182a 0%, #171d30 100%);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 1.4rem 1.6rem;
+    margin: 1.5rem 0;
+  }
+  .callout .he { font-family: var(--he-serif); direction: rtl; color: var(--text); }
+
+  /* ===== Series index ===== */
+  .idx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .8rem; margin-top: 1.2rem; }
+  .idx-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; background: var(--card); transition: .18s ease; position: relative; }
+  a.idx-card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(176,122,22,.12); transform: translateY(-2px); }
+  .idx-card .idx-num { font-family: var(--en-serif); font-size: .72rem; color: var(--gold-deep); letter-spacing: .1em; }
+  .idx-card .idx-ref { font-family: var(--en-serif); color: var(--text); font-weight: 600; margin: .15rem 0 .1rem; }
+  .idx-card .idx-he { font-family: var(--he-serif); direction: rtl; color: var(--text-soft); font-size: .95rem; }
+  .idx-card.current { border-color: var(--gold); background: rgba(200,162,74,0.12); }
+  .idx-card.locked { background: rgba(255,255,255,0.03); opacity: .72; cursor: default; }
+  .idx-card.locked .idx-ref { color: var(--none); font-weight: 500; }
+  .idx-tag { font-family: var(--en-serif); font-size: .6rem; text-transform: uppercase; letter-spacing: .1em; border-radius: 999px; padding: .12rem .45rem; position: absolute; top: .7rem; right: .7rem; }
+  .idx-tag.now  { color: var(--gold-deep); border: 1px solid rgba(176,122,22,.35); background: rgba(176,122,22,.1); }
+  .idx-tag.soon { color: var(--none); border: 1px solid rgba(139,143,154,.3); }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--ink);
+    color: #aeb4c4;
+    padding: 3rem 1.5rem 2.4rem;
+    font-size: .9rem;
+  }
+  footer .inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  footer h4 { font-family: var(--en-serif); color: var(--gold-soft); letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin: 0 0 .9rem; }
+  footer a { color: #c6cbd9; text-decoration: none; display: block; margin-bottom: .35rem; }
+  footer a:hover { color: var(--gold-soft); }
+  footer .brand-he { font-family: var(--he-serif); color: var(--gold-soft); font-size: 1.3rem; }
+  footer .legal { max-width: 1180px; margin: 2.2rem auto 0; padding-top: 1.4rem; border-top: 1px solid rgba(200,162,74,.2); font-size: .8rem; color: #7e8499; line-height: 1.7; }
+  footer .legal a { display: inline; color: var(--gold-soft); }
+
+  @media (max-width: 760px) {
+    footer .inner { grid-template-columns: 1fr; }
+    .verse-card { padding: 1.5rem; }
+  }
+</style>
+<link rel="alternate" hreflang="ko" href="https://yerimworks.com/holytexts/tiq_02_1samuel_3_13.html">
+<link rel="alternate" hreflang="en" href="https://yerimworks.com/holytexts/tiq_02_1samuel_3_13_en.html">
+<link rel="alternate" hreflang="x-default" href="https://yerimworks.com/holytexts/tiq_02_1samuel_3_13_en.html">
+<style>.lang-toggle a{padding:.1rem .45rem;margin-left:.2rem;border:1px solid rgba(200,162,74,.4);border-radius:6px;font-size:.78rem;text-decoration:none}.lang-toggle a[aria-current="true"]{background:var(--gold-soft);color:#141414}</style>
+<script src="/assets/yw-lang.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Temimah · Holy Texts Studio</span>
+  <span class="he">תְּמִימָה</span>
+  <span><span class="lang-toggle" role="group" aria-label="Language"><a href="tiq_02_1samuel_3_13.html" data-yw-lang="ko">KO</a><a href="tiq_02_1samuel_3_13_en.html" data-yw-lang="en">EN</a></span> &middot; <a href="https://yerimworks.com/#holy-texts">Yerim Works &uarr;</a></span>
+</div>
+
+<header class="hero">
+  <div class="eyebrow">Tiqqunei Sopherim · The Scribes&rsquo; Emendations · 02</div>
+  <h1>The Scribes&rsquo; Emendations</h1>
+  <div class="he-verse">מְקַלְלִים לָהֶם בָּנָיו</div>
+  <div class="ref">I Samuel 3:13 ·
+    <a href="https://www.sefaria.org/I_Samuel.3.13" target="_blank" rel="noopener">Read the original on Sefaria ↗</a>
+  </div>
+  <div class="motto">
+    &ldquo;letter by letter, yod by stroke&rdquo; —
+    <span class="he">תּוֹרַת יְהוָה תְּמִימָה</span> · Psalm 19:8
+  </div>
+</header>
+
+<main>
+
+  <!-- INTRO -->
+  <section id="intro">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>What This Passage Is</h2>
+      <span class="he">תִּקּוּן סוֹפְרִים</span>
+    </div>
+    <p class="lead">
+      This is the <em>fifth in the traditional order</em> of the eighteen <strong>Tiqqunei Sopherim (the scribes&rsquo; emendations)</strong>, and the first that falls outside the Torah, in the Prophets. (Series #02)
+      The first prophecy given to the boy Samuel was a <strong>terrible judgment upon the house of Eli</strong> —
+      &ldquo;I will judge his house forever &hellip; the iniquity of his house shall not be atoned for by sacrifice or offering forever&rdquo; (1 Sam 3:11&ndash;14).
+      Verse 13, which states the reason, reads in the Masoretic Text that Eli&rsquo;s sons (Hophni and Phinehas)
+      &ldquo;brought a curse <strong>upon themselves</strong> (<span style="font-family:var(--he-serif)">מְקַלְלִים לָהֶם</span>).&rdquo;
+      Tradition, however, testifies that the original wording was &ldquo;they cursed <strong>Me (God)</strong> (<span style="font-family:var(--he-serif)">מְקַלְלִים לִי</span>)&rdquo; &mdash; that is, outright <strong>blasphemy</strong> —
+      and that, since it was too irreverent to inscribe such words in the text as they stood, the scribes softened them to &lsquo;upon them (<span style="font-family:var(--he-serif)">לָהֶם</span>)&rsquo;.
+    </p>
+
+    <div class="verse-card">
+      <div class="label">Masoretic Text (MT)</div>
+      <div class="he">כִּי מְקַלְלִים לָהֶם בָּנָיו וְלֹא כִהָה בָּם׃</div>
+      <div class="keys">
+        <span class="lbl">search keys</span><br />
+        מקללים להם · מקללים לי · מקללים לו · מקללין להם
+      </div>
+    </div>
+
+    <div class="callout">
+      <div style="margin-bottom:.55rem"><strong>Textual note — the riddle created by &lsquo;upon them&rsquo;</strong></div>
+      <p style="margin:0;color:var(--text-soft);font-size:.97rem;line-height:1.85">
+        The Masoretic <span class="he">מְקַלְלִים לָהֶם</span> (&lsquo;they brought a curse upon them / made themselves vile&rsquo;) is grammatically awkward &mdash;
+        the verb &lsquo;to curse (<span class="he">קלל</span>)&rsquo; normally takes a <em>direct object</em> and does not readily govern the preposition &lsquo;to&hellip; (<span class="he">לְ</span>).&rsquo;
+        <br />This very ungrammaticality is <strong>a trace that some other word once stood there</strong>. Tradition fills that gap with &lsquo;<span class="he">לִי</span> (Me)&rsquo; or &lsquo;<span class="he">לוֹ</span> (Him)&rsquo; &mdash;
+        that is, &ldquo;they cursed <strong>God</strong>.&rdquo; Here a single letter was changed because blasphemy could not be left inscribed in the text, and,
+        remarkably, the <strong>Septuagint (LXX)</strong> preserves the original unveiled, rendering it &ldquo;<em>blaspheming God</em> (<span style="font-family:var(--en-serif)">κακολογοῦντες&nbsp;Θεόν</span>).&rdquo;
+      </p>
+    </div>
+  </section>
+
+  <!-- MAIN EVIDENCE TABLE -->
+  <section id="witnesses">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>The Witnesses — Rabbinic Sources</h2>
+      <span class="he">עֵדֻיּוֹת</span>
+    </div>
+    <p class="lead">
+      Click any authority&rsquo;s name or reference to open the source text on Sefaria. There are two classifications —
+      <span class="badge b-tikkun">TIKKUN</span> the source acknowledges/attests the scribes&rsquo; tiqqun (tiqqun soferim, a pious emendation) ·
+      <span class="badge b-none">NO MENTION</span> the source contains no direct discussion of this verse.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Authority</th>
+            <th>Class</th>
+            <th>Excerpt (Hebrew)</th>
+            <th>English translation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Rashi_on_I_Samuel.3.13" target="_blank" rel="noopener">Rashi<span class="ext"> ↗</span></a></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he"><b>כי מקללים להם בניו.</b> מְקַלְלִים &lsquo;לִי&rsquo; הָיָה לוֹ לוֹמַר, אֶלָּא שֶׁכִּנָּה הַכָּתוּב.</td>
+            <td>&ldquo;His sons brought a curse upon them&rdquo; &mdash; it should have read &lsquo;they cursed <strong>Me (<span class="he">לִי</span>)</strong>,&rsquo; but Scripture altered it euphemistically (so as not to inscribe the blasphemy directly). This is one of the scribes&rsquo; emendations.</td>
+          </tr>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Midrash_Tanchuma,_Beshalach.16.2" target="_blank" rel="noopener">Tanchuma<span class="ext"> ↗</span></a><br /><span class="muted" style="font-size:.8em">(18-list anchor)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">&hellip; בַּעֲוֹן אֲשֶׁר יָדַע כִּי מְקַלְלִים לָהֶם בָּנָיו וְלֹא כִהָה בָּם <small>(ש״א ג, יג)</small>, אֶלָּא שֶׁכִּנָּהוּ הַכָּתוּב.</td>
+            <td>Lists this verse as one of the eighteen euphemistic emendations. &ldquo;because he knew that his sons were cursing (God) and did not rebuke them&rdquo; (1 Sam 3:13) &mdash; yet it states explicitly that Scripture altered the original wording euphemistically here.</td>
+          </tr>
+          <tr>
+            <td class="auth">Mekhilta DeRabbi Yishmael<br /><span class="muted" style="font-size:.8em">(Tractate Shirah 5)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">כַּיּוֹצֵא בוֹ אַתְּ אוֹמֵר: <small>(שמואל א ג, יג)</small> &ldquo;&hellip; בַּעֲוֹן אֲשֶׁר יָדַע כִּי מְקַלְלִים לָהֶם בָּנָיו, וְלֹא כִהָה בָּם.&rdquo; אֶלָּא שֶׁכִּנָּה הַכָּתוּב.</td>
+            <td>Places &ldquo;because he knew that his sons were cursing (God) and did not rebuke them&rdquo; (1 Sam 3:13) alongside Job 7:20 and others, treating it as an instance of euphemism veiling blasphemy. &ldquo;Only, Scripture altered it euphemistically.&rdquo;</td>
+          </tr>
+          <tr>
+            <td class="auth">Aaron ben Asher<br /><span class="muted" style="font-size:.8em">(Diqduqei §57 · Baer&ndash;Strack 1879, p.44)</span></td>
+            <td><span class="badge b-tikkun">TIKKUN</span></td>
+            <td class="he">בַּעֲוֹן אֲשֶׁר יָדַע כִּי מְקַלְלִים לָהֶם בָּנָיו &mdash; כְּלַפֵּי מַעְלָה הָיָה, אֶלָּא שֶׁכִּנָּה הַכָּתוּב׃</td>
+            <td>§57 enumerates the eighteen verse by verse and lists <strong>this verse as the fifth</strong>: &lsquo;his sons curse&rsquo; &mdash; that curse was originally directed &lsquo;<strong>upward (toward God)</strong> (כְּלַפֵּי מַעְלָה),&rsquo; but Scripture altered it euphemistically. A primary source that states outright it was &lsquo;a curse against God.&rsquo;</td>
+          </tr>
+          <tr>
+            <td class="auth">Tanchuma Buber<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">No passage directly treating this verse is found in this source.</td>
+          </tr>
+          <tr>
+            <td class="auth">Mekhilta DeRabbi Shimon b. Yochai<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">No passage directly treating this verse is found in this source.</td>
+          </tr>
+          <tr>
+            <td class="auth">Sifrei Bamidbar / Devarim<br /><span class="muted" style="font-size:.8em">(locus)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">This verse (in the Prophets) lies outside the scope of these sources (Torah midrashim).</td>
+          </tr>
+          <tr>
+            <td class="auth">Midrash haGadol<br /><span class="muted" style="font-size:.8em">(Schechter, 1902)</span></td>
+            <td><span class="badge b-none">NO MENTION</span></td>
+            <td class="muted">&mdash;</td>
+            <td class="muted">Schechter&rsquo;s 1902 edition is in the public domain only through Genesis; this verse (in the Prophets) is outside its coverage.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- QERE RECONSTRUCTION -->
+  <section id="reconstruction">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>Reconstructing the Original — Testimony &amp; Grounds</h2>
+      <span class="he">שִׁחְזוּר</span>
+    </div>
+    <div class="callout">
+      <div style="margin-bottom:.6rem"><strong>Candidate original</strong></div>
+      <div class="he" style="font-size:1.5rem; margin-bottom:.4rem">כִּי מְקַלְלִים לִי בָּנָיו וְלֹא כִהָה בָּם</div>
+      <div style="color:var(--text-soft)">&ldquo;because his sons were cursing (blaspheming) <strong>Me (God)</strong>, yet he did not rebuke them&rdquo;</div>
+      <hr style="border:none;border-top:1px solid var(--line);margin:1rem 0" />
+      <div style="font-size:.95rem;color:var(--text-soft);line-height:1.9">
+        <strong>Tiqqun testimony (TIKKUN)</strong> Rashi · Ben Asher · Mekhilta · Tanḥuma &mdash; identify the original form as &lsquo;<span class="he">לִי</span> (Me).&rsquo;<br />
+        <strong>External decisive evidence</strong> The <strong>Septuagint (LXX)</strong> renders it &ldquo;<span style="font-family:var(--en-serif)">κακολογοῦντες Θεόν</span> (<em>blaspheming God</em>),&rdquo; <strong>directly preserving the pre-euphemism original in an independent ancient version</strong>. This is the point among the eighteen where the external evidence is clearest.<br />
+        <strong>Grammatical grounds</strong> MT <span class="he">מְקַלְלִים לָהֶם</span> is nearly ungrammatical, with &lsquo;to curse&rsquo; awkwardly governing the preposition <span class="he">לְ</span>. The original &lsquo;<span class="he">לִי</span> (Me)&rsquo; resolves that awkwardness naturally.<br />
+        <strong>Variant (person)</strong> Rashi and the midrashim read the first person &lsquo;<span class="he">לִי</span> (Me),&rsquo; but <strong>Ben Asher</strong> prefers the once-removed third person &lsquo;<span class="he">לוֹ</span> (Him).&rsquo; Either way the referent is the same &mdash; that <em>God</em> was originally the object of the curse.
+      </div>
+    </div>
+  </section>
+
+  <!-- ANCIENT VERSIONS -->
+  <section id="versions">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>The Ancient Versions</h2>
+      <span class="he">תַּרְגּוּמִים</span>
+    </div>
+    <p class="lead">Each row is judged by a <em>verbatim partial-string match</em> against the actual text of the version.</p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Version</th>
+            <th>Verdict</th>
+            <th>Key basis · Text</th>
+            <th>English translation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth">Septuagint (LXX)<br /><span class="muted" style="font-size:.8em">(Brenton, 1851)</span></td>
+            <td><span class="badge b-qere"><span class="dot">🟢</span> supports original</span></td>
+            <td style="font-family:var(--en-serif);font-size:1.05rem">&hellip; ὅτι <strong>κακολογοῦντες Θεὸν</strong> οἱ υἱοὶ αὐτοῦ, καὶ οὐκ ἐνουθέτει αὐτούς.</td>
+            <td>&ldquo;because his sons were <strong>blaspheming God</strong>, yet he did not admonish them.&rdquo; <span class="muted">(The LXX preserves the pre-euphemism original &lsquo;(cursing/blaspheming) God&rsquo; intact — the strongest external evidence.)</span></td>
+          </tr>
+          <tr>
+            <td class="auth"><a href="https://www.sefaria.org/Targum_Jonathan_on_I_Samuel.3.13" target="_blank" rel="noopener">Targum Jonathan<span class="ext"> ↗</span></a></td>
+            <td><span class="badge b-ketiv"><span class="dot">🔴</span> MT(ketiv)</span></td>
+            <td class="he">&hellip; אֲרֵי מַרְגְזִין לְהוֹן בְּנוֹהִי וְלָא כִהָה בְּהוֹן׃</td>
+            <td>&ldquo;his sons provoked (anger) <strong>toward them</strong>, yet &hellip;&rdquo; <span class="muted">(<span class="he">לְהוֹן</span> = follows the 3rd person plural of MT <span class="he">לָהֶם</span>. But by rendering &lsquo;curse&rsquo; as &lsquo;provoke to anger,&rsquo; it is a further euphemism — not of direction but of vocabulary.)</span></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:1rem;font-size:.9rem">
+      <strong>Observation</strong> &mdash; this is the point among the eighteen where <strong>the external evidence is clearest</strong>. Targum Jonathan follows the Masoretic &lsquo;upon them&rsquo; but
+      softens &lsquo;curse&rsquo; one further step into &lsquo;provoke to anger,&rsquo; whereas <strong>the LXX renders the original &lsquo;blaspheming God&rsquo; without veiling it</strong>.
+      This shows that the euphemism arose within the Hebrew tradition, and that the earlier text survives in tangible form in a translation tradition.
+    </p>
+  </section>
+
+  <!-- MODERN CRITICAL SCHOLARSHIP -->
+  <section id="scholarship">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>Modern Textual Criticism — Jewish &amp; Christian Scholarship</h2>
+      <span class="he">בִּקֹּרֶת הַנֻּסַּח</span>
+    </div>
+    <p class="lead">
+      This point was not newly discovered. From 1,800 years of rabbinic tradition (Mekhilta and Tanchuma → Rashi),
+      through <strong>19th-century Christian criticism (Ginsburg, McClintock)</strong>, to <strong>20th-century monographs (McCarthy)</strong>,
+      it has been a standard item of Masoretic textual criticism treated across the board — and a rare case where <strong>the major modern translations actually restore and print the original</strong>.
+    </p>
+
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th>Scholar · Work</th>
+            <th>Tradition</th>
+            <th>Excerpt · Gist</th>
+            <th>Notes</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td class="auth">C. D. Ginsburg<br /><span class="muted" style="font-size:.8em">Introduction to the Massoretico-Critical Edition (London, 1897)</span></td>
+            <td><span class="badge b-acad">Christian criticism</span></td>
+            <td>Lists this verse among the scribal tiqqunim, registering the original as <span class="he">מְקַלְלִים לִי</span> (cursing Me) and noting the support of LXX <span style="font-family:var(--en-serif)">Θεόν</span>.</td>
+            <td>A Masorete of Jewish convert background. His critical edition remains the standard point of departure for tiqqun studies to this day.</td>
+          </tr>
+          <tr>
+            <td class="auth">McClintock &amp; Strong<br /><span class="muted" style="font-size:.8em">Cyclopaedia, s.v. &ldquo;Tikkun Sopherim&rdquo;</span></td>
+            <td><span class="badge b-acad">Christian encyclopedia</span></td>
+            <td style="font-family:var(--en-serif);font-size:.98rem">1 Sam 3:13 &mdash; the original &ldquo;<em>they cursed God</em>&rdquo; (<span class="he" style="font-family:var(--he-serif)">מְקַלְלִים לִי</span>) was softened to &ldquo;they made themselves vile / brought a curse on themselves&rdquo;, to avoid recording blasphemy against God.</td>
+            <td>This encyclopedia&rsquo;s entry-by-entry account of the eighteen tiqqunim, on this verse: it holds that the original &lsquo;they cursed God&rsquo; was softened to &lsquo;they made themselves vile,&rsquo; so as not to record blasphemy against God.</td>
+          </tr>
+          <tr>
+            <td class="auth">W. Emery Barnes<br /><span class="muted" style="font-size:.8em">JTS 1 (1900) 387–414</span></td>
+            <td><span class="badge b-acad">Christian criticism</span></td>
+            <td><em>&ldquo;Ancient Corrections in the Text of the Old Testament (Tikkun Sopherim)&rdquo;</em> &mdash; the first full-scale critical study in English, surveying the eighteen and including this verse.</td>
+            <td>An Anglican theologian. He treats the tiqqunim as actual textual corrections by later scribes.</td>
+          </tr>
+          <tr>
+            <td class="auth">Carmel McCarthy<br /><span class="muted" style="font-size:.8em">The Tiqqune Sopherim (OBO 36; Freiburg/Göttingen, 1981)</span></td>
+            <td><span class="badge b-acad">Christian scholarship</span></td>
+            <td>The standard monograph on this subject. It analyzes this verse as a representative case of an <em>anti-blasphemy euphemistic emendation</em>, treating the LXX&rsquo;s <span style="font-family:var(--en-serif)">Θεόν</span> as the key ground for restoring the original.</td>
+            <td>A Catholic biblical scholar. She examines this verse closely as a theological revision that veiled &lsquo;cursing God.&rsquo;</td>
+          </tr>
+          <tr>
+            <td class="auth">Emanuel Tov<br /><span class="muted" style="font-size:.8em">Textual Criticism of the Hebrew Bible</span></td>
+            <td><span class="badge b-acad">Modern textual criticism</span></td>
+            <td>Evaluates cases like this verse — where <strong>a version (LXX) attests the original</strong> — as a clue for textual restoration, noting that the tiqqunim do not appear in early or medieval manuscripts and are preserved only in the <em>Masoretic annotation apparatus</em>.</td>
+            <td>The standard modern textbook of textual criticism. It situates the transmission path of the tiqqun tradition source-critically.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead" style="margin-top:1rem;font-size:.9rem">
+      <strong>Gist</strong> &mdash; this verse is the point among the tiqqunim where scholarly consensus is firmest. On the twofold ground of the LXX (<span style="font-family:var(--en-serif)">Θεόν</span>) and the ungrammaticality,
+      <strong>the major modern English versions — RSV, NRSV, ESV, and others — abandon the Masoretic &lsquo;made themselves vile&rsquo; and restore and print the original &ldquo;blaspheming God.&rdquo;</strong>
+      Temimah&rsquo;s part is not a new discovery, but to set out once more, at the level of the Hebrew text, the original that tradition pointed to and the versions preserved.
+    </p>
+  </section>
+
+  <!-- OUR WORK -->
+  <section id="our-work">
+    <div class="callout" style="border-left-color:var(--violet)">
+      <div class="sec-head" style="border:none;margin-bottom:.9rem;padding:0">
+        <span class="num">06</span>
+        <h2 style="font-size:1.4rem">Our Work — Tiqqun of the Tiqqun</h2>
+        <span class="he">תִּיקּוּן הַתִּיקּוּן</span>
+      </div>
+      <p style="margin:0;color:var(--text-soft);line-height:1.9">
+        Through the long centuries of exile, when Hebrew was no longer a spoken mother tongue, the scribes preserved the text in fear and reverence.
+        Because it was too irreverent to inscribe blasphemy in letters, they chose the &lsquo;tiqqun (a pious softening),&rsquo; while at the same time leaving testimony that there was a separate <em>tiqqun to be restored (the original)</em>.
+        <br />Temimah takes up that testimony and completes the restoration of the text to the earlier original the scribes themselves pointed to —
+        <strong>restoring what was rewritten: the tiqqun of the tiqqun.</strong>
+      </p>
+    </div>
+  </section>
+
+  <!-- SERIES INDEX -->
+  <section id="series">
+    <div class="sec-head">
+      <span class="num">07</span>
+      <h2>Tiqqunei Sopherim — The Full List</h2>
+      <span class="he">שְׁמוֹנָה עָשָׂר תִּיקּוּנִים</span>
+    </div>
+    <p class="lead">The eighteen scribal tiqqunim handed down by tradition. This series puts the <strong>eleven strong cases with clear textual and versional evidence</strong> first, and places the <strong>disputed items</strong> — which rest on tradition alone, without manuscript evidence — at the end.</p>
+    <h3 style="font-family:var(--en-serif);font-size:1.05rem;letter-spacing:.04em;color:var(--gold-deep);margin:.4rem 0 .9rem;font-weight:600;text-transform:uppercase">The strong eleven · restored to the text</h3>
+    <div class="idx-grid">
+      <a class="idx-card" href="tiq_01_genesis_18_22_en.html">
+        <span class="idx-num">01</span>
+        <div class="idx-ref">Genesis 18:22</div>
+        <div class="idx-he">בְּרֵאשִׁית י״ח כ״ב</div>
+      </a>
+      <a class="idx-card current" href="tiq_02_1samuel_3_13_en.html">
+        <span class="idx-num">02</span>
+        <div class="idx-ref">1 Samuel 3:13</div>
+        <div class="idx-he">שְׁמוּאֵל א׳ ג׳ י״ג</div>
+      </a>
+      <a class="idx-card" href="tiq_03_jeremiah_2_11_en.html">
+        <span class="idx-num">03</span>
+        <div class="idx-ref">Jeremiah 2:11</div>
+        <div class="idx-he">יִרְמְיָה ב׳ י״א</div>
+      </a>
+      <a class="idx-card" href="tiq_04_ezekiel_8_17_en.html">
+        <span class="idx-num">04</span>
+        <div class="idx-ref">Ezekiel 8:17</div>
+        <div class="idx-he">יְחֶזְקֵאל ח׳ י״ז</div>
+      </a>
+      <a class="idx-card" href="tiq_05_hosea_4_7_en.html">
+        <span class="idx-num">05</span>
+        <div class="idx-ref">Hosea 4:7</div>
+        <div class="idx-he">הוֹשֵׁעַ ד׳ ז׳</div>
+      </a>
+      <a class="idx-card" href="tiq_06_habakkuk_1_12_en.html">
+        <span class="idx-num">06</span>
+        <div class="idx-ref">Habakkuk 1:12</div>
+        <div class="idx-he">חֲבַקּוּק א׳ י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_07_zechariah_2_12_en.html">
+        <span class="idx-num">07</span>
+        <div class="idx-ref">Zechariah 2:12</div>
+        <div class="idx-he">זְכַרְיָה ב׳ י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_08_psalms_106_20_en.html">
+        <span class="idx-num">08</span>
+        <div class="idx-ref">Psalm 106:20</div>
+        <div class="idx-he">תְּהִלִּים ק״ו כ׳</div>
+      </a>
+      <a class="idx-card" href="tiq_09_job_7_20_en.html">
+        <span class="idx-num">09</span>
+        <div class="idx-ref">Job 7:20</div>
+        <div class="idx-he">אִיּוֹב ז׳ כ׳</div>
+      </a>
+      <a class="idx-card" href="tiq_10_2samuel_16_12_en.html">
+        <span class="idx-num">10</span>
+        <div class="idx-ref">2 Samuel 16:12</div>
+        <div class="idx-he">שְׁמוּאֵל ב׳ ט״ז י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_11_numbers_11_15_en.html">
+        <span class="idx-num">11</span>
+        <div class="idx-ref">Numbers 11:15</div>
+        <div class="idx-he">בְּמִדְבַּר י״א ט״ו</div>
+      </a>
+    </div>
+    <h3 style="font-family:var(--en-serif);font-size:1.05rem;letter-spacing:.04em;color:var(--text-soft);margin:1.8rem 0 .9rem;font-weight:600;text-transform:uppercase">Disputed list · text unchanged (tradition alone attests)</h3>
+    <div class="idx-grid">
+      <a class="idx-card" href="tiq_12_numbers_12_12_en.html">
+        <span class="idx-num">12</span>
+        <div class="idx-ref">Numbers 12:12</div>
+        <div class="idx-he">בְּמִדְבַּר י״ב י״ב</div>
+      </a>
+      <a class="idx-card" href="tiq_13_malachi_1_13_en.html">
+        <span class="idx-num">13</span>
+        <div class="idx-ref">Malachi 1:13</div>
+        <div class="idx-he">מַלְאָכִי א׳ י׳ג׳</div>
+      </a>
+      <a class="idx-card" href="tiq_14_job_32_3_en.html">
+        <span class="idx-num">14</span>
+        <div class="idx-ref">Job 32:3</div>
+        <div class="idx-he">אִיּוֹב ל״ב ג׳</div>
+      </a>
+      <a class="idx-card" href="tiq_15_lamentations_3_20_en.html">
+        <span class="idx-num">15</span>
+        <div class="idx-ref">Lamentations 3:20</div>
+        <div class="idx-he">אֵיכָה ג׳ כ׳</div>
+      </a>
+      <a class="idx-card" href="tiq_16_1kings_12_16_en.html">
+        <span class="idx-num">16</span>
+        <div class="idx-ref">1 Kings 12:16 ∥ 2 Chronicles 10:16</div>
+        <div class="idx-he">מְלָכִים א׳ · דִּבְרֵי הַיָּמִים ב׳</div>
+      </a>
+      <a class="idx-card" href="tiq_17_2samuel_20_1_en.html">
+        <span class="idx-num">17</span>
+        <div class="idx-ref">2 Samuel 20:1</div>
+        <div class="idx-he">שְׁמוּאֵל ב׳ כ׳ א׳</div>
+      </a>
+      <a class="idx-card" href="tiq_18_malachi_1_12_en.html">
+        <span class="idx-num">18</span>
+        <div class="idx-ref">Malachi 1:12</div>
+        <div class="idx-he">מַלְאָכִי א׳ י״ב</div>
+      </a>
+    </div>
+  </section>
+
+
+</main>
+
+<footer>
+  <div class="inner">
+    <div>
+      <h4>Temimah <span class="brand-he">תְּמִימָה</span></h4>
+      <p style="margin:.2rem 0 1rem;color:#9aa0b2">
+        A Holy Texts studio of Yerim Works Inc., Software Division.<br />
+        Toward the whole text — letter by letter, yod by stroke.
+      </p>
+    </div>
+    <div>
+      <h4>Sources</h4>
+      <a href="https://www.sefaria.org/I_Samuel.3.13" target="_blank" rel="noopener">Sefaria — I Samuel 3:13 ↗</a>
+      <a href="https://www.sefaria.org/Rashi_on_I_Samuel.3.13" target="_blank" rel="noopener">Rashi on I Samuel ↗</a>
+      <a href="tiq_01_genesis_18_22_en.html">← Genesis 18:22 (Series #01)</a>
+    </div>
+    <div>
+      <h4>Yerim Works</h4>
+      <a href="https://yerimworks.com/#holy-texts" target="_blank" rel="noopener">Holy Texts ↗</a>
+      <a href="https://yerimworks.com/software.html" target="_blank" rel="noopener">Software Division ↗</a>
+      <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a>
+    </div>
+  </div>
+  <div class="legal">
+    Hebrew and Aramaic source texts and citations are deep-linked to
+    <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria.org</a>.
+    Sefaria&rsquo;s texts follow their respective per-edition licenses (Public Domain / CC0 / CC-BY, etc.); this page does not re-host the source texts
+    but links to them. The LXX text is from Brenton (1851, Public Domain).
+    &copy; 2026 Yerim Works Inc. · Temimah. As to the commentary, translation, and editorial portions only.
+  </div>
+</footer>
+
+</body>
+</html>
