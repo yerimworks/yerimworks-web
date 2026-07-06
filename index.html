@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-lang="en">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -539,7 +539,17 @@
       .hero h1 { letter-spacing: -0.03em; }
       .stats { gap: 28px; }
     }
+
+    /* ── LANG TOGGLE ── */
+    html[data-lang="ko"] .l-en { display: none !important; }
+    html[data-lang="en"] .l-ko { display: none !important; }
+    .lang-toggle { display: inline-flex; gap: 4px; }
+    .lang-toggle a { padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.7rem; font-weight: 700; color: var(--muted); text-decoration: none; }
+    .lang-toggle a[aria-current="true"] { background: var(--blue); color: #fff; border-color: var(--blue); }
   </style>
+  <script>
+  (function(){var KEY='yw_lang',s=null;try{s=localStorage.getItem(KEY);}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='ko'||q==='en'){s=q;try{localStorage.setItem(KEY,q);}catch(e){}}var lang=(s==='ko'||s==='en')?s:(/^ko\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'en')?'ko':'en');var d=document.documentElement;d.setAttribute('data-lang',lang);d.setAttribute('lang',lang);})();
+  </script>
 </head>
 <body>
 
@@ -547,11 +557,12 @@
 <nav>
   <a class="nav-logo" href="#">Yerim<em>Works</em> Inc.</a>
   <ul>
-    <li><a href="#divisions">Divisions</a></li>
-    <li><a href="#holy-texts">Holy Texts</a></li>
-    <li><a href="#about">About</a></li>
-    <li><a href="#contact">Contact</a></li>
-    <li><a class="nav-cta" href="software.html">Software Store →</a></li>
+    <li><a href="#divisions"><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></a></li>
+    <li><a href="#holy-texts"><span class="l-en">Holy Texts</span><span class="l-ko">성경 텍스트</span></a></li>
+    <li><a href="#about"><span class="l-en">About</span><span class="l-ko">회사소개</span></a></li>
+    <li><a href="#contact"><span class="l-en">Contact</span><span class="l-ko">문의</span></a></li>
+    <li><a class="nav-cta" href="software.html"><span class="l-en">Software Store →</span><span class="l-ko">소프트웨어 스토어 →</span></a></li>
+    <li><span class="lang-toggle" role="group" aria-label="Language"><a href="?lang=ko" data-yw-lang="ko">KO</a><a href="?lang=en" data-yw-lang="en">EN</a></span></li>
   </ul>
 </nav>
 
@@ -565,25 +576,27 @@
     Yerim Works Inc. &nbsp;·&nbsp; 예림웍스 주식회사
   </div>
 
-  <h1>Where Technology<br>Meets Life.</h1>
+  <h1><span class="l-en">Where Technology<br>Meets Life.</span><span class="l-ko">기술이 삶과<br>만나는 곳.</span></h1>
 
   <p class="hero-sub">
-    Software that moves fast. Properties that hold value.
-    Skincare rooted in nature.<br>Three divisions — one unwavering commitment to quality.
+    <span class="l-en">Software that moves fast. Properties that hold value.
+    Skincare rooted in nature.<br>Three divisions — one unwavering commitment to quality.</span>
+    <span class="l-ko">빠르게 움직이는 소프트웨어, 가치를 지키는 부동산,
+    자연에서 온 스킨케어.<br>세 개의 사업부문, 품질을 향한 하나의 변함없는 약속.</span>
   </p>
 
   <div class="hero-actions">
-    <a class="btn-primary" href="software.html">Explore Services</a>
-    <a class="btn-secondary" href="#divisions">Our Divisions</a>
+    <a class="btn-primary" href="software.html"><span class="l-en">Explore Services</span><span class="l-ko">서비스 둘러보기</span></a>
+    <a class="btn-secondary" href="#divisions"><span class="l-en">Our Divisions</span><span class="l-ko">사업부문 보기</span></a>
   </div>
 
-  <div class="scroll-indicator">Scroll</div>
+  <div class="scroll-indicator"><span class="l-en">Scroll</span><span class="l-ko">스크롤</span></div>
 </section>
 
 <!-- DIVISIONS -->
 <section class="divisions" id="divisions">
-  <p class="sec-eyebrow">Business Divisions</p>
-  <h2 class="sec-title">Three Fields. One Company.</h2>
+  <p class="sec-eyebrow"><span class="l-en">Business Divisions</span><span class="l-ko">사업부문</span></p>
+  <h2 class="sec-title"><span class="l-en">Three Fields. One Company.</span><span class="l-ko">세 개의 분야, 하나의 회사.</span></h2>
 
   <div class="cards">
 
@@ -593,25 +606,27 @@
         <img src="new_app_devel.png" alt="Software Development Service" loading="lazy">
       </div>
       <div class="card-icon">💻</div>
-      <div class="card-div">Software Division</div>
-      <h3>Digital Products &amp; Software</h3>
+      <div class="card-div"><span class="l-en">Software Division</span><span class="l-ko">소프트웨어 사업부</span></div>
+      <h3><span class="l-en">Digital Products &amp; Software</span><span class="l-ko">디지털 제품 &amp; 소프트웨어</span></h3>
       <p class="card-desc">
-        From mobile apps to brand identity — we design, develop, and deliver
+        <span class="l-en">From mobile apps to brand identity — we design, develop, and deliver
         software solutions that drive business growth on iOS, Android,
-        cross-platform, and the web.
+        cross-platform, and the web.</span>
+        <span class="l-ko">모바일 앱부터 브랜드 아이덴티티까지 — iOS, Android, 크로스플랫폼,
+        그리고 웹에서 비즈니스 성장을 이끄는 소프트웨어 솔루션을 기획·개발·제공합니다.</span>
       </p>
       <div class="tags">
-        <span class="tag">App Development</span>
-        <span class="tag">UI/UX Design</span>
-        <span class="tag">CI &amp; Logo Design</span>
-        <span class="tag">Mobile Web</span>
-        <span class="tag">Code Review</span>
-        <span class="tag">App Migration</span>
-        <span class="tag">Holy Texts · Temimah</span>
-        <span class="tag">Maintenance</span>
+        <span class="tag"><span class="l-en">App Development</span><span class="l-ko">앱 개발</span></span>
+        <span class="tag"><span class="l-en">UI/UX Design</span><span class="l-ko">UI/UX 디자인</span></span>
+        <span class="tag"><span class="l-en">CI &amp; Logo Design</span><span class="l-ko">CI &amp; 로고 디자인</span></span>
+        <span class="tag"><span class="l-en">Mobile Web</span><span class="l-ko">모바일 웹</span></span>
+        <span class="tag"><span class="l-en">Code Review</span><span class="l-ko">코드 리뷰</span></span>
+        <span class="tag"><span class="l-en">App Migration</span><span class="l-ko">앱 마이그레이션</span></span>
+        <span class="tag"><span class="l-en">Holy Texts · Temimah</span><span class="l-ko">성경 텍스트 · 테미마</span></span>
+        <span class="tag"><span class="l-en">Maintenance</span><span class="l-ko">유지보수</span></span>
       </div>
       <div class="cta-link">
-        View All Services
+        <span class="l-en">View All Services</span><span class="l-ko">모든 서비스 보기</span>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7"
                 stroke-linecap="round" stroke-linejoin="round"/>
@@ -622,26 +637,29 @@
     <!-- BUILDING MANAGEMENT -->
     <div class="card bm has-preview">
       <div class="card-preview">
-        <img src="buiding_manage.png" alt="Building Management Service" loading="lazy">
+        <img class="l-en" src="buiding_manage.png" alt="Building Management Service" loading="lazy">
+        <img class="l-ko" src="building_manage_ko.png" alt="건물관리 서비스" loading="lazy">
       </div>
       <div class="card-icon">🏢</div>
-      <div class="card-div">Building Management Division</div>
-      <h3>Professional Property Management <span class="badge-pill">Coming Soon</span></h3>
+      <div class="card-div"><span class="l-en">Building Management Division</span><span class="l-ko">건물관리 사업부</span></div>
+      <h3><span class="l-en">Professional Property Management </span><span class="l-ko">전문 건물관리 </span><span class="badge-pill"><span class="l-en">Coming Soon</span><span class="l-ko">준비 중</span></span></h3>
       <p class="card-desc">
-        Expert management of urban residential and commercial buildings in Seoul —
+        <span class="l-en">Expert management of urban residential and commercial buildings in Seoul —
         tenant billing, maintenance coordination, cleaning, and systematic
-        vacancy minimisation. Owner-first, results-driven.
+        vacancy minimisation. Owner-first, results-driven.</span>
+        <span class="l-ko">서울의 도심 주거·상업용 건물을 전문적으로 관리합니다 —
+        임대료 청구, 유지보수 조율, 청소, 그리고 체계적인 공실 최소화까지. 소유주 우선, 성과 중심.</span>
       </p>
       <div class="tags">
-        <span class="tag">Tenant Management</span>
-        <span class="tag">Bill Processing</span>
-        <span class="tag">Maintenance</span>
-        <span class="tag">Cleaning &amp; Upkeep</span>
-        <span class="tag">Vacancy Reduction</span>
-        <span class="tag">24/7 Response</span>
+        <span class="tag"><span class="l-en">Tenant Management</span><span class="l-ko">임차인 관리</span></span>
+        <span class="tag"><span class="l-en">Bill Processing</span><span class="l-ko">관리비 처리</span></span>
+        <span class="tag"><span class="l-en">Maintenance</span><span class="l-ko">유지보수</span></span>
+        <span class="tag"><span class="l-en">Cleaning &amp; Upkeep</span><span class="l-ko">청소 &amp; 관리</span></span>
+        <span class="tag"><span class="l-en">Vacancy Reduction</span><span class="l-ko">공실 감소</span></span>
+        <span class="tag"><span class="l-en">24/7 Response</span><span class="l-ko">24시간 대응</span></span>
       </div>
       <div class="cta-link">
-        Learn More
+        <span class="l-en">Learn More</span><span class="l-ko">자세히 보기</span>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7"
                 stroke-linecap="round" stroke-linejoin="round"/>
@@ -655,23 +673,25 @@
         <img src="cosmetics.png" alt="Cosmetics — Pure Nature Pure Science" loading="lazy">
       </div>
       <div class="card-icon">🌿</div>
-      <div class="card-div">Cosmetics Division</div>
-      <h3>Premium Plant-Powered Skincare <span class="badge-pill">Coming Soon</span></h3>
+      <div class="card-div"><span class="l-en">Cosmetics Division</span><span class="l-ko">화장품 사업부</span></div>
+      <h3><span class="l-en">Premium Plant-Powered Skincare </span><span class="l-ko">프리미엄 식물 유래 스킨케어 </span><span class="badge-pill"><span class="l-en">Coming Soon</span><span class="l-ko">준비 중</span></span></h3>
       <p class="card-desc">
-        Pure plant extracts, pure science. We plan and produce premium skincare —
+        <span class="l-en">Pure plant extracts, pure science. We plan and produce premium skincare —
         deeply hydrating, visibly anti-wrinkle, UV-protective formulas in
-        premium violet glass. No harmful chemicals, dermatologically tested.
+        premium violet glass. No harmful chemicals, dermatologically tested.</span>
+        <span class="l-ko">순수한 식물 추출물, 순수한 과학. 깊은 보습과 눈에 띄는 주름 개선,
+        자외선 차단 포똣러를 프리미엄 바이올렛 글라스에 담아 기획·생산합니다. 유해 화학성분 무첨가, 피부과 테스트 완료.</span>
       </p>
       <div class="tags">
-        <span class="tag">Product Planning</span>
-        <span class="tag">Plant Extracts</span>
-        <span class="tag">Anti-Wrinkle</span>
-        <span class="tag">Deep Hydration</span>
-        <span class="tag">UV Protection</span>
-        <span class="tag">Custom Scent</span>
+        <span class="tag"><span class="l-en">Product Planning</span><span class="l-ko">제품 기획</span></span>
+        <span class="tag"><span class="l-en">Plant Extracts</span><span class="l-ko">식물 추출물</span></span>
+        <span class="tag"><span class="l-en">Anti-Wrinkle</span><span class="l-ko">주름 개선</span></span>
+        <span class="tag"><span class="l-en">Deep Hydration</span><span class="l-ko">깊은 보습</span></span>
+        <span class="tag"><span class="l-en">UV Protection</span><span class="l-ko">자외선 차단</span></span>
+        <span class="tag"><span class="l-en">Custom Scent</span><span class="l-ko">맞춤 향</span></span>
       </div>
       <div class="cta-link">
-        Learn More
+        <span class="l-en">Learn More</span><span class="l-ko">자세히 보기</span>
         <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
           <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.7"
                 stroke-linecap="round" stroke-linejoin="round"/>
@@ -687,97 +707,120 @@
   <div class="ht-inner">
     <span class="ht-eyebrow">
       <span class="dot"></span>
-      Software Division · Holy Texts
+      <span class="l-en">Software Division · Holy Texts</span><span class="l-ko">소프트웨어 사업부 · 성경 텍스트</span>
     </span>
 
     <div class="ht-head">
       <span class="ht-hebrew">תְּמִימָה</span>
     </div>
-    <h2 class="ht-title">Temimah — Toward the Whole Text.</h2>
+    <h2 class="ht-title"><span class="l-en">Temimah — Toward the Whole Text.</span><span class="l-ko">테미마 — 온전한 본문을 향하여.</span></h2>
 
     <p class="ht-lead">
-      In 2026, Yerim Works welcomed <strong>Yerimsoft</strong> (예림소프트) into our Software
+      <span class="l-en">In 2026, Yerim Works welcomed <strong>Yerimsoft</strong> (예림소프트) into our Software
       Division — a studio <strong>founded in 2012</strong> to build Scripture apps trusted
       by readers around the world. Their craft now continues here, under the
       <strong>Temimah</strong> imprint — named for the Psalm that calls the Torah of the LORD
-      <em>temimah</em>: whole, sound, complete.
+      <em>temimah</em>: whole, sound, complete.</span>
+      <span class="l-ko">2026년, 예림웹스는 <strong>예림소프트</strong>(예림소프트)를 소프트웨어 사업부로
+      맞이했습니다 — <strong>2012년에 설립</strong>되어 전 세계 독자들이 신뢰하는 성경 앱을 만들어 온 스튜디오입니다.
+      그들의 작업은 이제 이곳에서 <strong>테미마</strong> 브랜드로 이어집니다 — 여호와의 토라를
+      <em>테미마(temimah)</em>, 곹 온전하고 흥 없으며 완전하다고 부른 시편에서 따온 이름입니다.</span>
     </p>
 
     <figure class="ht-figure">
       <img src="holytexts/temima.png" alt="Temimah — preserving the unbroken chains of Scripture" loading="lazy">
-      <figcaption>Temimah · Preserving the unbroken chains of Scripture — letter by letter, yod by stroke.</figcaption>
+      <figcaption><span class="l-en">Temimah · Preserving the unbroken chains of Scripture — letter by letter, yod by stroke.</span><span class="l-ko">테미마 · 끕기지 않은 성경의 사슬을 지킵니다 — 한 글자 한 글자, 요드 한 획까지.</span></figcaption>
     </figure>
 
     <p class="ht-body">
-      We work at one of the most sensitive seams in religious publishing: faithfully
+      <span class="l-en">We work at one of the most sensitive seams in religious publishing: faithfully
       presenting the Hebrew Bible (Tanakh) without diminishing Jewish identity, while
       remaining respectful to Christian readers. Few people realise that the chapter-
       and verse-divisions of the Hebrew text differ from common Christian translations
       in close to <strong>1,200 places</strong>. Rather than hide those differences, we make
       them transparent — honoring the Masoretic tradition as our foundation while
-      respecting every reader's heritage.
+      respecting every reader's heritage.</span>
+      <span class="l-ko">우리는 종교 출판에서 가장 민감한 지점 중 하나에서 일합니다. 곧 유대인의 정체성을
+      훼손하지 않으면서 히브리 성경(타나크)을 충실히 제시하고, 동시에 기독교 독자를 존중하는 일입니다.
+      히브리 본문의 장·절 구분이 일반적인 기독교 번역과 거의 <strong>1,200곳</strong>에서 다르다는 사실을 아는 이는 드뭅니다.
+      우리는 그 차이를 숨기지 않고 투명하게 드러냅니다 — 마소라 전통을 토대로 삼으면서도 모든 독자의 유산을 존중합니다.</span>
     </p>
 
     <div class="ht-verse">
-      <p>"The Torah of the LORD is <em>temimah</em> — whole, perfect — reviving the soul."</p>
-      <cite>— Psalm 19:8 (תּוֹרַת יְהוָה תְּמִימָה)</cite>
+      <p><span class="l-en">"The Torah of the LORD is <em>temimah</em> — whole, perfect — reviving the soul."</span><span class="l-ko">"여호와의 토라는 <em>테미마</em>하여 — 온전하고 완전하여 — 영혼을 소생시킵니다."</span></p>
+      <cite><span class="l-en">— Psalm 19:8 (תּוֹרַת יְהוָה תְּמִימָה)</span><span class="l-ko">— 시편 19:8 (תּוֹרַת יְהוָה תְּמִימָה)</span></cite>
     </div>
 
     <p class="ht-body">
-      That word names our aim. <strong>Tradition is kept</strong> — yet through later scholarship
+      <span class="l-en">That word names our aim. <strong>Tradition is kept</strong> — yet through later scholarship
       we draw ever nearer to the earliest authorial voice. We treasure the great
       witnesses of the Masoretic transmission, the Leningrad and Aleppo codices, even
       as careful study sometimes points toward a more original reading — a handful of
       vowel-points (<em>niqqud</em>) among them. We do not overturn the tradition; we let
-      the text grow more complete, letter by letter, <em>yod</em> by stroke.
+      the text grow more complete, letter by letter, <em>yod</em> by stroke.</span>
+      <span class="l-ko">그 단어가 우리의 지향을 이름 짓습니다. <strong>전통은 지켜집니다</strong> — 그러면서도 후대의 학문을 통해
+      우리는 가장 이른 저자의 목소리에 더욱 가까이 다가갑니다. 우리는 마소라 전승의 위대한 증인들,
+      곧 레닌그라드 사본과 알레포 사본을 소중히 여깁니다. 세심한 연구가 때로 더 본래적인 독법
+      — 그중 몇몇 모음 부호(<em>니쿠드</em>) — 을 가리킬 때에도 그렇습니다. 우리는 전통을 뒤엎지 않습니다.
+      다만 본문이 한 글자 한 글자, <em>요드</em> 한 획씩 더 온전해지도록 합니다.</span>
     </p>
 
     <p class="ht-body">
-      This is not a book printed once and closed. In our flagship app, <strong>Shalom
+      <span class="l-en">This is not a book printed once and closed. In our flagship app, <strong>Shalom
       Tanach</strong>, the work ships as the <strong>Live Tanach Edition</strong> — a text that keeps
       moving. As scholars and readers weigh in, in support and in challenge, each
       release can refine a reading further toward the original. The edition is built
-      to grow more exact over time, never to stand frozen.
+      to grow more exact over time, never to stand frozen.</span>
+      <span class="l-ko">이것은 한 번 인쇄되고 닫히는 책이 아닙니다. 우리의 대표 앱 <strong>샬롬 타나크</strong>에서
+      이 작업은 <strong>라이브 타나크 에디션</strong>으로 출시됩니다 — 계속 움직이는 본문입니다.
+      학자와 독자들이 지지와 반론으로 의견을 더할 때마다, 각 릴리스는 독법을 원문에 더 가깝게 다듬어 갈 수 있습니다.
+      이 에디션은 시간이 흐를수록 더 정확해지도록 설계되었으며, 결코 얼어붙은 채 머물지 않습니다.</span>
     </p>
 
     <div class="ht-verse">
-      <p>"Truly, until heaven and earth pass away, not one <em>yod</em>, not one
-        stroke of a letter, will pass from the Torah."</p>
-      <cite>— Yeshua of Nazareth (יֵשַׁוּע), a first-century Jewish teacher</cite>
+      <p><span class="l-en">"Truly, until heaven and earth pass away, not one <em>yod</em>, not one
+        stroke of a letter, will pass from the Torah."</span><span class="l-ko">"진실로 천지가 없어지기 전에는 토라에서 <em>요드</em> 하나,
+        획 하나도 결코 없어지지 않을 것입니다."</span></p>
+      <cite><span class="l-en">— Yeshua of Nazareth (יֵשַׁוּע), a first-century Jewish teacher</span><span class="l-ko">— 나사렛 예수아(יֵשַׁוּע), 1세기 유대 교사</span></cite>
     </div>
 
     <p class="ht-body">
-      Whether read in the synagogue or the church, that reverence for the text is
+      <span class="l-en">Whether read in the synagogue or the church, that reverence for the text is
       shared ground. Where centuries of transmission left scribal traces — such as the
       well-known reading at <strong>Genesis 18:22</strong> — we study, document, and let the
-      text speak for itself, letter by letter, <em>yod</em> by stroke.
+      text speak for itself, letter by letter, <em>yod</em> by stroke.</span>
+      <span class="l-ko">회당에서 읽히든 교회에서 읽히든, 본문을 향한 그 경외는 공유된 토대입니다.
+      수 세기의 전승이 서기관의 흔적을 남긴 곳 — 이를테면 잘 알려진 <strong>창세기 18:22</strong>의 독법 — 에서
+      우리는 연구하고 기록하며, 본문이 한 글자 한 글자, <em>요드</em> 한 획씩 스스로 말하게 합니다.</span>
     </p>
 
     <div class="ht-stats">
       <div class="ht-stat">
         <div class="num">2012</div>
-        <div class="lbl">Founded</div>
+        <div class="lbl"><span class="l-en">Founded</span><span class="l-ko">설립</span></div>
       </div>
       <div class="ht-stat">
         <div class="num">~1,200</div>
-        <div class="lbl">Versification Bridges</div>
+        <div class="lbl"><span class="l-en">Versification Bridges</span><span class="l-ko">장절 대응 지점</span></div>
       </div>
       <div class="ht-stat">
         <div class="num">Live</div>
-        <div class="lbl">Tanach Edition</div>
+        <div class="lbl"><span class="l-en">Tanach Edition</span><span class="l-ko">타나크 에디션</span></div>
       </div>
     </div>
 
     <div class="ht-apps">
-      <span class="ht-app">Shalom Tanach · Live Tanach Edition <span>שלום תנ״ך</span></span>
+      <span class="ht-app">Shalom Tanach · <span class="l-en">Live Tanach Edition</span><span class="l-ko">라이브 타나크 에디션</span> <span>שלום תנ״ך</span></span>
       <span class="ht-app">Woorimal <span>우리말통독성경</span></span>
-      <span class="ht-app">Hebrew Audio Bible</span>
-      <span class="ht-app">Multilingual Scriptures</span>
+      <span class="ht-app"><span class="l-en">Hebrew Audio Bible</span><span class="l-ko">히브리어 오디오 성경</span></span>
+      <span class="ht-app"><span class="l-en">Multilingual Scriptures</span><span class="l-ko">다국어 성경</span></span>
     </div>
 
     <p class="ht-foot">
-      <strong>Temimah</strong> is a Holy Texts studio of Yerim Works Inc., Software Division.
-      Formerly Yerimsoft (예림소프트 / yearimsoft).
+      <span class="l-en"><strong>Temimah</strong> is a Holy Texts studio of Yerim Works Inc., Software Division.
+      Formerly Yerimsoft (예림소프트 / yearimsoft).</span>
+      <span class="l-ko"><strong>테미마</strong>는 예림웍스 주식회사 소프트웨어 사업부의 성경 텍스트 스튜디오입니다.
+      옛 예림소프트(예림소프트 / yearimsoft).</span>
     </p>
   </div>
 </section>
@@ -785,27 +828,30 @@
 <!-- ABOUT -->
 <section class="about" id="about">
   <div class="about-copy">
-    <h2>Built for the long run.</h2>
+    <h2><span class="l-en">Built for the long run.</span><span class="l-ko">오래도록 지속되도록.</span></h2>
     <p>
-      Yerim Works Inc. (예림웍스 주식회사) is a multi-division company
+      <span class="l-en">Yerim Works Inc. (예림웍스 주식회사) is a multi-division company
       headquartered in Seoul, South Korea. We combine technology expertise,
       real estate management know-how, and cosmetic science to create
       businesses that deliver lasting value to clients, tenants, and
-      consumers alike.
+      consumers alike.</span>
+      <span class="l-ko">예림웍스 주식회사는 대한민국 서울에 본사를 둔 다부문 기업입니다.
+      우리는 기술 전문성, 부동산 관리 노하우, 화장품 과학을 결합하여 고객과 임차인,
+      소비자 모두에게 지속적인 가치를 전하는 사업을 만듭니다.</span>
     </p>
   </div>
   <div class="stats">
     <div>
       <div class="stat-num">3</div>
-      <div class="stat-label">Divisions</div>
+      <div class="stat-label"><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></div>
     </div>
     <div>
       <div class="stat-num">8+</div>
-      <div class="stat-label">Software Services</div>
+      <div class="stat-label"><span class="l-en">Software Services</span><span class="l-ko">소프트웨어 서비스</span></div>
     </div>
     <div>
       <div class="stat-num">24/7</div>
-      <div class="stat-label">Support</div>
+      <div class="stat-label"><span class="l-en">Support</span><span class="l-ko">지원</span></div>
     </div>
   </div>
 </section>
@@ -814,47 +860,50 @@
 <footer id="contact">
   <div class="footer-brand">
     <span class="logo-f">Yerim<em>Works</em> Inc.</span>
-    <p>예림웍스 주식회사<br>Seoul, Republic of Korea</p>
+    <p><span class="l-en">예림웍스 주식회사<br>Seoul, Republic of Korea</span><span class="l-ko">예림웍스 주식회사<br>대한민국 서울</span></p>
   </div>
 
   <div class="footer-col">
-    <h4>Software</h4>
+    <h4><span class="l-en">Software</span><span class="l-ko">소프트웨어</span></h4>
     <ul>
-      <li><a href="software.html">App Development</a></li>
-      <li><a href="software.html">UI/UX &amp; CI Design</a></li>
-      <li><a href="software.html">Mobile Web Creation</a></li>
-      <li><a href="software.html">Code Review &amp; Enhancement</a></li>
-      <li><a href="software.html">App Maintenance</a></li>
+      <li><a href="software.html"><span class="l-en">App Development</span><span class="l-ko">앱 개발</span></a></li>
+      <li><a href="software.html"><span class="l-en">UI/UX &amp; CI Design</span><span class="l-ko">UI/UX &amp; CI 디자인</span></a></li>
+      <li><a href="software.html"><span class="l-en">Mobile Web Creation</span><span class="l-ko">모바일 웹 제작</span></a></li>
+      <li><a href="software.html"><span class="l-en">Code Review &amp; Enhancement</span><span class="l-ko">코드 리뷰 &amp; 개선</span></a></li>
+      <li><a href="software.html"><span class="l-en">App Maintenance</span><span class="l-ko">앱 유지보수</span></a></li>
     </ul>
   </div>
 
   <div class="footer-col">
-    <h4>Divisions</h4>
+    <h4><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></h4>
     <ul>
-      <li><a href="software.html">Software</a></li>
-      <li><a href="#holy-texts">Holy Texts · Temimah</a></li>
-      <li><a href="#divisions">Building Management</a></li>
-      <li><a href="#divisions">Cosmetics</a></li>
+      <li><a href="software.html"><span class="l-en">Software</span><span class="l-ko">소프트웨어</span></a></li>
+      <li><a href="#holy-texts"><span class="l-en">Holy Texts · Temimah</span><span class="l-ko">성경 텍스트 · 테미마</span></a></li>
+      <li><a href="#divisions"><span class="l-en">Building Management</span><span class="l-ko">건물관리</span></a></li>
+      <li><a href="#divisions"><span class="l-en">Cosmetics</span><span class="l-ko">화장품</span></a></li>
     </ul>
   </div>
 
   <div class="footer-col">
-    <h4>Contact</h4>
+    <h4><span class="l-en">Contact</span><span class="l-ko">문의</span></h4>
     <ul>
-      <li>28 Saemunan-ro 5ga-gil, Jongno-gu, Seoul, Republic of Korea</li>
+      <li><span class="l-en">28 Saemunan-ro 5ga-gil, Jongno-gu, Seoul, Republic of Korea</span><span class="l-ko">대한민국 서울특별시 종로구 새문안로5가길 28</span></li>
       <!-- 전화번호 (모바일에서 누르면 바로 전화 앱으로 연결) -->
-      <li><a href="tel:+8227337555">Call: +82-2-733-7555</a></li>
+      <li><a href="tel:+8227337555"><span class="l-en">Call: +82-2-733-7555</span><span class="l-ko">전화: +82-2-733-7555</span></a></li>
       <li><a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a></li>
-      <li>🏢 DUNS Number: 696951620</li>
-      <li><a href="#about">About Us</a></li>
+      <li><span class="l-en">🏢 DUNS Number: 696951620</span><span class="l-ko">🏢 DUNS 번호: 696951620</span></li>
+      <li><a href="#about"><span class="l-en">About Us</span><span class="l-ko">회사소개</span></a></li>
     </ul>
   </div>
 </footer>
 
 <div class="footer-bar">
-  <p>© 2026 Yerim Works Inc. (예림웍스 주식회사). All rights reserved.</p>
-  <p>Seoul, Republic of Korea</p>
+  <p><span class="l-en">© 2026 Yerim Works Inc. (예림웍스 주식회사). All rights reserved.</span><span class="l-ko">© 2026 예림웍스 주식회사. All rights reserved.</span></p>
+  <p><span class="l-en">Seoul, Republic of Korea</span><span class="l-ko">대한민국 서울</span></p>
 </div>
 
+<script>
+(function(){var KEY='yw_lang';function apply(l,save){if(save){try{localStorage.setItem(KEY,l);}catch(e){}}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-yw-lang')===l?'true':'false');});}document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();apply(a.getAttribute('data-yw-lang'),true);});});apply(document.documentElement.getAttribute('data-lang')||'en',false);})();
+</script>
 </body>
 </html>
