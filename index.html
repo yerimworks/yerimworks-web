@@ -912,7 +912,7 @@
 </div>
 
 <script>
-(function(){var KEY='yw_lang';function apply(l,save){if(save){try{localStorage.setItem(KEY,l);}catch(e){}}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-yw-lang')===l?'true':'false');});}document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();apply(a.getAttribute('data-yw-lang'),true);});});apply(document.documentElement.getAttribute('data-lang')||'en',false);})();
+(function(){var KEY='yw_lang';var swLinks=Array.prototype.slice.call(document.querySelectorAll('a[href="software.html"]'));function apply(l,save){if(save){try{localStorage.setItem(KEY,l);}catch(e){}}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-yw-lang')===l?'true':'false');});swLinks.forEach(function(a){a.setAttribute('href',l==='ko'?'products.html':'software.html');});}document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();apply(a.getAttribute('data-yw-lang'),true);});});apply(document.documentElement.getAttribute('data-lang')||'en',false);})();
 </script>
 </body>
 </html>
