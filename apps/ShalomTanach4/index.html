@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>샬롬 타나크 · 사용 안내</title>
+<meta name="description" content="히브리어 성경(타나크) 원문을 읽고, 정통 세파르디 음성으로 듣고, 내 언어로 나란히 보는 앱 — 샬롬 타나크 사용 안내">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d0d18;
+    --navy2:#111120;
+    --gold:#d4a830;
+    --gold-soft:#e6c869;
+    --ink:#f0f0f8;
+    --paper:#07070d;
+    --paper2:#111120;
+    --line:rgba(212,168,48,.22);
+    --muted:#9a9ab8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+
+  /* ── Nav ──────────────────────────────── */
+  .site-nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 48px;
+    background:rgba(7,7,13,0.85);backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(255,255,255,0.07);
+  }
+  .site-nav .logo{font-size:1rem;font-weight:800;letter-spacing:0.04em;color:var(--ink);text-decoration:none;}
+  .site-nav .logo em{color:#3b82f6;font-style:normal;}
+  .site-nav .back{color:var(--muted);text-decoration:none;font-size:0.82rem;font-weight:600;transition:color .2s;}
+  .site-nav .back:hover{color:var(--ink);}
+  @media (max-width:640px){.site-nav{padding:14px 20px;}}
+
+  /* ── Hero ─────────────────────────────── */
+  .hero{
+    background:radial-gradient(120% 120% at 50% 0%,rgba(212,168,48,0.10) 0%,var(--paper) 70%);
+    color:#fff;
+    text-align:center;
+    padding:120px 22px 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero .star{font-size:34px;color:var(--gold);}
+  .hero h1{
+    font-size:clamp(28px,6vw,44px);
+    letter-spacing:.5px;
+    margin:12px 0 6px;
+    font-weight:800;
+  }
+  .hero .heb{
+    font-family:"Times New Roman",serif;
+    direction:rtl;
+    font-size:clamp(22px,5vw,30px);
+    color:var(--gold-soft);
+    margin-bottom:14px;
+  }
+  .hero p{
+    max-width:640px;margin:0 auto;
+    color:rgba(255,255,255,.82);
+    font-size:clamp(15px,2.4vw,18px);
+  }
+  .hero .tag{
+    display:inline-block;margin-top:22px;padding:7px 16px;
+    border:1px solid var(--gold);border-radius:30px;
+    color:var(--gold-soft);font-size:13px;letter-spacing:.4px;
+  }
+
+  /* ── Layout ───────────────────────────── */
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px;}
+  section{padding:46px 0 6px;}
+  .kicker{
+    color:var(--gold);font-weight:700;font-size:13px;
+    letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;
+  }
+  h2{
+    font-size:clamp(22px,4vw,30px);
+    color:var(--ink);margin-bottom:8px;font-weight:800;
+  }
+  .lead{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:620px;}
+
+  /* ── Cards ────────────────────────────── */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .card{
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:16px;padding:22px 20px;
+    box-shadow:0 2px 14px rgba(0,0,0,.35);
+  }
+  .card .ic{font-size:26px;display:block;margin-bottom:10px;}
+  .card h3{font-size:17px;margin-bottom:6px;color:var(--ink);}
+  .card p{font-size:14.5px;color:var(--muted);line-height:1.68;}
+
+  /* ── Numbered steps ───────────────────── */
+  .steps{counter-reset:step;display:grid;gap:14px;}
+  .step{
+    display:flex;gap:16px;align-items:flex-start;
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;
+  }
+  .step::before{
+    counter-increment:step;content:counter(step);
+    flex:0 0 34px;height:34px;border-radius:50%;
+    background:var(--navy);color:var(--gold);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:15px;
+  }
+  .step h3{font-size:16px;margin-bottom:3px;}
+  .step p{font-size:14.5px;color:var(--muted);}
+
+  /* ── Voice pills ──────────────────────── */
+  .voice-row{display:grid;gap:12px;}
+  .voice{
+    background:var(--navy2);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .voice .badge{
+    flex:0 0 auto;font-size:12px;font-weight:700;
+    background:var(--navy);color:var(--gold);
+    border:1px solid var(--line);
+    padding:5px 11px;border-radius:20px;white-space:nowrap;
+  }
+  .voice h3{font-size:16px;margin-bottom:3px;}
+  .voice p{font-size:14px;color:var(--muted);}
+
+  /* ── Language chips ───────────────────── */
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px;}
+  .chip{
+    background:var(--paper2);border:1px solid var(--line);
+    border-radius:22px;padding:8px 15px;font-size:14px;font-weight:600;
+  }
+  .chip small{color:var(--muted);font-weight:400;}
+
+  /* ── Callout ──────────────────────────── */
+  .note{
+    background:linear-gradient(180deg,var(--navy2),var(--navy));
+    border-left:4px solid var(--gold);
+    border-radius:10px;padding:16px 18px;margin:18px 0;
+    font-size:14.5px;color:var(--ink);
+  }
+  .note b{color:var(--ink);}
+
+  /* ── FAQ ──────────────────────────────── */
+  details{
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:12px;padding:4px 18px;margin-bottom:10px;
+  }
+  summary{
+    cursor:pointer;padding:14px 0;font-weight:700;font-size:15.5px;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--gold);font-size:22px;font-weight:400;}
+  details[open] summary::after{content:"–";}
+  details p{padding:0 0 16px;color:var(--muted);font-size:14.5px;}
+
+  /* ── Footer ───────────────────────────── */
+  footer{
+    background:var(--navy);color:rgba(255,255,255,.7);
+    text-align:center;padding:40px 20px;margin-top:50px;
+    border-top:1px solid var(--line);
+  }
+  footer .heb{font-family:"Times New Roman",serif;direction:rtl;color:var(--gold-soft);font-size:22px;margin-bottom:8px;}
+  footer a{color:var(--gold-soft);text-decoration:none;}
+  footer .small{font-size:12.5px;color:rgba(255,255,255,.45);margin-top:14px;}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="logo" href="../../index.html">Yerim<em>Works</em> Inc.</a>
+  <a class="back" href="../../index.html">← 홈으로</a>
+</nav>
+
+<header class="hero">
+  <div class="star">✡</div>
+  <div class="heb">שָׁלוֹם תַּנַ״ךְ</div>
+  <h1>샬롬 타나크</h1>
+  <p>히브리어 성경(타나크) <b>원문</b>을 읽고, 정통 <b>세파르디 음성</b>으로 듣고,<br>내 언어로 <b>나란히</b> 보는 성경 앱입니다.</p>
+  <span class="tag">처음 오셨나요? 이 안내만 읽으면 충분합니다</span>
+</header>
+
+<main class="wrap">
+
+  <!-- 이 앱은 -->
+  <section>
+    <div class="kicker">이 앱은</div>
+    <h2>고대 히브리어 성경을, 오늘의 나에게</h2>
+    <p class="lead">창세기부터 역대기까지 타나크 전권을 담았습니다. 히브리어를 몰라도 괜찮습니다 — 원문을 눈으로 보며, 정확한 발음을 귀로 듣고, 익숙한 내 언어로 뜻을 함께 확인할 수 있습니다.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">📖</span>
+        <h3>타나크 원문</h3>
+        <p>마소라 본문을 절 단위로 제공합니다. 단어를 누르면 뜻과 문법(형태 분석)을 바로 볼 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🎙️</span>
+        <h3>정통 발음 낭독</h3>
+        <p>세파르디 전통 발음으로 성경을 들려줍니다. 실제 랍비 녹음과 AI 음성을 모두 지원합니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🌍</span>
+        <h3>내 언어로 나란히</h3>
+        <p>한국어를 비롯한 7개 언어를 히브리어와 한 절씩 번갈아 보고 들을 수 있습니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 시작하기 -->
+  <section>
+    <div class="kicker">3분이면 시작</div>
+    <h2>이렇게 사용하세요</h2>
+    <p class="lead">복잡한 설정 없이 바로 읽고 들을 수 있습니다.</p>
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>책 · 장 · 절 고르기</h3>
+          <p>목록에서 읽고 싶은 책과 장을 선택하면 히브리어 원문이 나타납니다. 위·아래 화살표로 이전·다음 장으로 넘어갑니다.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>절을 눌러 듣기</h3>
+          <p>어느 절이든 한 번 누르면 그 절부터 낭독이 시작됩니다. 낭독 중인 절은 화면에서 밝게 표시되고, 장이 끝나면 다음 장으로 자동으로 이어집니다.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>단어의 뜻이 궁금하면</h3>
+          <p>히브리어 단어를 누르면 사전 뜻과 문법 정보(품사·어형)가 열립니다. 히브리어를 배우는 분께 특히 유용합니다.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>설정에서 나만의 화면 만들기</h3>
+          <p>글꼴·색상·속도·음성·언어를 자유롭게 조합하세요. 이 세상에서 오직 나만의 방식으로 타나크를 읽게 됩니다.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 히브리어 음성 -->
+  <section>
+    <div class="kicker">히브리어 음성 (Heb Voices)</div>
+    <h2>세 가지 낭독 방식</h2>
+    <p class="lead">설정 → <b>Heb Voices</b> 탭에서 원하는 음성을 고르세요. 각 음성은 눌러서 미리 들어볼 수 있습니다.</p>
+    <div class="voice-row">
+      <div class="voice">
+        <span class="badge">Recordings</span>
+        <div>
+          <h3>실제 랍비 녹음 (세파르디 음성)</h3>
+          <p>사람이 직접 낭독한 정통 세파르디 발음입니다. 가장 자연스럽고 아름다운 낭독이며, 절마다 정확히 맞춰 재생됩니다. <small>(다니엘·에스라 등 일부 아람어 구절은 녹음이 없습니다.)</small></p>
+        </div>
+      </div>
+      <div class="voice">
+        <span class="badge">Sephardic&nbsp;TTS</span>
+        <div>
+          <h3>내장 AI 음성</h3>
+          <p>앱에 내장된 인공지능 음성으로, 인터넷 없이도 작동합니다. 어떤 구절이든 즉시 히브리어로 읽어 줍니다.</p>
+        </div>
+      </div>
+      <div class="voice">
+        <span class="badge">System&nbsp;TTS</span>
+        <div>
+          <h3>기기 기본 히브리어 음성</h3>
+          <p>휴대폰에 설치된 히브리어 음성을 사용합니다. <small>합성 음성은 복잡한 성경 히브리어를 간혹 다르게 읽을 수 있습니다.</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="note">💡 <b>속도 조절</b> — 각 음성 아래의 슬라이더로 낭독 속도를 자유롭게 바꿀 수 있습니다. 천천히 따라 읽기에도, 빠르게 통독하기에도 좋습니다.</div>
+  </section>
+
+  <!-- 제2언어 -->
+  <section>
+    <div class="kicker">제2언어 (2nd Lang)</div>
+    <h2>내 언어로 나란히 읽고 듣기</h2>
+    <p class="lead">설정 → <b>2nd Lang</b> 탭에서 언어를 고르면, 히브리어 아래에 번역이 함께 표시됩니다. 낭독할 때도 한 절씩 번갈아 들려줍니다.</p>
+    <div class="chips">
+      <span class="chip">🇰🇷 한국어</span>
+      <span class="chip">🇬🇧 English <small>영어</small></span>
+      <span class="chip">🇷🇺 Русский <small>러시아어</small></span>
+      <span class="chip">🇸🇦 العربية <small>아랍어</small></span>
+      <span class="chip">🇪🇹 አማርኛ <small>암하릭어</small></span>
+      <span class="chip">🇫🇷 Français <small>프랑스어</small></span>
+      <span class="chip">✡ יידיש <small>이디시어</small></span>
+    </div>
+    <div class="cards" style="margin-top:22px;">
+      <div class="card">
+        <span class="ic">🔊</span>
+        <h3>번역도 소리로</h3>
+        <p><b>Read 2nd language aloud</b>를 켜면 히브리어에 이어 번역도 음성으로 읽어 줍니다. 끄면 히브리어만 낭독합니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🔀</span>
+        <h3>읽는 순서 선택</h3>
+        <p><b>Hebrew first</b>를 켜면 히브리어 → 번역 순서로, 끄면 번역 → 히브리어 순서로 들려줍니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🎚️</span>
+        <h3>번역 음성 · 속도</h3>
+        <p>번역 언어별로 음성을 고르고 속도를 조절할 수 있습니다. 발음을 미리 들어보고 마음에 드는 목소리를 선택하세요.</p>
+      </div>
+    </div>
+    <div class="note">✦ <b>이디시어</b>는 히브리 문자를 쓰지만 발음 체계가 완전히 달라, 현재는 화면 표시만 지원하고 음성 낭독은 준비 중입니다. 이디시어를 선택하면 히브리어만 낭독됩니다.</div>
+  </section>
+
+  <!-- 꾸미기 -->
+  <section>
+    <div class="kicker">글꼴 · 색상 (Fonts · Theme)</div>
+    <h2>보기 편한 나만의 화면</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">🔠</span>
+        <h3>글자 크기와 서체</h3>
+        <p><b>Fonts</b> 탭에서 히브리어 글자 크기를 키우거나 줄이고, 서체(일반/세리프)를 바꿀 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">💎</span>
+        <h3>호셴 보석 색상</h3>
+        <p><b>Theme</b> 탭에서 대제사장 흉패(호셴)의 열두 보석에서 영감받은 색상 테마를 고를 수 있습니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🔎</span>
+        <h3>단어 검색</h3>
+        <p>찾고 싶은 단어를 검색하면 해당 절로 바로 이동하고, 그 단어가 밝게 표시됩니다.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 후원 -->
+  <section>
+    <div class="kicker">후원 (Support)</div>
+    <h2>이 프로젝트를 함께 세워 주세요</h2>
+    <p class="lead">읽기 · 검색 · 번역 기능은 <b>모두 무료</b>입니다. 세파르디 음성 학습과 새로운 언어 번역에는 매일 GPU 연산과 서버 비용이 듭니다.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">🖥️</span>
+        <h3>서버 · 스트리밍</h3>
+        <p>전 세계 어디서나 빠르고 안정적으로 타나크 음성을 들을 수 있도록 서버를 운영합니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🧠</span>
+        <h3>AI 음성 학습</h3>
+        <p>더 자연스러운 히브리어 발음을 위해 GPU로 딥러닝 모델을 훈련합니다.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🏛️</span>
+        <h3>명예의 전당</h3>
+        <p>후원해 주신 분은 이름으로 기록됩니다(원하시면 익명으로). 여러분이 도운 사용자에게 그 헌신이 전해집니다.</p>
+      </div>
+    </div>
+    <div class="note">"וְשִׁנַּנְתָּם לְבָנֶיךָ" — <b>"네 자녀에게 부지런히 가르치라"</b> (신명기 6:7). 후원은 이 성경 번역 프로젝트의 개발과 운영에 쓰입니다.</div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="kicker">자주 묻는 질문</div>
+    <h2>궁금한 점</h2>
+
+    <details>
+      <summary>히브리어를 전혀 몰라도 쓸 수 있나요?</summary>
+      <p>네. 제2언어를 한국어로 설정하면 히브리어와 우리말 번역을 나란히 보고 들을 수 있습니다. 단어를 눌러 뜻을 확인할 수도 있어, 히브리어를 처음 배우는 분께도 좋습니다.</p>
+    </details>
+
+    <details>
+      <summary>인터넷 없이도 들을 수 있나요?</summary>
+      <p>네. 내장 AI 음성(Sephardic TTS)은 인터넷 없이 작동합니다. 실제 랍비 녹음은 스트리밍으로 재생되며, 다운로드해 두면 오프라인에서도 들을 수 있습니다.</p>
+    </details>
+
+    <details>
+      <summary>낭독이 멈추거나 번역 음성이 안 나와요.</summary>
+      <p>번역 음성 서버가 일시적으로 응답하지 않으면, 앱이 자동으로 히브리어만 낭독하도록 전환하고 짧은 안내를 보여 줍니다. 잠시 후 재생 버튼을 다시 누르면 번역 음성을 다시 시도합니다. 히브리어 음성이 하나도 없다는 안내가 나오면, 휴대폰 설정에서 히브리어 음성 데이터를 추가로 설치해 주세요.</p>
+    </details>
+
+    <details>
+      <summary>번역 순서를 바꾸고 싶어요.</summary>
+      <p>설정 → 2nd Lang 탭에서 <b>Hebrew first</b>를 켜고 끄면 됩니다. 켜면 히브리어 다음에 번역, 끄면 번역 다음에 히브리어를 들려줍니다.</p>
+    </details>
+
+    <details>
+      <summary>모든 기능이 유료인가요?</summary>
+      <p>아닙니다. 읽기 · 검색 · 번역 · 내장 음성 낭독은 모두 무료입니다. 실제 랍비 녹음 스트리밍/다운로드와 후원만 선택 사항입니다.</p>
+    </details>
+  </section>
+
+</main>
+
+<!-- 개발 의뢰 CTA -->
+<section style="max-width:860px;margin:40px auto 0;padding:0 20px;">
+  <div style="background:linear-gradient(135deg,rgba(59,130,246,0.12),rgba(59,130,246,0.03));border:1px solid rgba(59,130,246,0.3);border-radius:20px;padding:38px 30px;text-align:center;">
+    <div style="font-size:13px;font-weight:700;letter-spacing:2px;color:#3b82f6;text-transform:uppercase;margin-bottom:8px;">Yerim Works 소프트웨어 사업부</div>
+    <h2 style="font-size:clamp(20px,4vw,28px);font-weight:800;margin-bottom:10px;">이 앱의 완성도가 마음에 드셨나요?</h2>
+    <p style="color:var(--muted);font-size:15px;max-width:540px;margin:0 auto 24px;line-height:1.8;">샴롬 타나크는 기획부터 디자인, 개발, AI 음성, 운영까지 예림웍스가 직접 만들었습니다.<br>여러분의 앱도 이런 완성도로 만들어 드립니다.</p>
+    <a href="../../products.html" style="display:inline-block;padding:13px 28px;background:#3b82f6;color:#fff;border-radius:10px;text-decoration:none;font-size:15px;font-weight:700;box-shadow:0 4px 20px rgba(59,130,246,0.4);">개발 의뢰하기 →</a>
+    <div style="margin-top:14px;"><a href="../../apps.html" style="color:var(--muted);font-size:13.5px;text-decoration:none;">예림웍스의 다른 앱 보기 →</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="heb">שָׁלוֹם</div>
+  <div>샬롬 타나크 · Shalom Tanach</div>
+  <div style="margin-top:8px;"><a href="https://yerimworks.com">yerimworks.com</a></div>
+  <div class="small">© 2026 예림웍스 주식회사 (Yerim Works Inc.) · Seoul, Korea</div>
+</footer>
+
+</body>
+</html>
