@@ -1,0 +1,949 @@
+<!DOCTYPE html>
+<html lang="ko" data-lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- 기부금품 모집 등록 완료 전까지 비공개(지인 공유용): 검색엔진 색인 차단 -->
+  <meta name="robots" content="noindex, nofollow">
+  <title>Rapha Project — 라파 프로젝트 · Yerim Works Inc.</title>
+  <meta name="description" content="Rapha Project — Healing. Restoring. Returning Home. 치료받을 길이 없는 이들을 한국으로 데려와 치료하고, 살아서 가족의 품으로 돌려보내는 예림웍스의 국제 의료지원 사업입니다.">
+  <meta property="og:title" content="Rapha Project — 치유. 회복. 그리고 집으로.">
+  <meta property="og:description" content="이 사람의 한 달 월급, 5달러를 보내주세요. 3만 명이 모이면 한 생명이 삽니다.">
+  <meta property="og:image" content="https://yerimworks.com/images/rapha_hero.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --bg:      #07070d;
+      --bg2:     #0d0d18;
+      --surface: #111120;
+      --border:  rgba(255,255,255,0.07);
+      --text:    #f0f0f8;
+      --muted:   #7070a0;
+      --blue:    #3b82f6;
+      --blue-g:  rgba(59,130,246,0.25);
+      /* Rapha palette — from the logo */
+      --navy:    #24466e;
+      --teal:    #7fb6c2;
+      --teal-g:  rgba(127,182,194,0.22);
+      --sand:    #d4b896;
+      --sand-g:  rgba(212,184,150,0.18);
+      --warm:    #e8a25c;
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Inter', system-ui, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+
+    /* ── NAV ── */
+    nav {
+      position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+      display: flex; align-items: center; justify-content: space-between;
+      padding: 18px 64px;
+      background: rgba(7,7,13,0.85);
+      backdrop-filter: blur(16px);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-logo {
+      font-size: 1rem; font-weight: 800;
+      letter-spacing: 0.04em; color: var(--text);
+      text-decoration: none;
+    }
+    .nav-logo em { color: var(--blue); font-style: normal; }
+    nav ul { list-style: none; display: flex; gap: 32px; align-items: center; }
+    nav a {
+      color: var(--muted); text-decoration: none;
+      font-size: 0.8rem; font-weight: 600;
+      letter-spacing: 0.06em; text-transform: uppercase;
+      transition: color 0.2s;
+    }
+    nav a:hover { color: var(--text); }
+    .nav-cta {
+      padding: 9px 20px;
+      background: var(--teal);
+      border-radius: 8px;
+      color: #07131a !important;
+      font-weight: 800 !important;
+      letter-spacing: 0.02em !important;
+      text-transform: none !important;
+      font-size: 0.82rem !important;
+      transition: background 0.2s, transform 0.15s !important;
+    }
+    .nav-cta:hover { background: #9fcdd7; transform: translateY(-1px); }
+
+    /* ── HERO ── */
+    .hero {
+      min-height: 92vh;
+      display: flex; flex-direction: column;
+      align-items: center; justify-content: center;
+      text-align: center;
+      padding: 150px 40px 110px;
+      position: relative; overflow: hidden;
+    }
+    .hero-photo {
+      position: absolute; inset: 0;
+      background: url('images/rapha_hero.png') center 32% / cover no-repeat;
+      opacity: 0.55;
+      -webkit-mask-image: radial-gradient(ellipse 95% 85% at 50% 20%, black 25%, transparent 78%);
+      mask-image: radial-gradient(ellipse 95% 85% at 50% 20%, black 25%, transparent 78%);
+    }
+    .hero-tint {
+      position: absolute; inset: 0;
+      background:
+        linear-gradient(to bottom, rgba(7,7,13,0.45) 0%, rgba(7,7,13,0.55) 45%, rgba(7,7,13,0.92) 82%, var(--bg) 100%),
+        radial-gradient(ellipse 60% 45% at 50% 35%, rgba(36,70,110,0.28) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-inner { position: relative; z-index: 1; max-width: 860px; }
+
+    .hero-badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 7px 18px;
+      background: rgba(127,182,194,0.12);
+      border: 1px solid rgba(127,182,194,0.35);
+      border-radius: 100px;
+      font-size: 0.72rem; font-weight: 700;
+      letter-spacing: 0.1em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 34px;
+    }
+    .badge-dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--teal);
+      animation: pulse 2s ease-in-out infinite;
+    }
+    @keyframes pulse {
+      0%,100% { opacity: 1; transform: scale(1); }
+      50%      { opacity: 0.5; transform: scale(1.4); }
+    }
+
+    .hero-hebrew {
+      font-size: clamp(1.6rem, 3vw, 2.2rem);
+      font-weight: 800; color: var(--sand);
+      letter-spacing: 0.04em; margin-bottom: 14px;
+      direction: rtl;
+      text-shadow: 0 2px 24px rgba(0,0,0,0.6);
+    }
+    .hero h1 {
+      font-size: clamp(2.6rem, 6.5vw, 5.2rem);
+      font-weight: 900;
+      line-height: 1.08;
+      letter-spacing: -0.035em;
+      margin-bottom: 24px;
+      background: linear-gradient(145deg, #fff 40%, rgba(255,255,255,0.55));
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      background-clip: text;
+      text-shadow: none;
+    }
+    .hero h1 .accent {
+      background: linear-gradient(135deg, var(--teal), var(--sand));
+      -webkit-background-clip: text; background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .hero-sub {
+      font-size: clamp(1rem, 2vw, 1.18rem);
+      color: rgba(240,240,248,0.85);
+      max-width: 620px; margin: 0 auto 48px;
+      line-height: 1.85;
+      text-shadow: 0 1px 14px rgba(0,0,0,0.7);
+    }
+    .hero-actions { display: flex; gap: 14px; flex-wrap: wrap; justify-content: center; }
+    .btn-primary {
+      padding: 15px 30px;
+      background: var(--teal); color: #07131a;
+      border: none; border-radius: 10px;
+      font-size: 0.92rem; font-weight: 800;
+      text-decoration: none; cursor: pointer;
+      transition: background 0.2s, transform 0.15s, box-shadow 0.2s;
+      box-shadow: 0 4px 24px rgba(127,182,194,0.4);
+    }
+    .btn-primary:hover {
+      background: #9fcdd7; transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(127,182,194,0.5);
+    }
+    .btn-secondary {
+      padding: 15px 30px;
+      background: rgba(7,7,13,0.5); color: var(--text);
+      border: 1px solid rgba(255,255,255,0.25); border-radius: 10px;
+      font-size: 0.92rem; font-weight: 600;
+      text-decoration: none; cursor: pointer;
+      backdrop-filter: blur(6px);
+      transition: border-color 0.2s, background 0.2s, transform 0.15s;
+    }
+    .btn-secondary:hover {
+      border-color: rgba(255,255,255,0.45);
+      background: rgba(255,255,255,0.07);
+      transform: translateY(-2px);
+    }
+
+    /* ── SECTION COMMONS ── */
+    section { position: relative; }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 96px 64px; }
+    .eyebrow {
+      display: inline-flex; align-items: center; gap: 9px;
+      padding: 6px 15px;
+      background: rgba(127,182,194,0.1);
+      border: 1px solid rgba(127,182,194,0.28);
+      border-radius: 100px;
+      font-size: 0.66rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--teal); margin-bottom: 26px;
+    }
+    .eyebrow .dot {
+      width: 6px; height: 6px; border-radius: 50%;
+      background: var(--teal); animation: pulse 2s ease-in-out infinite;
+    }
+    .sec-title {
+      font-size: clamp(1.9rem, 4vw, 2.9rem);
+      font-weight: 900; letter-spacing: -0.03em;
+      line-height: 1.15; margin-bottom: 24px;
+      background: linear-gradient(145deg, #fff 45%, rgba(255,255,255,0.5));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+    }
+    .lead {
+      font-size: 1.05rem; color: var(--text);
+      line-height: 1.85; max-width: 720px; margin-bottom: 20px;
+    }
+    .lead strong { color: #fff; font-weight: 700; }
+    .body-txt {
+      font-size: 0.94rem; color: var(--muted);
+      line-height: 1.9; max-width: 720px; margin-bottom: 18px;
+    }
+    .body-txt strong { color: var(--text); font-weight: 600; }
+
+    .verse {
+      border-left: 2px solid rgba(212,184,150,0.55);
+      padding: 4px 0 4px 22px;
+      margin: 34px 0;
+      max-width: 680px;
+    }
+    .verse p {
+      font-size: 1.02rem; color: var(--text);
+      line-height: 1.75; font-style: italic;
+    }
+    .verse p em { font-style: normal; color: var(--sand); font-weight: 700; }
+    .verse cite {
+      display: block; margin-top: 8px;
+      font-size: 0.78rem; color: var(--muted);
+      font-style: normal; letter-spacing: 0.04em;
+    }
+
+    /* ── ABOUT / LOGO ── */
+    .about-rapha { border-top: 1px solid var(--border); background: var(--bg); }
+    .about-flex {
+      display: flex; gap: 64px; align-items: center; flex-wrap: wrap;
+    }
+    .about-copy { flex: 1 1 480px; }
+    .logo-tile {
+      flex: 0 1 300px;
+      background: #fdfdfb;
+      border-radius: 24px;
+      padding: 26px;
+      box-shadow: 0 30px 80px rgba(0,0,0,0.55), 0 0 0 1px rgba(255,255,255,0.06),
+                  0 0 60px rgba(127,182,194,0.12);
+    }
+    .logo-tile img { display: block; width: 100%; height: auto; border-radius: 12px; }
+
+    /* ── STORY ── */
+    .story { background: var(--bg2); border-top: 1px solid var(--border); }
+    .story-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+      gap: 18px; margin-top: 44px;
+    }
+    .story-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 30px 26px;
+      position: relative; overflow: hidden;
+    }
+    .story-card::before {
+      content: ''; position: absolute; top: 0; left: 0; right: 0; height: 2px;
+      background: linear-gradient(90deg, var(--teal), transparent);
+      opacity: 0.7;
+    }
+    .story-card .num {
+      font-size: 2rem; font-weight: 900; letter-spacing: -0.04em;
+      color: var(--sand); line-height: 1.1; margin-bottom: 10px;
+    }
+    .story-card h4 { font-size: 0.95rem; font-weight: 700; margin-bottom: 8px; }
+    .story-card p { font-size: 0.82rem; color: var(--muted); line-height: 1.75; }
+
+    .patient-figs {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 18px;
+      max-width: 760px;
+      margin: 44px 0 12px;
+    }
+    .patient-figs figure {
+      border-radius: 18px;
+      overflow: hidden;
+      border: 1px solid rgba(127,182,194,0.22);
+      background: var(--surface);
+      box-shadow: 0 24px 60px rgba(0,0,0,0.5);
+    }
+    .patient-figs img {
+      display: block; width: 100%;
+      height: 340px; object-fit: cover; object-position: center 25%;
+    }
+    .patient-figs figcaption {
+      font-size: 0.72rem; color: var(--muted);
+      letter-spacing: 0.03em; line-height: 1.7;
+      padding: 12px 16px;
+      background: rgba(255,255,255,0.02);
+      border-top: 1px solid var(--border);
+    }
+    .consent-note {
+      font-size: 0.72rem; color: var(--muted);
+      letter-spacing: 0.03em; max-width: 760px;
+      margin-bottom: 8px;
+    }
+
+    /* ── CAMPAIGN ($5) ── */
+    .campaign {
+      border-top: 1px solid var(--border);
+      background:
+        radial-gradient(ellipse 65% 55% at 50% 0%, rgba(212,184,150,0.08) 0%, transparent 70%),
+        var(--bg);
+      text-align: center;
+    }
+    .campaign .wrap { max-width: 900px; }
+    .five {
+      font-size: clamp(4.5rem, 12vw, 8.5rem);
+      font-weight: 900; letter-spacing: -0.05em; line-height: 1;
+      background: linear-gradient(135deg, var(--sand) 20%, var(--warm) 60%, var(--teal));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text;
+      margin: 18px 0 8px;
+    }
+    .five-sub {
+      font-size: 0.85rem; font-weight: 700; letter-spacing: 0.14em;
+      text-transform: uppercase; color: var(--muted); margin-bottom: 36px;
+    }
+    .math {
+      display: flex; align-items: center; justify-content: center;
+      gap: clamp(10px, 3vw, 28px); flex-wrap: wrap;
+      margin: 44px 0 10px;
+    }
+    .math .m-item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 26px 30px;
+      min-width: 150px;
+    }
+    .math .m-num {
+      font-size: clamp(1.5rem, 3.4vw, 2.3rem); font-weight: 900; letter-spacing: -0.04em;
+      background: linear-gradient(135deg, #fff, rgba(255,255,255,0.55));
+      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
+      background-clip: text; line-height: 1.15;
+    }
+    .math .m-lbl {
+      font-size: 0.68rem; font-weight: 700; letter-spacing: 0.1em;
+      text-transform: uppercase; color: var(--muted); margin-top: 8px;
+    }
+    .math .m-op {
+      font-size: 1.8rem; font-weight: 300; color: var(--muted);
+    }
+    .campaign .note {
+      font-size: 0.8rem; color: var(--muted); line-height: 1.8;
+      max-width: 640px; margin: 30px auto 0;
+    }
+
+    /* ── PROCESS (4 steps) ── */
+    .process { border-top: 1px solid var(--border); background: var(--bg2); }
+    .steps {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px; margin-top: 48px;
+    }
+    .step {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 36px 28px;
+      position: relative;
+      transition: transform 0.3s, border-color 0.3s, box-shadow 0.3s;
+    }
+    .step:hover {
+      transform: translateY(-6px);
+      border-color: rgba(127,182,194,0.4);
+      box-shadow: 0 20px 50px var(--teal-g);
+    }
+    .step-no {
+      position: absolute; top: 24px; right: 26px;
+      font-size: 0.7rem; font-weight: 800; letter-spacing: 0.1em;
+      color: var(--sand);
+    }
+    .step-icon {
+      width: 52px; height: 52px; border-radius: 14px;
+      border: 1px solid rgba(127,182,194,0.3);
+      background: rgba(127,182,194,0.08);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.4rem; margin-bottom: 22px;
+    }
+    .step h4 { font-size: 1.02rem; font-weight: 700; margin-bottom: 10px; letter-spacing: -0.01em; }
+    .step p  { font-size: 0.82rem; color: var(--muted); line-height: 1.8; }
+
+    /* ── WHO WE ARE / TRUST ── */
+    .trust { border-top: 1px solid var(--border); background: var(--bg); }
+    .trust-grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 18px; margin-top: 44px;
+    }
+    .trust-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 34px 30px;
+    }
+    .trust-card .t-icon { font-size: 1.5rem; margin-bottom: 16px; }
+    .trust-card h4 { font-size: 1rem; font-weight: 700; margin-bottom: 10px; }
+    .trust-card p { font-size: 0.84rem; color: var(--muted); line-height: 1.85; }
+    .trust-card p strong { color: var(--text); font-weight: 600; }
+
+    /* ── STATUS / CTA ── */
+    .status {
+      border-top: 1px solid var(--border);
+      background:
+        radial-gradient(ellipse 60% 50% at 50% 100%, rgba(127,182,194,0.1) 0%, transparent 70%),
+        var(--bg2);
+      text-align: center;
+    }
+    .status .wrap { max-width: 780px; }
+    .status-pill {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 8px 20px;
+      background: rgba(212,184,150,0.1);
+      border: 1px solid rgba(212,184,150,0.35);
+      border-radius: 100px;
+      font-size: 0.76rem; font-weight: 700;
+      letter-spacing: 0.08em;
+      color: var(--sand); margin-bottom: 30px;
+    }
+    .status .disclaimer {
+      margin-top: 44px;
+      padding: 22px 26px;
+      background: rgba(255,255,255,0.025);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      font-size: 0.76rem; color: var(--muted); line-height: 1.85;
+      text-align: left;
+    }
+
+    /* donor promises */
+    .promise-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 16px;
+      margin-top: 48px;
+      text-align: left;
+    }
+    .promise {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 28px 26px;
+    }
+    .promise .p-icon { font-size: 1.4rem; margin-bottom: 14px; }
+    .promise h4 { font-size: 0.92rem; font-weight: 700; margin-bottom: 8px; }
+    .promise p { font-size: 0.8rem; color: var(--muted); line-height: 1.8; }
+
+    .email-fallback {
+      margin-top: 22px;
+      font-size: 0.8rem; color: var(--muted);
+    }
+    .email-fallback button {
+      background: none; border: none; cursor: pointer;
+      font: inherit; font-weight: 700; color: var(--teal);
+      border-bottom: 1px dashed rgba(127,182,194,0.5);
+      padding: 0 1px 1px;
+    }
+    .email-fallback button:hover { color: #9fcdd7; }
+
+    /* ── FOOTER ── */
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 56px 64px 0;
+      display: flex; flex-wrap: wrap; gap: 48px;
+      justify-content: space-between;
+    }
+    .footer-brand .logo-f {
+      font-size: 1rem; font-weight: 800;
+      letter-spacing: 0.04em; display: block; margin-bottom: 12px;
+    }
+    .footer-brand .logo-f em { color: var(--blue); font-style: normal; }
+    .footer-brand p { color: var(--muted); font-size: 0.8rem; line-height: 1.75; max-width: 260px; }
+    .footer-col h4 {
+      font-size: 0.68rem; font-weight: 700;
+      letter-spacing: 0.12em; text-transform: uppercase;
+      color: var(--muted); margin-bottom: 16px;
+    }
+    .footer-col ul { list-style: none; }
+    .footer-col li { margin-bottom: 10px; }
+    .footer-col a { color: var(--muted); text-decoration: none; font-size: 0.83rem; transition: color 0.2s; }
+    .footer-col a:hover { color: var(--text); }
+    .footer-col li span { color: var(--muted); font-size: 0.83rem; }
+    .footer-bar {
+      margin: 48px 64px 0;
+      padding: 22px 0;
+      border-top: 1px solid var(--border);
+      display: flex; justify-content: space-between; align-items: center;
+      flex-wrap: wrap; gap: 10px;
+    }
+    .footer-bar p { color: var(--muted); font-size: 0.76rem; }
+    .footer-bar a { color: var(--muted); text-decoration: none; margin-right: 14px; }
+
+    /* ── RESPONSIVE ── */
+    @media (max-width: 900px) {
+      nav { padding: 16px 24px; }
+      nav ul { gap: 18px; }
+      .nav-cta { display: none; }
+      .hero { padding: 120px 24px 80px; }
+      .wrap { padding: 72px 24px; }
+      footer { padding: 48px 24px 0; }
+      .footer-bar { margin: 40px 24px 0; }
+      .about-flex { gap: 40px; }
+      .logo-tile { flex-basis: 240px; margin: 0 auto; }
+    }
+    @media (max-width: 480px) {
+      nav ul li:not(:last-child) { display: none; }
+    }
+
+    /* ── LANG TOGGLE ── */
+    html[data-lang="ko"] .l-en { display: none !important; }
+    html[data-lang="en"] .l-ko { display: none !important; }
+    .lang-toggle { display: inline-flex; gap: 4px; }
+    .lang-toggle a { padding: 3px 8px; border: 1px solid var(--border); border-radius: 6px; font-size: 0.7rem; font-weight: 700; color: var(--muted); text-decoration: none; }
+    .lang-toggle a[aria-current="true"] { background: var(--teal); color: #07131a; border-color: var(--teal); }
+  </style>
+  <script>
+  (function(){var KEY='yw_lang',s=null;try{s=localStorage.getItem(KEY);}catch(e){}var q=new URLSearchParams(location.search).get('lang');if(q==='ko'||q==='en'){s=q;try{localStorage.setItem(KEY,q);}catch(e){}}var lang=(s==='ko'||s==='en')?s:(/^ko\b/i.test((navigator.languages&&navigator.languages[0])||navigator.language||'en')?'ko':'en');var d=document.documentElement;d.setAttribute('data-lang',lang);d.setAttribute('lang',lang);})();
+  </script>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a class="nav-logo" href="index.html">Yerim<em>Works</em> Inc.</a>
+  <ul>
+    <li><a href="#story"><span class="l-en">The Story</span><span class="l-ko">스토리</span></a></li>
+    <li><a href="#campaign"><span class="l-en">$5 Campaign</span><span class="l-ko">5달러 캠페인</span></a></li>
+    <li><a href="#how"><span class="l-en">How It Works</span><span class="l-ko">진행 방식</span></a></li>
+    <li><a href="#partner"><span class="l-en">Partner With Us</span><span class="l-ko">협력 제안</span></a></li>
+    <li><a class="nav-cta" href="#status"><span class="l-en">Get Notified →</span><span class="l-ko">소식 받기 →</span></a></li>
+    <li><span class="lang-toggle" role="group" aria-label="Language"><a href="?lang=ko" data-yw-lang="ko">KO</a><a href="?lang=en" data-yw-lang="en">EN</a></span></li>
+  </ul>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-photo" role="img" aria-label="Rapha Project — a doctor embracing a healed child over the Seoul skyline"></div>
+  <div class="hero-tint"></div>
+
+  <div class="hero-inner">
+    <div class="hero-badge">
+      <div class="badge-dot"></div>
+      <span class="l-en">Rapha Project · A Yerim Works Initiative</span>
+      <span class="l-ko">라파 프로젝트 · 예림웍스 국제 의료지원 사업</span>
+    </div>
+
+    <div class="hero-hebrew">רָפָא</div>
+
+    <h1>
+      <span class="l-en">Healing. Restoring.<br><span class="accent">Returning Home.</span></span>
+      <span class="l-ko">치유. 회복.<br><span class="accent">그리고 집으로.</span></span>
+    </h1>
+
+    <p class="hero-sub">
+      <span class="l-en">We bring hope and healing to those who have no access to treatment —
+      so they can return to their families and communities, alive and restored.</span>
+      <span class="l-ko">치료받을 길이 막힌 이들에게 치유의 기회를 열어,
+      살아서 온전한 모습으로 가족과 마을의 품에 돌려보내는 일.<br>
+      라파 프로젝트는 그 한 사람을 위해 움직입니다.</span>
+    </p>
+
+    <div class="hero-actions">
+      <a class="btn-primary" href="#campaign"><span class="l-en">See the $5 Campaign</span><span class="l-ko">5달러 캠페인 보기</span></a>
+      <a class="btn-secondary" href="#story"><span class="l-en">Meet Our First Patient</span><span class="l-ko">첫 번째 환자 이야기</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT RAPHA -->
+<section class="about-rapha" id="about">
+  <div class="wrap">
+    <div class="about-flex">
+      <div class="about-copy">
+        <span class="eyebrow"><span class="dot"></span><span class="l-en">Why “Rapha”</span><span class="l-ko">왜 “라파”인가</span></span>
+        <h2 class="sec-title"><span class="l-en">Rapha — the God who heals.</span><span class="l-ko">라파 — 치유라는 이름.</span></h2>
+        <p class="lead">
+          <span class="l-en"><strong>Rapha (רָפָא)</strong> is the Hebrew word for <strong>“to heal.”</strong>
+          It is the same word behind the ancient name <em>Jehovah-Rapha</em> — “the LORD who heals you.”</span>
+          <span class="l-ko"><strong>라파(רָפָא)</strong>는 히브리어로 <strong>“치유하다”</strong>라는 뜻입니다.
+          “너희를 치료하는 여호와(여호와 라파)”라는 옛 이름 속에 담긴 바로 그 단어입니다.</span>
+        </p>
+        <div class="verse">
+          <p><span class="l-en">“I am the LORD, <em>who heals you</em>.”</span><span class="l-ko">“나는 <em>너희를 치료하는</em> 여호와임이라.”</span></p>
+          <cite><span class="l-en">— Exodus 15:26 (אֲנִי יְהוָה רֹפְאֶךָ)</span><span class="l-ko">— 출애굽기 15:26 (אֲנִי יְהוָה רֹפְאֶךָ)</span></cite>
+        </div>
+        <p class="body-txt">
+          <span class="l-en">The Rapha Project is an ongoing international medical-aid initiative by
+          <strong>Yerim Works Inc.</strong> — a physician-led company in Seoul. We find patients in
+          places where surgery will never come, bring them to Korea's top hospitals, and walk
+          with them all the way home. Not a one-time event, but a continuing work — one life at a time.</span>
+          <span class="l-ko">라파 프로젝트는 서울의 의료인이 이끄는 회사, <strong>예림웍스 주식회사</strong>가
+          시작한 계속되는 국제 의료지원 사업입니다. 수술의 차례가 영영 오지 않는 땅에서 환자를 찾아내고,
+          한국 최상급 병원으로 데려와 치료하고, 다시 집으로 돌아가는 길까지 동행합니다.
+          한 번의 이벤트가 아니라, 한 생명씩 이어지는 일입니다.</span>
+        </p>
+      </div>
+      <div class="logo-tile">
+        <img src="images/rapha_logo.png" alt="Rapha Project logo — two hands forming a heart around a restored person">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="story" id="story">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span><span class="l-en">Patient No. 1 · Malawi</span><span class="l-ko">첫 번째 환자 · 말라위</span></span>
+    <h2 class="sec-title"><span class="l-en">He waited four years.<br>His turn never came.</span><span class="l-ko">4년을 기다렸습니다.<br>차례는 오지 않았습니다.</span></h2>
+
+    <p class="lead">
+      <span class="l-en">In early July 2026, a Korean medical outreach team — led by an ENT specialist,
+      our CEO — met a 60-year-old man in Malawi, one of the poorest countries on earth.
+      A tumor had been growing on his lower jaw for years. It has now eroded the jawbone itself.
+      Chewing is difficult. Untreated, it threatens his life.</span>
+      <span class="l-ko">2026년 7월 초, 이비인후과 전문의인 저희 대표가 이끄는 한국 의료팀이
+      세계 최빈국 중 하나인 말라위에서 60세의 한 남성을 만났습니다.
+      아래턱에 자란 종양은 수년에 걸쳐 턱뼈를 녹여버렸고, 이제는 음식을 씹는 것조차 어렵습니다.
+      치료하지 않으면 생명을 위협하는 상태입니다.</span>
+    </p>
+    <p class="body-txt">
+      <span class="l-en">He did what he could: he registered for surgery at a local hospital and waited
+      <strong>four years</strong>. Malawi's clinicians serve with real devotion under limited resources —
+      but the hospitals are stretched far beyond capacity, and with the regional CT scanner out of
+      service, his turn kept slipping further back. The surgery he needs — wide tumor resection,
+      free-flap jawbone reconstruction, and dental rehabilitation — is a highly specialized operation
+      that only a small number of top-tier hospitals anywhere in the world perform routinely.
+      Korea has those hospitals. We are not stepping in to replace the local medical team —
+      we are joining hands with them to fill this one gap.</span>
+      <span class="l-ko">그는 할 수 있는 일을 했습니다. 현지 병원에 수술을 신청하고 <strong>4년</strong>을 기다린 것입니다.
+      말라위의 의료진은 제한된 자원 속에서도 밀려드는 환자들을 위해 헌신하고 있습니다.
+      그러나 병원은 늘 감당할 수 없이 붐볐고, 지역 병원의 CT마저 멈춰버린 상황에서
+      그의 차례는 계속 뒤로 밀렸습니다. 그에게 필요한 수술 —
+      종양의 광범위 절제, 유리피판을 이용한 턱뼈 재건, 씹는 기능을 되살리는 치과적 재건 —
+      은 세계 어느 나라에서든 소수의 상급 병원만이 감당 가능한 고난도 수술입니다.
+      한국에는 그 병원들이 있습니다. 우리는 현지 의료진을 대신하려는 것이 아니라,
+      그들과 손잡고 이 하나의 빈틈을 메우려 합니다.</span>
+    </p>
+    <p class="body-txt">
+      <span class="l-en">“Which of these was a neighbor to the man who fell among robbers?”
+      We could not un-meet him. So we decided to become the neighbor.</span>
+      <span class="l-ko">“강도 만난 자의 이웃이 되어 준 자가 누구냐?”
+      우리는 그를 만나지 않은 것으로 할 수 없었습니다. 그래서 그 이웃이 되기로 했습니다.</span>
+    </p>
+
+    <div class="patient-figs">
+      <figure>
+        <img src="images/mala_blur_1st.png" alt="Our first patient in Malawi — eyes blurred to protect identity" loading="lazy">
+        <figcaption><span class="l-en">The man we met in Malawi, July 2026. Eyes blurred to protect his identity.</span><span class="l-ko">2026년 7월, 말라위에서 만난 그분. 신원 보호를 위해 눈 부위를 가렸습니다.</span></figcaption>
+      </figure>
+      <figure>
+        <img src="images/xray_1st_malawi.png" alt="Lateral skull X-ray taken at the local hospital, showing the anterior mandibular mass" loading="lazy">
+        <figcaption><span class="l-en">Lateral X-ray taken at the local hospital — the mass on the front of the lower jaw is clearly visible.</span><span class="l-ko">현지 병원에서 촬영한 측면 X-ray — 아래턱 앞쪽의 종괴가 부어있는 모습이 보입니다.</span></figcaption>
+      </figure>
+    </div>
+    <p class="consent-note">
+      <span class="l-en">Published with the written consent of the patient and the director of his local hospital.</span>
+      <span class="l-ko">환자 본인과 현지 병원장의 서면 동의를 받아 게시합니다.</span>
+    </p>
+
+    <div class="story-grid">
+      <div class="story-card">
+        <div class="num">60</div>
+        <h4><span class="l-en">Years old</span><span class="l-ko">세 · 남성</span></h4>
+        <p><span class="l-en">Anterior mandibular tumor, eroding the jawbone and gums.</span><span class="l-ko">아래턱 전방부 종양. 턱뼈와 잇몸을 침범해 뼈가 녹아내린 상태.</span></p>
+      </div>
+      <div class="story-card">
+        <div class="num">4<span style="font-size:1.1rem;font-weight:700;"> <span class="l-en">yrs</span><span class="l-ko">년</span></span></div>
+        <h4><span class="l-en">On the waiting list</span><span class="l-ko">수술 대기</span></h4>
+        <p><span class="l-en">He waited his turn at a local hospital. It never came.</span><span class="l-ko">현지 병원에서 차례를 기다렸지만, 끝내 오지 않았습니다.</span></p>
+      </div>
+      <div class="story-card">
+        <div class="num">X-ray</div>
+        <h4><span class="l-en">Local partners' devotion</span><span class="l-ko">현지 병원의 헌신</span></h4>
+        <p><span class="l-en">Local clinicians kept caring for him with what they had — continuing consultations by X-ray even while the regional CT was out of service.</span><span class="l-ko">지역 병원의 CT가 멈춰버린 상황에서도, 현지 의료진은 X-ray로 진료와 협진을 이어가며 그를 돌봐왔습니다.</span></p>
+      </div>
+      <div class="story-card">
+        <div class="num">₩2<span style="font-size:1.1rem;font-weight:700;"><span class="l-en">00M+</span><span class="l-ko">억+</span></span></div>
+        <h4><span class="l-en">Estimated cost</span><span class="l-ko">예상 치료비</span></h4>
+        <p><span class="l-en">Foreign patients receive no national insurance — full cost, uncovered. We are negotiating hospital fee reductions.</span><span class="l-ko">외국인 환자는 건강보험이 적용되지 않아 전액 비급여입니다. 병원 사회사업팀과 감면을 협의하고 있습니다.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CAMPAIGN -->
+<section class="campaign" id="campaign">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span><span class="l-en">The Campaign</span><span class="l-ko">모금 챌린지</span></span>
+    <h2 class="sec-title"><span class="l-en">Send this man's monthly wage.</span><span class="l-ko">“이 사람의 한 달 월급을 보내주세요.”</span></h2>
+
+    <div class="five">$5</div>
+    <p class="five-sub"><span class="l-en">One month's wage in Malawi</span><span class="l-ko">말라위의 한 달 월급</span></p>
+
+    <p class="lead" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="l-en">In Malawi, $5 is what a laborer takes home in a month —
+      less than one meal out in Seoul. We are not asking for a great sacrifice.
+      We are asking thirty thousand people to skip nothing at all, and give one man his life back.</span>
+      <span class="l-ko">말라위에서 5달러는 한 달을 일해 손에 쥐는 돈입니다.
+      우리의 한 끼 밥값보다 적습니다. 큰 희생을 부탁드리는 게 아닙니다.
+      3만 명이 밥 한 끼 값을 모으면, 한 사람이 인생을 되찾습니다.</span>
+    </p>
+
+    <div class="math">
+      <div class="m-item">
+        <div class="m-num">$5</div>
+        <div class="m-lbl"><span class="l-en">Per person</span><span class="l-ko">1인당 · 약 7,000원</span></div>
+      </div>
+      <div class="m-op">×</div>
+      <div class="m-item">
+        <div class="m-num">30,000</div>
+        <div class="m-lbl"><span class="l-en">Neighbors</span><span class="l-ko">명의 이웃</span></div>
+      </div>
+      <div class="m-op">=</div>
+      <div class="m-item">
+        <div class="m-num"><span class="l-en">₩210M+</span><span class="l-ko">2억 1천만+</span></div>
+        <div class="m-lbl"><span class="l-en">One life restored</span><span class="l-ko">한 생명의 회복</span></div>
+      </div>
+    </div>
+
+    <p class="note">
+      <span class="l-en">The estimated total is ₩200–360M depending on hospital fee reductions.
+      Any funds beyond this patient's treatment will carry the Rapha Project forward to the next patient.</span>
+      <span class="l-ko">총 치료 규모는 병원 감면 여부에 따라 약 2억~3.6억 원으로 추산됩니다.
+      이 환자의 치료 후 남는 기금은 라파 프로젝트의 다음 환자에게로 이어집니다.</span>
+    </p>
+  </div>
+</section>
+
+<!-- PROCESS -->
+<section class="process" id="how">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span><span class="l-en">How It Works</span><span class="l-ko">진행 방식</span></span>
+    <h2 class="sec-title"><span class="l-en">Four steps. One journey home.</span><span class="l-ko">네 단계, 집으로 가는 하나의 여정.</span></h2>
+
+    <div class="steps">
+      <div class="step">
+        <span class="step-no">01</span>
+        <div class="step-icon">🔍</div>
+        <h4><span class="l-en">Patient Discovery</span><span class="l-ko">환자 발굴</span></h4>
+        <p><span class="l-en">Korean medical outreach teams find patients whose only barrier to survival is geography.</span><span class="l-ko">한국 의료팀의 현지 아웃리치를 통해, 살 수 있는데도 태어난 곳 때문에 죽어가는 환자를 찾아냅니다.</span></p>
+      </div>
+      <div class="step">
+        <span class="step-no">02</span>
+        <div class="step-icon">✈️</div>
+        <h4><span class="l-en">International Transfer</span><span class="l-ko">국내 이송</span></h4>
+        <p><span class="l-en">Visas, medical records, escort, and transport — we handle the full logistics of bringing patients to Korea.</span><span class="l-ko">비자, 의무기록, 동행, 이송까지 — 한국으로 오는 모든 실무를 저희가 맡습니다.</span></p>
+      </div>
+      <div class="step">
+        <span class="step-no">03</span>
+        <div class="step-icon">🏥</div>
+        <h4><span class="l-en">Treatment &amp; Rehabilitation</span><span class="l-ko">치료와 재활</span></h4>
+        <p><span class="l-en">World-class surgery and rehabilitation at Korea's top hospitals, coordinated by our physician network.</span><span class="l-ko">저희 의료진 네트워크가 연계한 국내 최상급 병원에서 수술과 재활을 받습니다.</span></p>
+      </div>
+      <div class="step">
+        <span class="step-no">04</span>
+        <div class="step-icon">🏠</div>
+        <h4><span class="l-en">Return &amp; Follow-Up</span><span class="l-ko">귀환과 사후 동행</span></h4>
+        <p><span class="l-en">Healed and restored, patients return to their families — and we keep walking with them for lasting recovery.</span><span class="l-ko">치유되고 회복된 모습으로 가족의 품에 돌아가고, 이후의 회복까지 함께 걷습니다.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST -->
+<section class="trust" id="partner">
+  <div class="wrap">
+    <span class="eyebrow"><span class="dot"></span><span class="l-en">Who We Are</span><span class="l-ko">우리는 누구인가</span></span>
+    <h2 class="sec-title"><span class="l-en">Physicians who move fast.<br>Partners who stay accountable.</span><span class="l-ko">빠르게 움직이는 의료인,<br>끝까지 책임지는 파트너.</span></h2>
+
+    <p class="lead">
+      <span class="l-en">The Rapha Project is not competing with NGOs — we complete them.
+      As a physician-led company, we bring what charities often lack: clinical judgment,
+      hospital networks, and the speed of a small team. We partner with established NGOs
+      for fundraising, accounting, and public reporting.</span>
+      <span class="l-ko">라파 프로젝트는 기존 NGO의 영역을 넘보지 않습니다. 오히려 채워드립니다.
+      의료인이 이끄는 회사로서, 구호단체에 부족하기 쉬운 것 — 임상적 판단, 병원 네트워크,
+      작은 팀의 신속한 집행력 — 을 제공하고, 모금·회계·보고는 검증된 NGO들과 협력합니다.</span>
+    </p>
+
+    <div class="trust-grid">
+      <div class="trust-card">
+        <div class="t-icon">🩺</div>
+        <h4><span class="l-en">Physician-Led</span><span class="l-ko">의료인이 이끄는 회사</span></h4>
+        <p><span class="l-en">Our CEO is a practicing ENT specialist who serves <strong>without pay</strong> in this work.
+        Every case is medically vetted by specialists before we commit.</span>
+        <span class="l-ko">대표는 현직 이비인후과 전문의이며, 이 사업에서 <strong>무보수</strong>로 일합니다.
+        모든 케이스는 착수 전에 전문의들의 의학적 검토를 거칩니다.</span></p>
+      </div>
+      <div class="trust-card">
+        <div class="t-icon">⚡</div>
+        <h4><span class="l-en">Fast Execution</span><span class="l-ko">신속한 집행</span></h4>
+        <p><span class="l-en">Time is the disease's ally. A small, professional team means decisions in days —
+        not committee cycles. We aim for social-enterprise certification as our track record grows.</span>
+        <span class="l-ko">시간은 병의 편입니다. 작고 전문적인 팀이기에 위원회를 거치지 않고 며칠 안에 결정하고 움직입니다.
+        실적을 쌓아 사회적기업 인증을 추진하고 있습니다.</span></p>
+      </div>
+      <div class="trust-card">
+        <div class="t-icon">🤝</div>
+        <h4><span class="l-en">NGO Partnership</span><span class="l-ko">NGO와의 협력</span></h4>
+        <p><span class="l-en">We provide field networks, medical coordination, and transfer logistics;
+        partner NGOs handle donation collection and public accountability under Korean charity law.</span>
+        <span class="l-ko">저희는 현지 연결망·의료 코디네이션·이송 실무를, 협력 NGO는 기부금품법에 따른
+        모금과 회계·보고를 맡는 상호 보완 구조입니다. 협력 제안을 환영합니다.</span></p>
+      </div>
+      <div class="trust-card">
+        <div class="t-icon">📖</div>
+        <h4><span class="l-en">Transparency</span><span class="l-ko">투명성</span></h4>
+        <p><span class="l-en">Registration as a donation-collecting entity with the Seoul Metropolitan Government
+        is underway. All collection and spending will be reported under the Donations Act.</span>
+        <span class="l-ko">서울특별시에 기부금품 모집 단체 등록을 신청한 상태이며,
+        모든 모금과 집행 내역은 기부금품법에 따라 공개·보고됩니다.</span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATUS / CTA -->
+<section class="status" id="status">
+  <div class="wrap">
+    <div class="status-pill">
+      ⏳ <span class="l-en">Campaign opens after Seoul City registration is complete</span>
+      <span class="l-ko">서울시 기부금품 모집 등록 완료 후 캠페인이 시작됩니다</span>
+    </div>
+    <h2 class="sec-title"><span class="l-en">Be the neighbor.<br>Be one of the 30,000.</span><span class="l-ko">그 이웃이 되어 주세요.<br>3만 명 중 한 사람이 되어 주세요.</span></h2>
+    <p class="lead" style="margin-left:auto;margin-right:auto;text-align:center;">
+      <span class="l-en">Leave your email and we will let you know the moment the $5 Campaign opens.
+      NGOs, hospitals, and churches interested in partnership — we would love to talk.</span>
+      <span class="l-ko">이메일을 남겨 주시면 5달러 캠페인이 열리는 순간 가장 먼저 알려드립니다.
+      협력을 검토하실 NGO·병원·교회·단체의 연락도 기다립니다.</span>
+    </p>
+    <div class="hero-actions" style="margin-top:36px;">
+      <a class="btn-primary" href="mailto:yerimworks@gmail.com?subject=%5BRapha%20Project%5D%20%EC%BA%A0%ED%8E%98%EC%9D%B8%20%EC%98%A4%ED%94%88%20%EC%95%8C%EB%A6%BC%20%EC%8B%A0%EC%B2%AD"><span class="l-en">Notify Me at Launch</span><span class="l-ko">오픈 알림 신청하기</span></a>
+      <a class="btn-secondary" href="mailto:yerimworks@gmail.com?subject=%5BRapha%20Project%5D%20%ED%98%91%EB%A0%A5%20%EC%A0%9C%EC%95%88"><span class="l-en">Propose a Partnership</span><span class="l-ko">협력 제안하기</span></a>
+    </div>
+    <p class="email-fallback">
+      <span class="l-en">Mail app not opening? Just send one line — “notify me” — to
+      <button type="button" data-copy-email="yerimworks@gmail.com">yerimworks@gmail.com</button></span>
+      <span class="l-ko">메일 앱이 열리지 않으면, <button type="button" data-copy-email="yerimworks@gmail.com">yerimworks@gmail.com</button>
+      <span style="font-size:0.72rem;">(누르면 복사됩니다)</span> 로 “알림 신청” 한 줄만 보내주세요.</span>
+    </p>
+
+    <div class="promise-grid">
+      <div class="promise">
+        <div class="p-icon">💌</div>
+        <h4><span class="l-en">His Journey, In Your Inbox</span><span class="l-ko">환자 소식지</span></h4>
+        <p><span class="l-en">Donors who wish will receive a newsletter following this patient's whole journey —
+        transfer, surgery, recovery, and the day he walks back into his village.</span>
+        <span class="l-ko">원하시는 후원자께는 이 환자의 여정 전체 — 이송, 수술, 회복,
+        그리고 마을로 걸어 돌아가는 그날까지 — 를 소식지로 보내드립니다.</span></p>
+      </div>
+      <div class="promise">
+        <div class="p-icon">🧾</div>
+        <h4><span class="l-en">Where Your $5 Went</span><span class="l-ko">집행 보고</span></h4>
+        <p><span class="l-en">You will see when and where the funds were spent — hospital bills, flights,
+        rehabilitation — reported openly to every donor.</span>
+        <span class="l-ko">보내주신 5달러가 언제, 어디에 쓰였는지 — 병원비, 항공료, 재활비 —
+        모든 후원자께 투명하게 보고드립니다.</span></p>
+      </div>
+      <div class="promise">
+        <div class="p-icon">🌱</div>
+        <h4><span class="l-en">The Next Life</span><span class="l-ko">다음 환자 소식</span></h4>
+        <p><span class="l-en">The Rapha Project continues. Donors hear first about the next patient we find —
+        and can choose to walk with them too.</span>
+        <span class="l-ko">라파 프로젝트는 계속됩니다. 우리가 찾아낼 다음 환자의 이야기를
+        후원자께 가장 먼저 전해드립니다.</span></p>
+      </div>
+    </div>
+
+    <div class="disclaimer">
+      <span class="l-en">Notice: Under the Act on Collection and Use of Donations, public fundraising begins
+      only after registration with the Seoul Metropolitan Government is complete. This page is an
+      informational introduction to the Rapha Project and does not solicit or collect donations at this time.
+      Patient photos and medical information are published with the written consent of the patient and
+      his local hospital, with identifying details minimized.</span>
+      <span class="l-ko">안내: 「기부금품의 모집 및 사용에 관한 법률」에 따라, 일반 대중 대상 모금은 서울특별시
+      기부금품 모집 등록이 완료된 후에 시작됩니다. 본 페이지는 라파 프로젝트를 소개하는 안내 페이지이며,
+      현재 기부금품을 모집하지 않습니다. 환자의 사진과 의료 정보는 본인 및 현지 병원의 서면 동의를 받아,
+      식별 정보를 최소화하여 게시하였습니다.</span>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <div class="footer-brand">
+    <span class="logo-f">Yerim<em>Works</em> Inc.</span>
+    <p><span class="l-en">Rapha Project<br>예림웍스 주식회사 · Seoul, Republic of Korea</span><span class="l-ko">라파 프로젝트<br>예림웍스 주식회사 · 대한민국 서울</span></p>
+    <p style="margin-top:14px; font-size:0.78rem; line-height:1.9;">
+      <span class="l-en">CEO: Heesun Kang, M.D. (ENT)<br>Business Registration No.: 375-86-03526</span>
+      <span class="l-ko">대표자: 강희선 (이비인후과 전문의)<br>사업자등록번호: 375-86-03526</span>
+    </p>
+  </div>
+
+  <div class="footer-col">
+    <h4><span class="l-en">Rapha Project</span><span class="l-ko">라파 프로젝트</span></h4>
+    <ul>
+      <li><a href="#story"><span class="l-en">Patient No. 1</span><span class="l-ko">첫 번째 환자</span></a></li>
+      <li><a href="#campaign"><span class="l-en">$5 Campaign</span><span class="l-ko">5달러 캠페인</span></a></li>
+      <li><a href="#how"><span class="l-en">How It Works</span><span class="l-ko">진행 방식</span></a></li>
+      <li><a href="#partner"><span class="l-en">Partnership</span><span class="l-ko">협력 제안</span></a></li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h4><span class="l-en">Yerim Works</span><span class="l-ko">예림웍스</span></h4>
+    <ul>
+      <li><a href="index.html"><span class="l-en">Home</span><span class="l-ko">홈</span></a></li>
+      <li><a href="apps.html"><span class="l-en">Our Apps</span><span class="l-ko">우리의 앱</span></a></li>
+      <li><a href="index.html#holy-texts"><span class="l-en">Holy Texts · Temimah</span><span class="l-ko">성경 텍스트 · 테미마</span></a></li>
+    </ul>
+  </div>
+
+  <div class="footer-col">
+    <h4><span class="l-en">Contact</span><span class="l-ko">문의</span></h4>
+    <ul>
+      <li><span class="l-en">28 Saemunan-ro 5ga-gil, Jongno-gu, Seoul</span><span class="l-ko">서울특별시 종로구 새문안로5가길 28</span></li>
+      <li><a href="tel:+8227337555"><span class="l-en">Call: +82-2-733-7555</span><span class="l-ko">전화: 02-733-7555</span></a></li>
+      <li><a href="mailto:yerimworks@gmail.com">yerimworks@gmail.com</a></li>
+    </ul>
+  </div>
+</footer>
+
+<div class="footer-bar">
+  <p><span class="l-en">© 2026 Yerim Works Inc. — Rapha Project. All rights reserved.</span><span class="l-ko">© 2026 예림웍스 주식회사 — 라파 프로젝트. All rights reserved.</span></p>
+  <p>
+    <a href="terms.html"><span class="l-en">Terms</span><span class="l-ko">이용약관</span></a>
+    <a href="privacy.html"><span class="l-en">Privacy</span><span class="l-ko">개인정보처리방침</span></a>
+  </p>
+</div>
+
+<script>
+(function(){var KEY='yw_lang';function apply(l,save){if(save){try{localStorage.setItem(KEY,l);}catch(e){}}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-yw-lang')===l?'true':'false');});}document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();apply(a.getAttribute('data-yw-lang'),true);});});apply(document.documentElement.getAttribute('data-lang')||'ko',false);})();
+(function(){document.querySelectorAll('[data-copy-email]').forEach(function(btn){btn.addEventListener('click',function(){var em=btn.getAttribute('data-copy-email');function done(){var t=btn.textContent;btn.textContent='✓ 복사됨 / Copied!';setTimeout(function(){btn.textContent=t;},1600);}if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(em).then(done);}else{var ta=document.createElement('textarea');ta.value=em;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');done();}catch(e){}document.body.removeChild(ta);}});});})();
+</script>
+</body>
+</html>
