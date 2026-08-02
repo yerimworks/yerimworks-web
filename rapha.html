@@ -470,6 +470,42 @@
     }
     .email-fallback button:hover { color: #9fcdd7; }
 
+    /* donation account card (hidden until Seoul registration — see commented HTML in #status) */
+    .bank-card {
+      margin: 44px auto 0; max-width: 560px;
+      background: var(--surface);
+      border: 1px solid rgba(127,182,194,0.35);
+      border-radius: 18px;
+      padding: 30px 28px;
+      text-align: left;
+      box-shadow: 0 20px 50px rgba(0,0,0,0.4), 0 0 40px rgba(127,182,194,0.08);
+    }
+    .bank-card h4 {
+      font-size: 0.95rem; font-weight: 800; margin-bottom: 6px;
+      color: var(--teal); letter-spacing: 0.02em;
+    }
+    .bank-card .bank-sub {
+      font-size: 0.74rem; color: var(--sand); margin-bottom: 18px; line-height: 1.7;
+    }
+    .bank-row {
+      display: flex; justify-content: space-between; align-items: center; gap: 14px;
+      padding: 11px 0; border-bottom: 1px dashed var(--border);
+      font-size: 0.86rem;
+    }
+    .bank-row:last-of-type { border-bottom: none; }
+    .bank-row .b-lbl { color: var(--muted); flex-shrink: 0; }
+    .bank-row .b-val { font-weight: 700; color: var(--text); letter-spacing: 0.03em; text-align: right; }
+    .bank-card button {
+      background: none; border: none; cursor: pointer;
+      font: inherit; font-weight: 700; color: var(--teal);
+      border-bottom: 1px dashed rgba(127,182,194,0.5);
+      padding: 0 1px 1px;
+    }
+    .bank-card button:hover { color: #9fcdd7; }
+    .bank-note {
+      margin-top: 16px; font-size: 0.72rem; color: var(--muted); line-height: 1.75;
+    }
+
     /* ── FOOTER ── */
     footer {
       border-top: 1px solid var(--border);
@@ -851,6 +887,42 @@
       <span class="l-ko">메일 앱이 열리지 않으면, <button type="button" data-copy-email="yerimworks@gmail.com">yerimworks@gmail.com</button>
       <span style="font-size:0.72rem;">(누르면 복사됩니다)</span> 로 “알림 신청” 한 줄만 보내주세요.</span>
     </p>
+
+    <!-- ▼▼▼ 서울시 기부금품 모집 등록 완료 시 이 블록의 주석을 해제하세요.
+         함께 할 일: (1) 상단 status-pill 문구를 "모금이 시작되었습니다"로 교체
+                  (2) 하단 disclaimer의 "현재 모집하지 않음" 문구 수정
+                  (3) head의 noindex 메타 제거  (4) index.html 나브/푸터 링크 주석 해제
+    <div class="bank-card">
+      <h4><span class="l-en">Donation Account</span><span class="l-ko">기부금 입금 계좌</span></h4>
+      <p class="bank-sub">
+        <span class="l-en">Dedicated donation-only account, registered with the Seoul Metropolitan Government under the Donations Act.</span>
+        <span class="l-ko">기부금품법에 따라 서울특별시에 등록된 기부금 모집 전용 계좌입니다.</span>
+      </p>
+      <div class="bank-row">
+        <span class="b-lbl"><span class="l-en">Bank</span><span class="l-ko">은행</span></span>
+        <span class="b-val"><span class="l-en">Shinhan Bank, Seoul, Korea</span><span class="l-ko">신한은행</span></span>
+      </div>
+      <div class="bank-row l-en">
+        <span class="b-lbl">SWIFT / BIC</span>
+        <span class="b-val"><button type="button" data-copy-email="SHBKKRSE">SHBKKRSE</button></span>
+      </div>
+      <div class="bank-row">
+        <span class="b-lbl"><span class="l-en">Account No.</span><span class="l-ko">계좌번호</span></span>
+        <span class="b-val"><button type="button" data-copy-email="140-016-422460">140-016-422460</button></span>
+      </div>
+      <div class="bank-row">
+        <span class="b-lbl"><span class="l-en">Beneficiary</span><span class="l-ko">예금주</span></span>
+        <span class="b-val"><span class="l-en">Yerim Works Inc.</span><span class="l-ko">주식회사 예림웍스</span></span>
+      </div>
+      <p class="bank-note">
+        <span class="l-en">Tap SWIFT code or account number to copy. For international wires, please use your bank's
+        KRW remittance service or a transfer service of your choice. Every donation is reported to donors
+        and to the Seoul Metropolitan Government.</span>
+        <span class="l-ko">계좌번호를 누르면 복사됩니다. 모든 기부금은 후원자와 서울특별시에
+        투명하게 보고됩니다.</span>
+      </p>
+    </div>
+    ▲▲▲ 등록 완료 시 주석 해제 -->
 
     <div class="promise-grid">
       <div class="promise">
