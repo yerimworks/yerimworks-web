@@ -347,6 +347,8 @@
       color: var(--muted); font-size: 0.92rem;
       line-height: 1.85;
     }
+    .about-copy p + p { margin-top: 18px; }
+    .about-copy p strong { color: var(--text); font-weight: 700; }
     .stats { display: flex; gap: 52px; flex-wrap: wrap; }
     .stat-num {
       font-size: 2.6rem; font-weight: 900;
@@ -400,124 +402,99 @@
     }
     .footer-bar p { color: var(--muted); font-size: 0.76rem; }
 
-    /* ── HOLY TEXTS (Temimah) ── */
-    .holytexts {
+    /* ── NEWS (소식) ── */
+    .news {
       border-top: 1px solid var(--border);
       background:
-        radial-gradient(ellipse 60% 50% at 50% 0%, rgba(59,130,246,0.07) 0%, transparent 70%),
+        radial-gradient(ellipse 60% 50% at 50% 0%, rgba(59,130,246,0.06) 0%, transparent 70%),
         var(--bg);
-      padding: 96px 64px;
-      position: relative; overflow: hidden;
+      padding: 96px 0 90px;
+      overflow: hidden;
     }
-    .ht-inner {
-      max-width: 1100px; margin: 0 auto;
-      position: relative; z-index: 1;
+    .news-head {
+      max-width: 1400px; margin: 0 auto 40px;
+      padding: 0 64px;
+      display: flex; align-items: flex-end; justify-content: space-between;
+      gap: 24px; flex-wrap: wrap;
     }
-    .ht-eyebrow {
-      display: inline-flex; align-items: center; gap: 9px;
-      padding: 6px 15px;
-      background: rgba(59,130,246,0.1);
-      border: 1px solid rgba(59,130,246,0.28);
-      border-radius: 100px;
-      font-size: 0.66rem; font-weight: 700;
-      letter-spacing: 0.12em; text-transform: uppercase;
-      color: var(--blue); margin-bottom: 26px;
-    }
-    .ht-eyebrow .dot {
-      width: 6px; height: 6px; border-radius: 50%;
-      background: var(--blue); animation: pulse 2s ease-in-out infinite;
-    }
-    .ht-head {
-      display: flex; align-items: baseline; gap: 18px;
-      flex-wrap: wrap; margin-bottom: 8px;
-    }
-    .ht-hebrew {
-      font-size: clamp(2.2rem, 5vw, 3.4rem);
-      font-weight: 800; letter-spacing: -0.01em;
-      color: var(--text); line-height: 1;
-      direction: rtl;
-    }
-    .ht-title {
-      font-size: clamp(2rem, 4.5vw, 3rem);
-      font-weight: 900; letter-spacing: -0.03em;
-      line-height: 1.08;
-      background: linear-gradient(145deg, #fff 45%, rgba(255,255,255,0.5));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text;
-      margin-bottom: 22px;
-    }
-    .ht-lead {
-      font-size: 1.05rem; color: var(--text);
-      line-height: 1.8; max-width: 720px; margin-bottom: 20px;
-    }
-    .ht-lead strong { color: #fff; font-weight: 600; }
-    .ht-body {
-      font-size: 0.94rem; color: var(--muted);
-      line-height: 1.85; max-width: 720px; margin-bottom: 18px;
-    }
-    .ht-verse {
-      border-left: 2px solid rgba(59,130,246,0.5);
-      padding: 4px 0 4px 22px;
-      margin: 30px 0;
-      max-width: 680px;
-    }
-    .ht-verse p {
-      font-size: 1rem; color: var(--text);
-      line-height: 1.7; font-style: italic;
-    }
-    .ht-verse p em { font-style: normal; color: var(--blue); font-weight: 600; }
-    .ht-verse cite {
-      display: block; margin-top: 8px;
-      font-size: 0.78rem; color: var(--muted);
-      font-style: normal; letter-spacing: 0.04em;
-    }
-    .ht-stats {
-      display: flex; gap: 48px; flex-wrap: wrap;
-      margin: 40px 0 44px;
-    }
-    .ht-stat .num {
-      font-size: 2.2rem; font-weight: 900; letter-spacing: -0.04em;
-      background: linear-gradient(135deg, #fff, rgba(255,255,255,0.55));
-      -webkit-background-clip: text; -webkit-text-fill-color: transparent;
-      background-clip: text; line-height: 1;
-    }
-    .ht-stat .lbl {
-      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.07em;
-      text-transform: uppercase; color: var(--muted); margin-top: 7px;
-    }
-    .ht-apps {
-      display: flex; flex-wrap: wrap; gap: 9px; margin-bottom: 34px;
-    }
-    .ht-app {
-      padding: 7px 16px;
+    .news-head .sec-eyebrow { text-align: left; margin-bottom: 12px; }
+    .news-head .sec-title   { text-align: left; margin-bottom: 0; }
+    .news-nav { display: flex; gap: 10px; }
+    .news-nav button {
+      width: 42px; height: 42px; border-radius: 50%;
       background: rgba(255,255,255,0.04);
       border: 1px solid var(--border);
-      border-radius: 100px;
-      font-size: 0.8rem; font-weight: 500; color: var(--text);
+      color: var(--text); cursor: pointer;
+      display: flex; align-items: center; justify-content: center;
+      transition: background 0.2s, border-color 0.2s;
     }
-    .ht-app span { color: var(--muted); font-size: 0.72rem; }
-    .ht-foot {
-      font-size: 0.82rem; color: var(--muted);
-      letter-spacing: 0.02em;
+    .news-nav button:hover {
+      background: rgba(255,255,255,0.09);
+      border-color: rgba(255,255,255,0.22);
     }
-    .ht-foot strong { color: var(--text); font-weight: 600; }
-
-    /* Temimah division figure */
-    .ht-figure {
-      margin: 34px 0 10px;
-      max-width: 760px;
+    .news-track {
+      display: flex; gap: 20px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+      padding: 6px 64px 26px;
+      scrollbar-width: none;
+      -ms-overflow-style: none;
+    }
+    .news-track::-webkit-scrollbar { display: none; }
+    .news-card {
+      flex: 0 0 min(380px, 82vw);
+      scroll-snap-align: start;
+      background: var(--surface);
+      border: 1px solid var(--border);
       border-radius: 20px;
-      overflow: hidden;
-      border: 1px solid rgba(212,168,48,0.25);
-      box-shadow: 0 30px 80px rgba(0,0,0,0.5), inset 0 0 0 1px rgba(255,255,255,0.03);
+      padding: 30px 30px 26px;
+      display: flex; flex-direction: column;
+      text-decoration: none; color: inherit;
+      transition: transform 0.3s cubic-bezier(.25,.8,.25,1), border-color 0.3s, box-shadow 0.3s;
     }
-    .ht-figure img { display: block; width: 100%; height: auto; }
-    .ht-figure figcaption {
+    a.news-card:hover {
+      transform: translateY(-6px);
+      border-color: rgba(59,130,246,0.4);
+      box-shadow: 0 20px 50px rgba(59,130,246,0.12);
+    }
+    .news-meta {
+      display: flex; align-items: center; gap: 10px;
+      margin-bottom: 16px; flex-wrap: wrap;
+    }
+    .news-date {
       font-size: 0.72rem; color: var(--muted);
-      letter-spacing: 0.04em; text-align: center;
-      padding: 11px 14px;
-      background: rgba(255,255,255,0.02);
-      border-top: 1px solid var(--border);
+      letter-spacing: 0.06em; font-weight: 600;
+    }
+    .news-tag {
+      padding: 3px 11px; border-radius: 100px;
+      font-size: 0.62rem; font-weight: 700;
+      letter-spacing: 0.09em; text-transform: uppercase;
+      background: rgba(59,130,246,0.12);
+      border: 1px solid rgba(59,130,246,0.3);
+      color: var(--blue);
+    }
+    .news-tag.gold {
+      background: rgba(212,168,48,0.1);
+      border-color: rgba(212,168,48,0.3);
+      color: var(--gold);
+    }
+    .news-tag.purple {
+      background: rgba(168,85,247,0.1);
+      border-color: rgba(168,85,247,0.3);
+      color: var(--purple);
+    }
+    .news-card h3 {
+      font-size: 1.12rem; font-weight: 700;
+      letter-spacing: -0.015em; line-height: 1.4;
+      margin-bottom: 12px;
+    }
+    .news-card p {
+      font-size: 0.85rem; color: var(--muted);
+      line-height: 1.75; flex: 1;
+    }
+    .news-more {
+      margin-top: 20px;
+      font-size: 0.8rem; font-weight: 700; color: var(--blue);
     }
 
     /* ── RESPONSIVE ── */
@@ -529,8 +506,9 @@
       .divisions { padding: 40px 24px 80px; }
       .cards { grid-template-columns: 1fr; }
       .about { padding: 64px 24px; flex-direction: column; }
-      .holytexts { padding: 72px 24px; }
-      .ht-stats { gap: 30px; }
+      .news { padding: 72px 0 66px; }
+      .news-head { padding: 0 24px; }
+      .news-track { padding: 6px 24px 22px; }
       footer { padding: 56px 24px 0; }
       .footer-bar { margin: 40px 24px 0; }
     }
@@ -559,7 +537,7 @@
   <ul>
     <li><a href="apps.html"><span class="l-en">Our Apps</span><span class="l-ko">우리의 앱</span></a></li>
     <li><a href="#divisions"><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></a></li>
-    <li><a href="#holy-texts"><span class="l-en">Holy Texts</span><span class="l-ko">성경 텍스트</span></a></li>
+    <li><a href="#news"><span class="l-en">News</span><span class="l-ko">소식</span></a></li>
     <!-- 기부금품 모집 등록 완료 후 노출: <li><a href="rapha.html"><span class="l-en">Rapha Project</span><span class="l-ko">라파 프로젝트</span></a></li> -->
     <li><a href="#about"><span class="l-en">About</span><span class="l-ko">회사소개</span></a></li>
     <li><a href="#contact"><span class="l-en">Contact</span><span class="l-ko">문의</span></a></li>
@@ -704,126 +682,98 @@
   </div>
 </section>
 
-<!-- HOLY TEXTS · TEMIMAH (Software Division) -->
-<section class="holytexts" id="holy-texts">
-  <div class="ht-inner">
-    <span class="ht-eyebrow">
-      <span class="dot"></span>
-      <span class="l-en">Software Division · Holy Texts</span><span class="l-ko">소프트웨어 사업부 · 성경 텍스트</span>
-    </span>
-
-    <div class="ht-head">
-      <span class="ht-hebrew">תְּמִימָה</span>
+<!-- NEWS · 소식 -->
+<!--
+  ▼ 소식 카드 추가 방법: .news-track 안에 .news-card 하나를 맨 앞에 추가하면 됩니다(최신순).
+    링크가 있으면 <a class="news-card" href="...">, 없으면 <div class="news-card">.
+    태그 색상: 기본(파랑)=회사, .gold=프로젝트, .purple=앱 릴리즈
+-->
+<section class="news" id="news">
+  <div class="news-head">
+    <div>
+      <p class="sec-eyebrow"><span class="l-en">News</span><span class="l-ko">소식</span></p>
+      <h2 class="sec-title"><span class="l-en">What's Moving at Yerim Works.</span><span class="l-ko">예림웍스의 요즘.</span></h2>
     </div>
-    <h2 class="ht-title"><span class="l-en">Temimah — Toward the Whole Text.</span><span class="l-ko">테미마 — 온전한 본문을 향하여.</span></h2>
-
-    <p class="ht-lead">
-      <span class="l-en">In 2026, Yerim Works welcomed <strong>Yerimsoft</strong> (예림소프트) into our Software
-      Division — a studio <strong>founded in 2012</strong> to build Scripture apps trusted
-      by readers around the world. Their craft now continues here, under the
-      <strong>Temimah</strong> imprint — named for the Psalm that calls the Torah of the LORD
-      <em>temimah</em>: whole, sound, complete.</span>
-      <span class="l-ko">2026년, 예림웹스는 <strong>예림소프트</strong>(예림소프트)를 소프트웨어 사업부로
-      맞이했습니다 — <strong>2012년에 설립</strong>되어 전 세계 독자들이 신뢰하는 성경 앱을 만들어 온 스튜디오입니다.
-      그들의 작업은 이제 이곳에서 <strong>테미마</strong> 브랜드로 이어집니다 — 여호와의 토라를
-      <em>테미마(temimah)</em>, 곹 온전하고 흥 없으며 완전하다고 부른 시편에서 따온 이름입니다.</span>
-    </p>
-
-    <figure class="ht-figure">
-      <img src="holytexts/temima.png" alt="Temimah — preserving the unbroken chains of Scripture" loading="lazy">
-      <figcaption><span class="l-en">Temimah · Preserving the unbroken chains of Scripture — letter by letter, yod by stroke.</span><span class="l-ko">테미마 · 끕기지 않은 성경의 사슬을 지킵니다 — 한 글자 한 글자, 요드 한 획까지.</span></figcaption>
-    </figure>
-
-    <p class="ht-body">
-      <span class="l-en">We work at one of the most sensitive seams in religious publishing: faithfully
-      presenting the Hebrew Bible (Tanakh) without diminishing Jewish identity, while
-      remaining respectful to Christian readers. Few people realise that the chapter-
-      and verse-divisions of the Hebrew text differ from common Christian translations
-      in close to <strong>1,200 places</strong>. Rather than hide those differences, we make
-      them transparent — honoring the Masoretic tradition as our foundation while
-      respecting every reader's heritage.</span>
-      <span class="l-ko">우리는 종교 출판에서 가장 민감한 지점 중 하나에서 일합니다. 곧 유대인의 정체성을
-      훼손하지 않으면서 히브리 성경(타나크)을 충실히 제시하고, 동시에 기독교 독자를 존중하는 일입니다.
-      히브리 본문의 장·절 구분이 일반적인 기독교 번역과 거의 <strong>1,200곳</strong>에서 다르다는 사실을 아는 이는 드뭅니다.
-      우리는 그 차이를 숨기지 않고 투명하게 드러냅니다 — 마소라 전통을 토대로 삼으면서도 모든 독자의 유산을 존중합니다.</span>
-    </p>
-
-    <div class="ht-verse">
-      <p><span class="l-en">"The Torah of the LORD is <em>temimah</em> — whole, perfect — reviving the soul."</span><span class="l-ko">"여호와의 토라는 <em>테미마</em>하여 — 온전하고 완전하여 — 영혼을 소생시킵니다."</span></p>
-      <cite><span class="l-en">— Psalm 19:8 (תּוֹרַת יְהוָה תְּמִימָה)</span><span class="l-ko">— 시편 19:8 (תּוֹרַת יְהוָה תְּמִימָה)</span></cite>
+    <div class="news-nav">
+      <button id="newsPrev" aria-label="Previous news">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M10 3L5 8l5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+      <button id="newsNext" aria-label="Next news">
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M6 3l5 5-5 5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
     </div>
+  </div>
 
-    <p class="ht-body">
-      <span class="l-en">That word names our aim. <strong>Tradition is kept</strong> — yet through later scholarship
-      we draw ever nearer to the earliest authorial voice. We treasure the great
-      witnesses of the Masoretic transmission, the Leningrad and Aleppo codices, even
-      as careful study sometimes points toward a more original reading — a handful of
-      vowel-points (<em>niqqud</em>) among them. We do not overturn the tradition; we let
-      the text grow more complete, letter by letter, <em>yod</em> by stroke.</span>
-      <span class="l-ko">그 단어가 우리의 지향을 이름 짓습니다. <strong>전통은 지켜집니다</strong> — 그러면서도 후대의 학문을 통해
-      우리는 가장 이른 저자의 목소리에 더욱 가까이 다가갑니다. 우리는 마소라 전승의 위대한 증인들,
-      곧 레닌그라드 사본과 알레포 사본을 소중히 여깁니다. 세심한 연구가 때로 더 본래적인 독법
-      — 그중 몇몇 모음 부호(<em>니쿠드</em>) — 을 가리킬 때에도 그렇습니다. 우리는 전통을 뒤엎지 않습니다.
-      다만 본문이 한 글자 한 글자, <em>요드</em> 한 획씩 더 온전해지도록 합니다.</span>
-    </p>
+  <div class="news-track" id="newsTrack">
 
-    <p class="ht-body">
-      <span class="l-en">This is not a book printed once and closed. In our flagship app, <strong>Shalom
-      Tanach</strong>, the work ships as the <strong>Live Tanach Edition</strong> — a text that keeps
-      moving. As scholars and readers weigh in, in support and in challenge, each
-      release can refine a reading further toward the original. The edition is built
-      to grow more exact over time, never to stand frozen.</span>
-      <span class="l-ko">이것은 한 번 인쇄되고 닫히는 책이 아닙니다. 우리의 대표 앱 <strong>샬롬 타나크</strong>에서
-      이 작업은 <strong>라이브 타나크 에디션</strong>으로 출시됩니다 — 계속 움직이는 본문입니다.
-      학자와 독자들이 지지와 반론으로 의견을 더할 때마다, 각 릴리스는 독법을 원문에 더 가깝게 다듬어 갈 수 있습니다.
-      이 에디션은 시간이 흐를수록 더 정확해지도록 설계되었으며, 결코 얼어붙은 채 머물지 않습니다.</span>
-    </p>
-
-    <div class="ht-verse">
-      <p><span class="l-en">"Truly, until heaven and earth pass away, not one <em>yod</em>, not one
-        stroke of a letter, will pass from the Torah."</span><span class="l-ko">"진실로 천지가 없어지기 전에는 토라에서 <em>요드</em> 하나,
-        획 하나도 결코 없어지지 않을 것입니다."</span></p>
-      <cite><span class="l-en">— Yeshua of Nazareth (יֵשַׁוּע), a first-century Jewish teacher</span><span class="l-ko">— 나사렛 예수아(יֵשַׁוּע), 1세기 유대 교사</span></cite>
-    </div>
-
-    <p class="ht-body">
-      <span class="l-en">Whether read in the synagogue or the church, that reverence for the text is
-      shared ground. Where centuries of transmission left scribal traces — such as the
-      well-known reading at <strong>Genesis 18:22</strong> — we study, document, and let the
-      text speak for itself, letter by letter, <em>yod</em> by stroke.</span>
-      <span class="l-ko">회당에서 읽히든 교회에서 읽히든, 본문을 향한 그 경외는 공유된 토대입니다.
-      수 세기의 전승이 서기관의 흔적을 남긴 곳 — 이를테면 잘 알려진 <strong>창세기 18:22</strong>의 독법 — 에서
-      우리는 연구하고 기록하며, 본문이 한 글자 한 글자, <em>요드</em> 한 획씩 스스로 말하게 합니다.</span>
-    </p>
-
-    <div class="ht-stats">
-      <div class="ht-stat">
-        <div class="num">2012</div>
-        <div class="lbl"><span class="l-en">Founded</span><span class="l-ko">설립</span></div>
+    <!-- ▼ 기부금품 모집 등록 완료 시 주석 해제 (라파 프로젝트 소식)
+    <a class="news-card" href="rapha.html">
+      <div class="news-meta">
+        <span class="news-tag gold"><span class="l-en">Rapha Project</span><span class="l-ko">라파 프로젝트</span></span>
+        <span class="news-date">2026.__</span>
       </div>
-      <div class="ht-stat">
-        <div class="num">~1,200</div>
-        <div class="lbl"><span class="l-en">Versification Bridges</span><span class="l-ko">장절 대응 지점</span></div>
+      <h3><span class="l-en">The Rapha Project is now open.</span><span class="l-ko">라파 프로젝트가 문을 열었습니다.</span></h3>
+      <p>
+        <span class="l-en">Our first patient, and the story of how $5 from 30,000 people can change one life. Registered with the Seoul Metropolitan Government.</span>
+        <span class="l-ko">첫 번째 환자, 그리고 3만 명의 5달러가 한 생명을 바꾸는 이야기. 서울특별시 기부금품 모집 등록을 마쳊습니다.</span>
+      </p>
+      <div class="news-more"><span class="l-en">Visit the project →</span><span class="l-ko">프로젝트 보기 →</span></div>
+    </a>
+    -->
+
+    <!-- ▼ 샬롬 타나크 릴리즈 시 주석 해제
+    <a class="news-card" href="apps.html">
+      <div class="news-meta">
+        <span class="news-tag purple"><span class="l-en">App Release</span><span class="l-ko">앱 릴리즈</span></span>
+        <span class="news-date">2026.__</span>
       </div>
-      <div class="ht-stat">
-        <div class="num">Live</div>
-        <div class="lbl"><span class="l-en">Tanach Edition</span><span class="l-ko">타나크 에디션</span></div>
+      <h3><span class="l-en">Shalom Tanach — Live Tanach Edition is out.</span><span class="l-ko">샬롬 타나크 — 라이브 타나크 에디션 출시.</span></h3>
+      <p>
+        <span class="l-en">Our flagship Scripture app ships with a text that keeps moving — built to grow more exact over time.</span>
+        <span class="l-ko">계속 움직이는 본문을 담은 대표 성경 앱 — 시간이 흐를수록 더 정확해지도록 설계되었습니다.</span>
+      </p>
+      <div class="news-more"><span class="l-en">See the app →</span><span class="l-ko">앱 보기 →</span></div>
+    </a>
+    -->
+
+    <a class="news-card" href="#about">
+      <div class="news-meta">
+        <span class="news-tag"><span class="l-en">Company</span><span class="l-ko">회사</span></span>
+        <span class="news-date">2026.08</span>
       </div>
+      <h3><span class="l-en">Preparing for preliminary social-enterprise designation.</span><span class="l-ko">예비사회적기업 지정을 준비하고 있습니다.</span></h3>
+      <p>
+        <span class="l-en">We employ young people from vulnerable groups and work alongside them — one of the things settled before profit.</span>
+        <span class="l-ko">취약계층 청년을 고용하여 함께 일합니다 — 이익보다 먼저 정해 둔 것들 중 하나입니다.</span>
+      </p>
+      <div class="news-more"><span class="l-en">How we work →</span><span class="l-ko">일하는 방식 →</span></div>
+    </a>
+
+    <div class="news-card">
+      <div class="news-meta">
+        <span class="news-tag gold"><span class="l-en">In Preparation</span><span class="l-ko">준비 중</span></span>
+        <span class="news-date">2026.07</span>
+      </div>
+      <h3><span class="l-en">Getting ready to help patients with no access to treatment.</span><span class="l-ko">치료받을 길 없는 환자를 돕기 위한 준비.</span></h3>
+      <p>
+        <span class="l-en">We have applied to register as a donation-collecting entity with the Seoul Metropolitan Government. When registration is complete, the news will appear right here.</span>
+        <span class="l-ko">서울특별시에 기부금품 모집 단체 등록을 신청했습니다. 등록이 완료되면 이 자리에서 소식을 전하겠습니다.</span>
+      </p>
     </div>
 
-    <div class="ht-apps">
-      <span class="ht-app">Shalom Tanach · <span class="l-en">Live Tanach Edition</span><span class="l-ko">라이브 타나크 에디션</span> <span>שלום תנ״ך</span></span>
-      <span class="ht-app">Woorimal <span>우리말통독성경</span></span>
-      <span class="ht-app"><span class="l-en">Hebrew Audio Bible</span><span class="l-ko">히브리어 오디오 성경</span></span>
-      <span class="ht-app"><span class="l-en">Multilingual Scriptures</span><span class="l-ko">다국어 성경</span></span>
-    </div>
+    <a class="news-card" href="temimah.html">
+      <div class="news-meta">
+        <span class="news-tag"><span class="l-en">Software Division</span><span class="l-ko">소프트웨어 사업부</span></span>
+        <span class="news-date">2026</span>
+      </div>
+      <h3><span class="l-en">Yerimsoft joins Yerim Works.</span><span class="l-ko">예림소프트가 예림웍스에 합류했습니다.</span></h3>
+      <p>
+        <span class="l-en">A studio building Scripture apps since 2012 now continues its craft here, under the Temimah imprint — whole, sound, complete.</span>
+        <span class="l-ko">2012년부터 성경 앱을 만들어 온 스튜디오가 이제 '테미마' 브랜드로 그 작업을 이어갑니다 — 온전하고, 흠 없고, 완전하게.</span>
+      </p>
+      <div class="news-more"><span class="l-en">The Temimah story →</span><span class="l-ko">테미마 이야기 →</span></div>
+    </a>
 
-    <p class="ht-foot">
-      <span class="l-en"><strong>Temimah</strong> is a Holy Texts studio of Yerim Works Inc., Software Division.
-      Formerly Yerimsoft (예림소프트 / yearimsoft).</span>
-      <span class="l-ko"><strong>테미마</strong>는 예림웍스 주식회사 소프트웨어 사업부의 성경 텍스트 스튜디오입니다.
-      옛 예림소프트(예림소프트 / yearimsoft).</span>
-    </p>
   </div>
 </section>
 
@@ -841,11 +791,32 @@
       우리는 기술 전문성, 부동산 관리 노하우, 화장품 과학을 결합하여 고객과 임차인,
       소비자 모두에게 지속적인 가치를 전하는 사업을 만듭니다.</span>
     </p>
+    <p>
+      <span class="l-en"><strong>Decided before profit.</strong><br>
+      Yerim Works is a for-profit company — but a few things were settled before we opened.
+      Our CEO, a practicing ENT specialist, serves <strong>without pay</strong>. We <strong>employ
+      young people from vulnerable groups</strong> and work alongside them, and part of what we earn
+      goes to patients who have no access to treatment. We are preparing for
+      <strong>preliminary social-enterprise designation</strong> in Korea, and registration as a
+      donation-collecting entity with the Seoul Metropolitan Government is underway.
+      We don't consider any of this remarkable. It is simply how the company works.</span>
+      <span class="l-ko"><strong>이익보다 먼저 정한 것들.</strong><br>
+      예림웍스는 영리 기업이지만, 시작할 때 몇 가지를 먼저 정해두었습니다.
+      대표이사는 현직 이비인후과 전문의로, <strong>보수를 받지 않습니다</strong>.
+      회사는 <strong>취약계층 청년을 고용</strong>하여 함께 일하고, 버는 동안의 일부는 치료받을 길이 없는
+      환자를 돕는 데 씁니다. 현재 <strong>예비사회적기업 지정</strong>을 준비하고 있으며,
+      서울특별시에 기부금품 모집 단체 등록을 신청한 상태입니다.
+      이것을 특별한 일이라고 생각하지 않습니다. 회사가 일하는 방식일 뿐입니다.</span>
+    </p>
   </div>
   <div class="stats">
     <div>
       <div class="stat-num">3</div>
       <div class="stat-label"><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></div>
+    </div>
+    <div>
+      <div class="stat-num">₩0</div>
+      <div class="stat-label"><span class="l-en">CEO Salary</span><span class="l-ko">대표이사 보수</span></div>
     </div>
     <div>
       <div class="stat-num">8+</div>
@@ -886,7 +857,7 @@
     <h4><span class="l-en">Divisions</span><span class="l-ko">사업부문</span></h4>
     <ul>
       <li><a href="software.html"><span class="l-en">Software</span><span class="l-ko">소프트웨어</span></a></li>
-      <li><a href="#holy-texts"><span class="l-en">Holy Texts · Temimah</span><span class="l-ko">성경 텍스트 · 테미마</span></a></li>
+      <li><a href="temimah.html"><span class="l-en">Holy Texts · Temimah</span><span class="l-ko">성경 텍스트 · 테미마</span></a></li>
       <!-- 기부금품 모집 등록 완료 후 노출: <li><a href="rapha.html"><span class="l-en">Rapha Project</span><span class="l-ko">라파 프로젝트</span></a></li> -->
       <li><a href="#divisions"><span class="l-en">Building Management</span><span class="l-ko">건물관리</span></a></li>
       <li><a href="#divisions"><span class="l-en">Cosmetics</span><span class="l-ko">화장품</span></a></li>
@@ -917,6 +888,8 @@
 
 <script>
 (function(){var KEY='yw_lang';var swLinks=Array.prototype.slice.call(document.querySelectorAll('a[href="software.html"]'));function apply(l,save){if(save){try{localStorage.setItem(KEY,l);}catch(e){}}var d=document.documentElement;d.setAttribute('data-lang',l);d.setAttribute('lang',l);document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.setAttribute('aria-current',a.getAttribute('data-yw-lang')===l?'true':'false');});swLinks.forEach(function(a){a.setAttribute('href',l==='ko'?'products.html':'software.html');});}document.querySelectorAll('[data-yw-lang]').forEach(function(a){a.addEventListener('click',function(e){e.preventDefault();apply(a.getAttribute('data-yw-lang'),true);});});apply(document.documentElement.getAttribute('data-lang')||'en',false);})();
+// News slider arrows
+(function(){var t=document.getElementById('newsTrack');if(!t)return;var step=function(){var c=t.querySelector('.news-card');return c?c.offsetWidth+20:400;};var p=document.getElementById('newsPrev'),n=document.getElementById('newsNext');if(p)p.addEventListener('click',function(){t.scrollBy({left:-step(),behavior:'smooth'});});if(n)n.addEventListener('click',function(){t.scrollBy({left:step(),behavior:'smooth'});});})();
 </script>
 </body>
 </html>
