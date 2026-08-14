@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>결제 완료 — 예림웍스 주식회사 (Yerim Works Inc.)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #07070d; --surface: #111120; --border: rgba(255,255,255,0.07);
+      --text: #f0f0f8; --muted: #8888b0; --blue: #3b82f6; --green: #4ade80;
+    }
+    body {
+      font-family: 'Inter', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 44px 38px; max-width: 520px; width: 100%; text-align: center;
+    }
+    .mark {
+      width: 64px; height: 64px; margin: 0 auto 20px; border-radius: 50%;
+      background: rgba(74,222,128,0.12); border: 1px solid rgba(74,222,128,0.4);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 30px; color: var(--green);
+    }
+    h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    .detail {
+      text-align: left; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 28px; font-size: 0.86rem;
+    }
+    .detail .row { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; }
+    .detail .row + .row { border-top: 1px solid var(--border); }
+    .detail .k { color: var(--muted); flex-shrink: 0; }
+    .detail .v { font-weight: 600; word-break: break-all; text-align: right; }
+    .btn {
+      display: inline-block; padding: 13px 26px; background: var(--blue); color: #fff;
+      border-radius: 10px; text-decoration: none; font-size: 0.9rem; font-weight: 700;
+      box-shadow: 0 4px 18px rgba(59,130,246,0.35);
+    }
+    .note { margin-top: 18px; font-size: 0.76rem; color: var(--muted); line-height: 1.7; }
+    .note a { color: var(--blue); }
+  </style>
+</head>
+<body>
+
+<main class="card">
+  <div class="mark">✓</div>
+  <h1>결제가 완료되었습니다</h1>
+  <p class="sub">주문이 정상적으로 접수되었습니다.<br>영업일 기준 1일 이내에 담당자가 이메일로 연락드립니다.</p>
+
+  <div class="detail">
+    <div class="row"><span class="k">주문번호</span><span class="v" id="orderId">—</span></div>
+    <div class="row"><span class="k">결제금액</span><span class="v" id="amount">—</span></div>
+  </div>
+
+  <a class="btn" href="index.html">홈으로 돌아가기</a>
+
+  <p class="note">
+    주문·환불 문의: <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a> / 02-733-7555<br>
+    환불 기준은 <a href="refund.html">환불정책</a>을 확인해 주세요.
+  </p>
+</main>
+
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var orderId = p.get("orderId");
+  var amount = parseInt(p.get("amount"), 10);
+  if (orderId) document.getElementById("orderId").textContent = orderId;
+  if (!isNaN(amount)) document.getElementById("amount").textContent = "₩" + amount.toLocaleString("ko-KR");
+  // TODO: 라이브 전환 시 백엔드(yerimworks-pay Worker) /confirm 호출로 결제 승인 처리
+  // fetch("https://pay.yerimworks.com/confirm", { method: "POST", headers: { "Content-Type": "application/json" },
+  //   body: JSON.stringify({ paymentKey: p.get("paymentKey"), orderId: orderId, amount: amount }) })
+})();
+</script>
+
+</body>
+</html>

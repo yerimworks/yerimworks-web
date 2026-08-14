@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>결제 실패 — 예림웍스 주식회사 (Yerim Works Inc.)</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --bg: #07070d; --surface: #111120; --border: rgba(255,255,255,0.07);
+      --text: #f0f0f8; --muted: #8888b0; --blue: #3b82f6; --red: #f87171;
+    }
+    body {
+      font-family: 'Inter', 'Apple SD Gothic Neo', 'Malgun Gothic', system-ui, sans-serif;
+      background: var(--bg); color: var(--text); line-height: 1.6;
+      min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 24px;
+    }
+    .card {
+      background: var(--surface); border: 1px solid var(--border); border-radius: 20px;
+      padding: 44px 38px; max-width: 520px; width: 100%; text-align: center;
+    }
+    .mark {
+      width: 64px; height: 64px; margin: 0 auto 20px; border-radius: 50%;
+      background: rgba(248,113,113,0.12); border: 1px solid rgba(248,113,113,0.4);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 30px; color: var(--red);
+    }
+    h1 { font-size: 1.5rem; font-weight: 800; margin-bottom: 10px; }
+    .sub { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+    .detail {
+      text-align: left; border: 1px solid var(--border); border-radius: 12px;
+      padding: 18px 20px; margin-bottom: 28px; font-size: 0.86rem;
+    }
+    .detail .row { display: flex; justify-content: space-between; gap: 14px; padding: 6px 0; }
+    .detail .row + .row { border-top: 1px solid var(--border); }
+    .detail .k { color: var(--muted); flex-shrink: 0; }
+    .detail .v { font-weight: 600; word-break: break-all; text-align: right; }
+    .btn {
+      display: inline-block; padding: 13px 26px; background: var(--blue); color: #fff;
+      border-radius: 10px; text-decoration: none; font-size: 0.9rem; font-weight: 700;
+      box-shadow: 0 4px 18px rgba(59,130,246,0.35);
+    }
+    .note { margin-top: 18px; font-size: 0.76rem; color: var(--muted); line-height: 1.7; }
+    .note a { color: var(--blue); }
+  </style>
+</head>
+<body>
+
+<main class="card">
+  <div class="mark">✕</div>
+  <h1>결제에 실패했습니다</h1>
+  <p class="sub">결제가 완료되지 않았습니다. 잠시 후 다시 시도해 주세요.</p>
+
+  <div class="detail">
+    <div class="row"><span class="k">오류 코드</span><span class="v" id="code">—</span></div>
+    <div class="row"><span class="k">오류 내용</span><span class="v" id="message">—</span></div>
+  </div>
+
+  <a class="btn" href="products.html">상품 페이지로 돌아가기</a>
+
+  <p class="note">
+    문제가 계속되면 <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a> / 02-733-7555 로 문의해 주세요.
+  </p>
+</main>
+
+<script>
+(function () {
+  var p = new URLSearchParams(location.search);
+  var code = p.get("code");
+  var message = p.get("message");
+  if (code) document.getElementById("code").textContent = code;
+  if (message) document.getElementById("message").textContent = message;
+})();
+</script>
+
+</body>
+</html>

@@ -105,6 +105,9 @@
       box-shadow: 0 4px 18px rgba(59,130,246,0.35);
     }
     .buy:hover { background: #2563eb; transform: translateY(-2px); box-shadow: 0 8px 26px rgba(59,130,246,0.45); }
+    button.buy { width: 100%; border: none; cursor: pointer; font-family: inherit; }
+    .buy-alt { display: block; text-align: center; margin-top: 10px; font-size: 0.78rem; color: var(--muted); text-decoration: none; transition: color 0.2s; }
+    .buy-alt:hover { color: var(--text); }
 
     /* ── POLICY ── */
     .policy { max-width: 1280px; margin: 0 auto; padding: 10px 48px 70px; }
@@ -193,7 +196,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩18,900,000</span><span class="was">₩21,000,000</span><span class="save">210만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0000 신규 앱 개발">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0000" data-name="신규 앱 개발" data-price="18900000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0000 신규 앱 개발">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -230,7 +234,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩12,600,000</span><span class="was">₩21,000,000</span><span class="save">840만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0001 앱 데이터 이전 및 재설계">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0001" data-name="앱 데이터 이전 및 재설계" data-price="12600000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0001 앱 데이터 이전 및 재설계">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -267,7 +272,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩11,900,000</span><span class="was">₩18,200,000</span><span class="save">630만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0002 신규 앱 그래픽 디자인">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0002" data-name="신규 앱 그래픽 디자인" data-price="11900000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0002 신규 앱 그래픽 디자인">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -304,7 +310,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩14,700,000</span><span class="was">₩21,000,000</span><span class="save">630만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0003 레거시 앱 복구 및 재개발">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0003" data-name="레거시 앱 복구 및 재개발" data-price="14700000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0003 레거시 앱 복구 및 재개발">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -339,7 +346,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩7,000,000</span><span class="was">₩9,800,000</span><span class="save">280만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0004 앱 유지보수 및 업데이트">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0004" data-name="앱 유지보수 및 업데이트" data-price="7000000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0004 앱 유지보수 및 업데이트">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -376,7 +384,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩16,800,000</span><span class="was">₩21,000,000</span><span class="save">420만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0005 CI 및 로고 디자인 개선">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0005" data-name="CI 및 로고 디자인 개선" data-price="16800000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0005 CI 및 로고 디자인 개선">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -413,7 +422,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩15,400,000</span><span class="was">₩21,000,000</span><span class="save">560만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0006 앱 코드 리뷰 및 개선">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0006" data-name="앱 코드 리뷰 및 개선" data-price="15400000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0006 앱 코드 리뷰 및 개선">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -450,7 +460,8 @@
       <div class="svc-foot">
         <div class="svc-price"><span class="now">₩8,400,000</span><span class="was">₩11,900,000</span><span class="save">350만원 할인</span></div>
         <p class="vat-note">부가세(VAT) 별도</p>
-        <a class="buy" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0007 모바일 웹사이트 제작">구매 문의</a>
+        <button class="buy" type="button" data-sku="YRS-0007" data-name="모바일 웹사이트 제작" data-price="8400000">결제하기</button>
+        <a class="buy-alt" href="mailto:teamsoft@yerimworks.com?subject=[구매문의] YRS-0007 모바일 웹사이트 제작">이메일로 문의하기</a>
       </div>
     </div>
   </article>
@@ -491,6 +502,56 @@
   </p>
   <p class="copy">© 2026 예림웍스 주식회사 (Yerim Works Inc.). All rights reserved.</p>
 </footer>
+
+<!-- 토스페이먼츠 결제창형 결제 -->
+<script src="https://js.tosspayments.com/v2/standard"></script>
+<script>
+(function () {
+  // 테스트 키 — 계약 완료 후 라이브 키로 교체
+  var clientKey = "test_gck_docs_Ovk5rk1EwkEbP0W43n07xlzm";
+  var tossPayments = TossPayments(clientKey);
+  var widgets = tossPayments.widgets({ customerKey: TossPayments.ANONYMOUS });
+  var busy = false;
+
+  document.querySelectorAll("button.buy[data-sku]").forEach(function (btn) {
+    btn.addEventListener("click", async function () {
+      if (busy) return;
+      busy = true;
+      var label = btn.textContent;
+      btn.textContent = "결제창 여는 중…";
+      try {
+        var sku = btn.getAttribute("data-sku");
+        var name = btn.getAttribute("data-name");
+        var price = parseInt(btn.getAttribute("data-price"), 10);
+        var orderId = sku + "-" + Date.now() + "-" + Math.random().toString(36).slice(2, 8);
+
+        await widgets.setAmount({ value: price, currency: "KRW" });
+        var paymentWindow = await widgets.renderPaymentWindow({
+          variantKey: { paymentMethod: "DEFAULT", agreement: "AGREEMENT" }
+        });
+        paymentWindow.on("paymentRequest", async function () {
+          try {
+            await widgets.requestPayment({
+              orderId: orderId,
+              orderName: sku + " " + name,
+              successUrl: location.origin + "/success.html",
+              failUrl: location.origin + "/fail.html"
+            });
+          } catch (e) {
+            console.error(e);
+          }
+        });
+      } catch (e) {
+        console.error(e);
+        alert("결제창을 여는 중 문제가 발생했습니다. 잠시 후 다시 시도하거나 이메일로 문의해 주세요.");
+      } finally {
+        btn.textContent = label;
+        busy = false;
+      }
+    });
+  });
+})();
+</script>
 
 </body>
 </html>
