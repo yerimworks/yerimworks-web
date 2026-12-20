@@ -1,0 +1,643 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Tiqqunei Niqqud · Daniel 9:24–25 — Temimah</title>
+<meta name="description" content="A proposal to read שבעים in Daniel 9:24–25 as the dual of Leviticus 12:5 (two weeks). When was Gabriel's pronunciation forgotten? Temimah, a Holy Texts studio of Yerim Works." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Frank+Ruhl+Libre:wght@400;500;700;900&family=Noto+Serif+KR:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --ink:        #0b0f1a;
+    --ink-soft:   #141a2b;
+    --gold:       #c8a24a;
+    --gold-soft:  #e3c97f;
+    --gold-deep:  #d0aa55;
+    --violet:     #b39ddb;
+    --parchment:  #0b0f1a;
+    --card:       #141a2b;
+    --line:       rgba(255,255,255,0.09);
+    --text:       #ece7da;
+    --text-soft:  #a6adbf;
+    --he-serif:   'Frank Ruhl Libre', 'Times New Roman', serif;
+    --en-serif:   'EB Garamond', Georgia, serif;
+    --ko-serif:   'Noto Serif KR', serif;
+    --pro:        #48b98a;
+    --tikkun:     #d9a53a;
+    --none:       #8b8f9a;
+    --ketiv:      #e86b6b;
+  }
+
+  * { box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    margin: 0;
+    background: var(--parchment);
+    color: var(--text);
+    font-family: var(--en-serif);
+    line-height: 1.75;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ===== Top brand bar ===== */
+  .topbar {
+    background: var(--ink);
+    color: #d9dce6;
+    font-size: .8rem;
+    letter-spacing: .14em;
+    text-transform: uppercase;
+    padding: .6rem 1.5rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 1px solid rgba(200,162,74,.25);
+  }
+  .topbar .he { font-family: var(--he-serif); font-size: 1.05rem; letter-spacing: 0; color: var(--gold-soft); }
+  .topbar a { color: var(--gold-soft); text-decoration: none; }
+
+  /* ===== Hero ===== */
+  .hero {
+    background:
+      radial-gradient(120% 140% at 50% -20%, rgba(75,59,107,.55), transparent 60%),
+      linear-gradient(180deg, var(--ink) 0%, var(--ink-soft) 100%);
+    color: #f3efe4;
+    text-align: center;
+    padding: 4.5rem 1.5rem 4rem;
+    position: relative;
+    overflow: hidden;
+  }
+  .hero::after {
+    content: "";
+    position: absolute; left: 0; right: 0; bottom: 0; height: 3px;
+    background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  }
+  .hero .eyebrow {
+    font-family: var(--en-serif);
+    letter-spacing: .35em;
+    text-transform: uppercase;
+    font-size: .82rem;
+    color: var(--gold-soft);
+    margin-bottom: 1.4rem;
+  }
+  .hero h1 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: clamp(2.1rem, 5vw, 3.4rem);
+    margin: 0 0 .4rem;
+    letter-spacing: .01em;
+  }
+  .hero .he-verse {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: clamp(1.6rem, 4.5vw, 2.6rem);
+    font-weight: 500;
+    color: #fff;
+    margin: 1.6rem auto .6rem;
+    max-width: 30ch;
+    line-height: 1.6;
+  }
+  .hero .ref {
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #c6cbd9;
+    font-size: 1.05rem;
+  }
+  .hero .ref a { color: var(--gold-soft); text-decoration: none; border-bottom: 1px solid rgba(227,201,127,.4); }
+  .hero .motto {
+    margin-top: 2.2rem;
+    font-family: var(--en-serif);
+    font-style: italic;
+    color: #aeb4c4;
+    font-size: 1rem;
+  }
+  .hero .motto .he { font-family: var(--he-serif); font-style: normal; color: var(--gold-soft); }
+
+  /* ===== Layout ===== */
+  main {
+    max-width: 1180px;
+    margin: 0 auto;
+    padding: 3.5rem 1.5rem 5rem;
+  }
+
+  section { margin-bottom: 4rem; }
+
+  .sec-head {
+    display: flex;
+    align-items: baseline;
+    gap: 1rem;
+    border-bottom: 2px solid var(--line);
+    padding-bottom: .7rem;
+    margin-bottom: 1.8rem;
+  }
+  .sec-head h2 {
+    font-family: var(--en-serif);
+    font-weight: 600;
+    font-size: 1.7rem;
+    margin: 0;
+    color: var(--text);
+  }
+  .sec-head .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    color: var(--gold-deep);
+    font-size: 1.4rem;
+  }
+  .sec-head .num {
+    font-family: var(--en-serif);
+    color: var(--gold);
+    font-size: 1.1rem;
+    font-weight: 600;
+  }
+
+  .lead {
+    font-size: 1.05rem;
+    color: var(--text-soft);
+    max-width: 70ch;
+    margin: 0 0 1.5rem;
+  }
+
+  /* ===== Verse card ===== */
+  .verse-card {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    padding: 2rem 2.2rem;
+    box-shadow: 0 10px 30px -22px rgba(11,15,26,.4);
+    margin-bottom: 1.5rem;
+  }
+  .verse-card .label {
+    font-family: var(--en-serif);
+    letter-spacing: .2em;
+    text-transform: uppercase;
+    font-size: .75rem;
+    color: var(--gold-deep);
+    margin-bottom: .6rem;
+  }
+  .verse-card .he {
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.9rem;
+    line-height: 1.7;
+    color: var(--text);
+  }
+  .verse-card .keys {
+    margin-top: 1rem;
+    font-family: var(--he-serif);
+    direction: rtl;
+    font-size: 1.05rem;
+    color: var(--text-soft);
+  }
+  .verse-card .keys .lbl { font-family: var(--en-serif); color: var(--gold-deep); font-size: .8rem; letter-spacing:.1em; direction:ltr; display:inline-block; margin-bottom:.2rem;}
+
+  /* ===== Tables ===== */
+  .table-wrap { overflow-x: auto; border-radius: 12px; border: 1px solid var(--line); background: var(--card); }
+  table { border-collapse: collapse; width: 100%; font-size: .92rem; min-width: 760px; }
+  thead th {
+    background: var(--ink);
+    color: var(--gold-soft);
+    font-family: var(--en-serif);
+    font-weight: 600;
+    letter-spacing: .06em;
+    text-align: left;
+    padding: .85rem 1rem;
+    position: sticky; top: 0;
+  }
+  tbody td {
+    padding: .9rem 1rem;
+    border-top: 1px solid var(--line);
+    vertical-align: top;
+  }
+  tbody tr:nth-child(even) { background: rgba(255,255,255,0.035); }
+  td.he { font-family: var(--he-serif); direction: rtl; text-align: right; font-size: 1.05rem; line-height: 1.7; }
+  td.he b { color: var(--ketiv); }
+  td.auth { font-family: var(--en-serif); font-weight: 600; white-space: nowrap; }
+  td.auth a { color: var(--text); text-decoration: none; border-bottom: 1px solid var(--gold); }
+  td.auth a:hover { color: var(--gold-deep); }
+  td.auth .ext { color: var(--gold); font-size: .8em; }
+  td.muted, .muted { color: var(--none); font-style: italic; }
+
+  .badge {
+    display: inline-block;
+    font-family: var(--en-serif);
+    font-size: .72rem;
+    font-weight: 600;
+    letter-spacing: .08em;
+    text-transform: uppercase;
+    padding: .18rem .6rem;
+    border-radius: 999px;
+    white-space: nowrap;
+  }
+  .b-tikkun { background: rgba(176,122,22,.12); color: var(--tikkun); border: 1px solid rgba(176,122,22,.3); }
+  .b-none   { background: rgba(139,143,154,.12);color: var(--none);   border: 1px solid rgba(139,143,154,.3); }
+  .b-ketiv  { background: rgba(178,59,59,.1);   color: var(--ketiv);  border: 1px solid rgba(178,59,59,.3); }
+  .b-acad   { background: rgba(75,59,107,.1);   color: var(--violet); border: 1px solid rgba(75,59,107,.3); }
+
+  /* verdict dots for versions */
+  .dot { font-size: .9em; }
+
+  /* ===== Callout ===== */
+  .callout {
+    background: linear-gradient(180deg, #12182a 0%, #171d30 100%);
+    border: 1px solid var(--line);
+    border-left: 4px solid var(--gold);
+    border-radius: 10px;
+    padding: 1.4rem 1.6rem;
+    margin: 1.5rem 0;
+  }
+  .callout .he { font-family: var(--he-serif); direction: rtl; color: var(--text); }
+
+  /* ===== Series index ===== */
+  .idx-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: .8rem; margin-top: 1.2rem; }
+  .idx-card { display: block; text-decoration: none; border: 1px solid var(--line); border-radius: 10px; padding: .9rem 1rem; background: var(--card); transition: .18s ease; position: relative; }
+  a.idx-card:hover { border-color: var(--gold); box-shadow: 0 4px 16px rgba(176,122,22,.12); transform: translateY(-2px); }
+  .idx-card .idx-num { font-family: var(--en-serif); font-size: .72rem; color: var(--gold-deep); letter-spacing: .1em; }
+  .idx-card .idx-ref { font-family: var(--en-serif); color: var(--text); font-weight: 600; margin: .15rem 0 .1rem; }
+  .idx-card .idx-he { font-family: var(--he-serif); direction: rtl; color: var(--text-soft); font-size: .95rem; }
+  .idx-card.current { border-color: var(--gold); background: rgba(200,162,74,0.12); }
+  .idx-card.locked { background: rgba(255,255,255,0.03); opacity: .72; cursor: default; }
+  .idx-card.locked .idx-ref { color: var(--none); font-weight: 500; }
+  .idx-tag { font-family: var(--en-serif); font-size: .6rem; text-transform: uppercase; letter-spacing: .1em; border-radius: 999px; padding: .12rem .45rem; position: absolute; top: .7rem; right: .7rem; }
+  .idx-tag.now  { color: var(--gold-deep); border: 1px solid rgba(176,122,22,.35); background: rgba(176,122,22,.1); }
+  .idx-tag.soon { color: var(--none); border: 1px solid rgba(139,143,154,.3); }
+
+  /* ===== Footer ===== */
+  footer {
+    background: var(--ink);
+    color: #aeb4c4;
+    padding: 3rem 1.5rem 2.4rem;
+    font-size: .9rem;
+  }
+  footer .inner { max-width: 1180px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 2rem; }
+  footer h4 { font-family: var(--en-serif); color: var(--gold-soft); letter-spacing: .12em; text-transform: uppercase; font-size: .8rem; margin: 0 0 .9rem; }
+  footer a { color: #c6cbd9; text-decoration: none; display: block; margin-bottom: .35rem; }
+  footer a:hover { color: var(--gold-soft); }
+  footer .brand-he { font-family: var(--he-serif); color: var(--gold-soft); font-size: 1.3rem; }
+  footer .legal { max-width: 1180px; margin: 2.2rem auto 0; padding-top: 1.4rem; border-top: 1px solid rgba(200,162,74,.2); font-size: .8rem; color: #7e8499; line-height: 1.7; }
+  footer .legal a { display: inline; color: var(--gold-soft); }
+
+  @media (max-width: 760px) {
+    footer .inner { grid-template-columns: 1fr; }
+    .verse-card { padding: 1.5rem; }
+  }
+</style>
+<link rel="alternate" hreflang="ko" href="https://yerimworks.com/holytexts/niq_01_daniel_9_24.html">
+<link rel="alternate" hreflang="en" href="https://yerimworks.com/holytexts/niq_01_daniel_9_24_en.html">
+<link rel="alternate" hreflang="x-default" href="https://yerimworks.com/holytexts/niq_01_daniel_9_24_en.html">
+<style>.lang-toggle a{padding:.1rem .45rem;margin-left:.2rem;border:1px solid rgba(200,162,74,.4);border-radius:6px;font-size:.78rem;text-decoration:none}.lang-toggle a[aria-current="true"]{background:var(--gold-soft);color:#141414}.h{font-family:var(--he-serif);unicode-bidi:isolate}</style>
+<script src="/assets/yw-lang.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <span>Temimah · Holy Texts Studio</span>
+  <span class="he">תְּמִימָה</span>
+  <span><span class="lang-toggle" role="group" aria-label="Language"><a href="niq_01_daniel_9_24.html" data-yw-lang="ko">KO</a><a href="niq_01_daniel_9_24_en.html" data-yw-lang="en">EN</a></span> &middot; <a href="https://yerimworks.com/#holy-texts">Yerim Works &uarr;</a></span>
+</div>
+
+<header class="hero">
+  <div class="eyebrow">Tiqqunei Niqqud · Re-reading the Vowel Points · 01</div>
+  <h1>When Was Gabriel&rsquo;s Pronunciation Forgotten?</h1>
+  <div class="he-verse">שבעים שבעים נחתך על עמך</div>
+  <div class="ref">Daniel 9:24–25 ·
+    <a href="https://www.sefaria.org/Daniel.9.24-27" target="_blank" rel="noopener">Read Daniel 9:24–27 on Sefaria ↗</a>
+  </div>
+  <div class="motto">
+    &ldquo;letter by letter, yod by stroke&rdquo; —
+    <span class="he">תּוֹרַת יְהוָה תְּמִימָה</span> · Psalm 19:8
+  </div>
+</header>
+
+<main>
+
+  <section id="intro">
+    <div class="sec-head">
+      <span class="num">01</span>
+      <h2>What this page proposes</h2>
+      <span class="he">שבעים שבעים</span>
+    </div>
+    <p class="lead">
+      The first two words of Daniel 9:24 are, in consonants, <span class="h">שבעים שבעים</span>: the same five letters written twice.
+      Tradition has read them as <strong>&ldquo;seventy weeks&rdquo;</strong>, and the reckoning of 490 years comes from that reading.
+      This page proposes reading the same letters as <strong>&ldquo;two weeks, and weeks&rdquo;</strong>.
+      On this reading Gabriel never spoke the number seventy.
+    </p>
+
+    <div class="verse-card">
+      <div class="label">Consonantal text (unpointed)</div>
+      <div class="he">שבעים שבעים נחתך על עמך ועל עיר קדשך</div>
+      <div class="keys">
+        <span class="lbl">Traditional reading</span> <span class="h">שָׁבֻעִים שִׁבְעִים</span> shavu&lsquo;im shiv&lsquo;im — seventy weeks<br />
+        <span class="lbl">Proposed reading</span> <span class="h">שְׁבֻעַיִם שָׁבֻעִים</span> shevu&lsquo;ayim shavu&lsquo;im — two weeks, and weeks
+      </div>
+    </div>
+
+    <div class="callout">
+      <div style="margin-bottom:.55rem"><strong>What kind of page this is</strong></div>
+      <p style="margin:0;color:var(--text-soft);font-size:.97rem;line-height:1.85">
+        ① This is a <strong>proposal</strong>. It sets out one reading that the consonantal text permits, and shows where that reading falls in history. We have written the objections ourselves, in section 07.
+        <br />② <strong>&lsquo;Tiqqunei Niqqud&rsquo;</strong> (<span class="h">תִּקּוּנֵי נִקּוּד</span>) is a name coined by Yerim Works.
+        Unlike the Tiqqunei Sopherim, for which rabbinic tradition hands down a list, no tradition bears this name.
+        <br />③ We do not claim that the Masoretes pointed the text wrongly. As section 05 shows, the reading &ldquo;seventy&rdquo; is more than a thousand years older than the Masoretes.
+        What this page asks is whether that reading was right from the beginning.
+        <br />④ The argument is made from within the Tanakh alone.
+      </p>
+    </div>
+  </section>
+
+  <section id="letters">
+    <div class="sec-head">
+      <span class="num">02</span>
+      <h2>The same letters, four readings</h2>
+      <span class="he">שבעים</span>
+    </div>
+    <p class="lead">
+      The vowel points were added later. Within the Tanakh the five consonants <span class="h">שבעים</span> are read in four ways.
+      The key is Leviticus 12:5.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Reading</th><th>Transliteration</th><th>Meaning</th><th>Where</th></tr></thead>
+        <tbody>
+          <tr><td class="he">שִׁבְעִים</td><td>shiv&lsquo;im</td><td>seventy (70)</td><td><a href="https://www.sefaria.org/Daniel.9.2" target="_blank" rel="noopener">Dan 9:2</a> &ldquo;seventy years&rdquo;</td></tr>
+          <tr><td class="he">שָׁבֻעִים</td><td>shavu&lsquo;im</td><td>weeks (plural of a unit of seven days)</td><td>Dan 9:24–26; 10:2–3. Six times, only in Daniel</td></tr>
+          <tr><td class="he"><b>שְׁבֻעַיִם</b></td><td><strong>shevu&lsquo;ayim</strong></td><td><strong>two weeks (dual, 14 days)</strong></td><td><a href="https://www.sefaria.org/Leviticus.12.5" target="_blank" rel="noopener">Lev 12:5</a> &ldquo;she shall be unclean two weeks&rdquo;</td></tr>
+          <tr><td class="he">שְׂבֵעִים</td><td>seve&lsquo;im</td><td>the sated</td><td>1 Sam 2:5 (a different root)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      Daniel writes the singular &lsquo;week&rsquo; with a vav, <span class="h">שבוע</span> (9:27), and writes the plural all six times without one, <span class="h">שבעים</span>.
+      In 9:24–26, therefore, seventy, weeks, and two weeks cannot be told apart by their letters.
+    </p>
+  </section>
+
+  <section id="reading">
+    <div class="sec-head">
+      <span class="num">03</span>
+      <h2>The proposed reading — two units, two multipliers</h2>
+      <span class="he">חִידָה</span>
+    </div>
+    <p class="lead">
+      Gabriel&rsquo;s words have the shape of a riddle. As with Samson&rsquo;s riddle (<a href="https://www.sefaria.org/Judges.14.14" target="_blank" rel="noopener">Judg 14:14, 18</a>),
+      a riddle rightly solved fits at both ends. Our proposal is this:
+      <strong>9:24 does not state a total; it declares two units, and 9:25 supplies the two numbers by which those units are multiplied.</strong>
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Position</th><th>Consonants</th><th>Masoretic reading</th><th>Proposed reading</th></tr></thead>
+        <tbody>
+          <tr><td>9:24, first</td><td class="he">שבעים</td><td>shavu&lsquo;im (weeks)</td><td><strong>shevu&lsquo;ayim (two weeks = 14)</strong></td></tr>
+          <tr><td>9:24, second</td><td class="he">שבעים</td><td>shiv&lsquo;im (70)</td><td><strong>shavu&lsquo;im (week = 7)</strong></td></tr>
+          <tr><td>9:25, first</td><td class="he">שבעים</td><td>shavu&lsquo;im</td><td><strong>shevu&lsquo;ayim</strong></td></tr>
+          <tr><td>9:25, second</td><td class="he">שבעה</td><td>shiv&lsquo;ah (7)</td><td class="muted">unchanged</td></tr>
+          <tr><td>9:25, &ldquo;sixty-two weeks&rdquo;</td><td class="he">ושבעים ששים ושנים</td><td>shavu&lsquo;im … 62</td><td class="muted">unchanged</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      The vowels change in three places across the two verses, and only one reading is new: the shevu&lsquo;ayim of Leviticus 12:5.
+      Pairing the two numbers of 9:25 (seven, sixty-two) with the units in the order 9:24 declares them (two weeks, week) gives the following.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th></th><th>First</th><th>Second</th><th>Sum</th></tr></thead>
+        <tbody>
+          <tr><td>Units of 9:24</td><td>two weeks = 14</td><td>week = 7</td><td></td></tr>
+          <tr><td>Numbers of 9:25</td><td>seven</td><td>sixty-two</td><td></td></tr>
+          <tr><td><strong>Product</strong></td><td><strong>14 × 7 = 98</strong></td><td><strong>7 × 62 = 434</strong></td><td><strong>532 = 76 × 7</strong></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      Counting a day as a year, that is 98 years and 434 years, 532 years in all. In weeks it is fourteen and sixty-two, seventy-six weeks in all.
+      On the traditional reading the first span is seven weeks, or 49 years.
+    </p>
+  </section>
+
+  <section id="chronology">
+    <div class="sec-head">
+      <span class="num">04</span>
+      <h2>Setting it against the dates</h2>
+      <span class="he">מִן מֹצָא דָבָר</span>
+    </div>
+    <p class="lead">
+      9:25 gives the starting point as &ldquo;the going forth of the word to restore and to build Jerusalem.&rdquo;
+      Isaiah says of Cyrus, &ldquo;saying of Jerusalem, &lsquo;She shall be built&rsquo;&rdquo; (<a href="https://www.sefaria.org/Isaiah.44.28" target="_blank" rel="noopener">Isa 44:28</a>),
+      and &ldquo;he shall build My city&rdquo; (<a href="https://www.sefaria.org/Isaiah.45.13" target="_blank" rel="noopener">Isa 45:13</a>).
+      We therefore take the starting point to be the decree of Cyrus, 538 BCE.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Reading</th><th>First span</th><th>Reaches</th><th>Around that time</th></tr></thead>
+        <tbody>
+          <tr><td>Traditional: seven weeks</td><td>49 years</td><td>489 BCE</td><td>Some twenty-six years after the Second Temple was completed (516/515 BCE). No rebuilding of the city is recorded</td></tr>
+          <tr><td><strong>Proposed: seven times two weeks</strong></td><td><strong>98 years</strong></td><td><strong>440 BCE</strong></td><td>Nehemiah&rsquo;s first term (from 445/444 BCE). The wall was finished in fifty-two days (<a href="https://www.sefaria.org/Nehemiah.6.15" target="_blank" rel="noopener">Neh 6:15</a>), and people were being settled (<a href="https://www.sefaria.org/Nehemiah.11.1" target="_blank" rel="noopener">Neh 11:1</a>) in a city where no houses had been built (<a href="https://www.sefaria.org/Nehemiah.7.4" target="_blank" rel="noopener">Neh 7:4</a>)</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      9:25 describes that span: &ldquo;it shall be built again, with square and moat, but in troubled times.&rdquo; That is the rebuilding the book of Nehemiah records.
+      If this reading is right, a reader around 440 BCE could have recognized that the 98 years were complete.
+    </p>
+    <p class="lead">
+      Adding the sixty-two weeks, 434 years, brings us to the 532nd year from 538 BCE, that is, <strong>6 BCE</strong>.
+      9:25–26 connects that time with an anointed one. Who he is, section 09 asks the reader.
+      What this page argues is the reading and the reckoning.
+    </p>
+    <div class="callout">
+      <p style="margin:0;color:var(--text-soft);font-size:.97rem;line-height:1.85">
+        <strong>The one week that remains.</strong> The &ldquo;one week&rdquo; of 9:27 (<span class="h">שָׁבוּעַ אֶחָד</span>) is not treated on this page.
+        We note only that seventy-six weeks and one week make seventy-seven.
+      </p>
+    </div>
+  </section>
+
+  <section id="forgotten">
+    <div class="sec-head">
+      <span class="num">05</span>
+      <h2>When was it forgotten? — a timeline of the witnesses</h2>
+      <span class="he">מָתַי נִשְׁכַּח</span>
+    </div>
+    <p class="lead">
+      The reading &ldquo;seventy weeks&rdquo; was not made by the Masoretes. It can be traced back to about the second century BCE.
+      Yet that oldest witness is the one that wavers.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Period</th><th>Witness</th><th>Reading</th></tr></thead>
+        <tbody>
+          <tr><td>10th century</td><td class="auth">Vowel points of the Masoretic Text</td><td>shavu&lsquo;im shiv&lsquo;im — seventy weeks</td></tr>
+          <tr><td>4th–5th century</td><td class="auth">Jerome&rsquo;s Vulgate</td><td>seventy weeks</td></tr>
+          <tr><td>2nd century</td><td class="auth">Theodotion</td><td>seventy weeks; reads 9:25 as &ldquo;seven weeks and sixty-two weeks&rdquo; together</td></tr>
+          <tr><td>1st century BCE</td><td class="auth">Dead Sea Scroll 11Q13 (Melchizedek)</td><td>ten jubilees, the framework of 490 years</td></tr>
+          <tr><td>about the 2nd century BCE</td><td class="auth"><a href="https://easternorthodoxbible.org/read/daniel-old-greek/9/" target="_blank" rel="noopener">Old Greek<span class="ext"> ↗</span></a></td>
+              <td>9:24 <span lang="grc">ἑβδομήκοντα ἑβδομάδες</span> &ldquo;seventy weeks&rdquo;<br />
+                  9:26 <span lang="grc">μετὰ ἑπτὰ καὶ ἑβδομήκοντα καὶ ἑξήκοντα δύο</span> &ldquo;after seven and seventy and sixty-two&rdquo;<br />
+                  9:25 has neither &ldquo;seven weeks&rdquo; nor &ldquo;sixty-two weeks&rdquo;</td></tr>
+          <tr><td>Earlier</td><td class="muted">No surviving evidence</td><td class="muted">This page&rsquo;s proposal: shevu&lsquo;ayim shavu&lsquo;im</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      The oldest translator rendered the same letters <span class="h">שבעים</span> as &ldquo;weeks&rdquo; in verse 24 and as &ldquo;seventy&rdquo; in verse 26.
+      The numbers of verse 25 are missing from their place and appear in verse 26. These are signs that the way to read the words was already uncertain.
+      No Dead Sea Scroll preserves the text of 9:24–27.
+    </p>
+    <p class="lead">
+      The answer that can honestly be given goes this far and no further. <strong>If there was an original pronunciation, it had been forgotten by the second century BCE at the latest.</strong>
+      Before that there is no evidence, and our reading is a proposal set in that empty place.
+    </p>
+  </section>
+
+  <section id="seventy">
+    <div class="sec-head">
+      <span class="num">06</span>
+      <h2>Need it be seventy?</h2>
+      <span class="he">שִׁבְעִים שָׁנָה</span>
+    </div>
+    <p class="lead">
+      The first question will be this. Daniel prayed after reading Jeremiah&rsquo;s &ldquo;seventy years&rdquo; (<a href="https://www.sefaria.org/Daniel.9.2" target="_blank" rel="noopener">9:2</a>).
+      Can Gabriel&rsquo;s answer be without a seventy?
+    </p>
+    <p class="lead">
+      In the text, the one who speaks of seventy is Daniel. He writes that he understood the number from the books.
+      Gabriel says he has come to tell something else: &ldquo;I have come to tell you, for you are greatly beloved&rdquo; (<a href="https://www.sefaria.org/Daniel.9.23" target="_blank" rel="noopener">9:23</a>).
+      It is not an explanation of the seventy years already past, but a revelation of what is to come. Nothing in the text requires the new revelation to repeat Jeremiah&rsquo;s number.
+    </p>
+    <p class="lead">
+      Gabriel set down letters that look as if they will say seventy-seven (<span class="h">שִׁבְעִים וְשִׁבְעָה</span>), and did not say it.
+      We take this to be part of the riddle: the answer lies where the same letters can be read as seventy, as weeks, and as two weeks. This is our interpretation, not something the text proves.
+    </p>
+  </section>
+
+  <section id="objections">
+    <div class="sec-head">
+      <span class="num">07</span>
+      <h2>Objections</h2>
+      <span class="he">קֻשְׁיוֹת</span>
+    </div>
+    <p class="lead">We set down the weak points of this reading ourselves. Refutation is welcome.</p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Objection</th><th>Our present answer</th></tr></thead>
+        <tbody>
+          <tr><td><strong>There is no other case of a dual multiplied by a number.</strong> The shevu&lsquo;ayim of Lev 12:5 stands alone, and we have found no &ldquo;seven times two weeks&rdquo; elsewhere in the Tanakh.</td>
+              <td>We concede this. It is the weakest link in the reading. We note only that placing the noun before the numeral, as in &ldquo;weeks seven&rdquo; in 9:25, is itself characteristic of Daniel.</td></tr>
+          <tr><td><strong>Nothing in the text marks 9:24 as a &lsquo;declaration of units&rsquo;.</strong></td>
+              <td>There is no marker. The ground is the result: the two words of 9:24 and the two numbers of 9:25 pair in order, and their sum is a multiple of a week (76 × 7).</td></tr>
+          <tr><td><strong>No particular event is recorded for 440 BCE.</strong> The wall was finished in 445/444 BCE, the 93rd or 94th year from the starting point.</td>
+              <td>True. The 98th year falls not at the completion of the wall but in the period afterward when the city was being filled (Neh 7:4; 11:1). No evidence fixes a single year.</td></tr>
+          <tr><td><strong>The decree of Cyrus concerns the Temple</strong> (<a href="https://www.sefaria.org/Ezra.1.2-3" target="_blank" rel="noopener">Ezra 1:2–3</a>).</td>
+              <td>The decree as given in Ezra speaks only of the Temple. It is Isaiah 44:28 and 45:13 that speak of the city. Taking Cyrus as the starting point is a view already found in existing scholarship.</td></tr>
+          <tr><td><strong>It departs from the Masoretic phrasing.</strong> The Masoretes place the main pause (atnach) after &ldquo;until an anointed prince, seven weeks.&rdquo;</td>
+              <td>Our reading places the rebuilding of the city in the first span and the anointed one at the end of the sixty-two weeks. It parts from the Masoretes in the phrasing as well as in the vowels.</td></tr>
+          <tr><td><strong>There is no evidence that an older reading was handed down orally.</strong></td>
+              <td>There is none. What section 05 shows is only that the oldest translator wavered. It is not evidence that the reading he had lost was &lsquo;two weeks&rsquo;.</td></tr>
+          <tr><td><strong>Is this not counted backward from the end point?</strong></td>
+              <td>The reading comes from the letters of Lev 12:5, and the starting point from Isaiah and Ezra. Anyone can redo the arithmetic. The suspicion is nonetheless fair, and the judgment belongs to the reader.</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section id="prior">
+    <div class="sec-head">
+      <span class="num">08</span>
+      <h2>Has anyone read it this way before?</h2>
+      <span class="he">קַדְמוֹנִים</span>
+    </div>
+    <p class="lead">
+      Not within what we searched on 20–21 December 2026. We state the scope and its limits as they are.
+    </p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Where we looked</th><th>Result</th></tr></thead>
+        <tbody>
+          <tr><td>Eight Jewish commentaries on Daniel 9 (Rashi, Ibn Ezra, Joseph ibn Yahya, Minchat Shai, Metzudat David, Metzudat Zion, Malbim, Chomat Anakh)</td>
+              <td>No reckoning of seventy-six or seventy-seven anywhere. <a href="https://www.sefaria.org/Rashi_on_Daniel.9.25" target="_blank" rel="noopener">Rashi</a> explains 9:25 as &ldquo;seven complete sabbatical cycles&rdquo;</td></tr>
+          <tr><td>Early Church writers (Tertullian, Africanus, Hippolytus and others)</td><td>They divide the weeks differently, but the total is always seventy</td></tr>
+          <tr><td>Old Greek 9:26–27</td><td>&ldquo;seven and seventy and sixty-two&rdquo;, explained as 139 years. Not a reading of two weeks</td></tr>
+          <tr><td>Web searches in English and Korean (including journal and commentator names)</td><td>Neither the shevu&lsquo;ayim reading, nor 98 years, nor 532 years, nor seventy-six weeks appeared</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="lead">
+      There are places we could not look: the full texts in subscription databases, the German and French literature, and the notes on 9:24–26 in the standard commentaries such as Montgomery and Collins.
+      If you know of a work that proposed this reading earlier, please tell us. Once confirmed, we will say so on this page.
+    </p>
+  </section>
+
+  <section id="question">
+    <div class="sec-head">
+      <span class="num">09</span>
+      <h2>The question that remains — we ask to be refuted</h2>
+      <span class="he">מִי הוּא</span>
+    </div>
+    <p class="lead">
+      Gabriel&rsquo;s words do not only count a span of time. They set a person at its end:
+      &ldquo;until an anointed prince&rdquo; (<span class="h">עַד מָשִׁיחַ נָגִיד</span>, 9:25),
+      and &ldquo;after the sixty-two weeks an anointed one shall be cut off, and shall have nothing&rdquo; (<span class="h">יִכָּרֵת מָשִׁיחַ וְאֵין לוֹ</span>, <a href="https://www.sefaria.org/Daniel.9.26" target="_blank" rel="noopener">9:26</a>).
+      After that the city and the sanctuary are destroyed.
+    </p>
+    <p class="lead">
+      How these letters are pronounced is therefore not only a matter of grammar.
+      <strong>When the anointed one comes, and when he is cut off, depends on that pronunciation.</strong>
+      Read &ldquo;seventy weeks&rdquo; and one timetable follows; read &ldquo;two weeks, and weeks&rdquo; and another follows.
+      The two cannot be separated.
+    </p>
+    <p class="lead">
+      On our reading he comes in the 532nd year from the decree of Cyrus, about 6 BCE.
+      The text says that he is cut off after that, and then the Second Temple falls. The Temple fell in 70 CE.
+      The exact year of his cutting off does not follow from this reading alone. The text says only &ldquo;after&rdquo;.
+    </p>
+    <div class="callout">
+      <p style="margin:0;color:var(--text-soft);font-size:.99rem;line-height:1.9">
+        <strong>One question, then, remains.</strong>
+        Who is the anointed one who came about 6 BCE and was cut off before the Second Temple fell?
+        <br />We do not press an answer. We ask only that, if this reading is wrong, you show where: in the letters, the grammar, the starting point, or the arithmetic.
+        Refutation is welcome without limit, and any sound refutation will be printed on this page as it stands.
+        <br /><a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a>
+      </p>
+    </div>
+  </section>
+
+</main>
+
+
+<footer>
+  <div class="inner">
+    <div>
+      <h4>Temimah <span class="brand-he">תְּמִימָה</span></h4>
+      <p style="margin:.2rem 0 1rem;color:#9aa0b2">
+        A Holy Texts studio of Yerim Works Inc., Software Division.<br />
+        Toward the whole text — letter by letter, yod by stroke.
+      </p>
+    </div>
+    <div>
+      <h4>Sources</h4>
+      <a href="https://www.sefaria.org/Daniel.9.24-27" target="_blank" rel="noopener">Sefaria — Daniel 9:24–27 ↗</a>
+      <a href="https://www.sefaria.org/Leviticus.12.5" target="_blank" rel="noopener">Sefaria — Leviticus 12:5 ↗</a>
+      <a href="https://easternorthodoxbible.org/read/daniel-old-greek/9/" target="_blank" rel="noopener">Old Greek Daniel 9 ↗</a>
+    </div>
+    <div>
+      <h4>Yerim Works</h4>
+      <a href="https://yerimworks.com/#holy-texts" target="_blank" rel="noopener">Holy Texts ↗</a>
+      <a href="https://yerimworks.com/software.html" target="_blank" rel="noopener">Software Division ↗</a>
+      <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a>
+    </div>
+  </div>
+  <div class="legal">
+    Hebrew and Aramaic source texts and citations are deep-linked to
+    <a href="https://www.sefaria.org" target="_blank" rel="noopener">Sefaria.org</a>.
+    Sefaria&rsquo;s texts follow their respective per-edition licenses (Public Domain / CC0 / CC-BY, etc.); this page does not re-host the source texts
+    but links to them. The Old Greek text is quoted from Swete's edition.
+    &copy; 2026 Yerim Works Inc. · Temimah. As to the commentary, translation, and editorial portions only.
+  </div>
+</footer>
+
+</body>
+</html>
