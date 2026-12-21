@@ -298,6 +298,10 @@ html[data-theme="light"] .hero .ref,html[data-theme="light"] .hero .motto{color:
 html[data-theme="light"] .callout{background:linear-gradient(180deg,#fbf3dc 0%,#f7eed3 100%)}
 html[data-theme="light"] tbody tr:nth-child(even){background:rgba(11,15,26,.035)}
 html[data-theme="light"] .idx-card.locked{background:rgba(11,15,26,.03)}
+.yw-note{margin:.2rem 0 1rem;max-width:46ch}
+.yw-note summary{cursor:pointer;color:var(--gold-soft);font-size:.82rem;letter-spacing:.04em}
+.yw-note p{margin:.7rem 0 0;color:#aeb4c4;font-size:.86rem;line-height:1.85}
+.hero .motto a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}
 </style>
 <script src="/assets/yw-lang.js"></script>
 <script>
@@ -326,7 +330,7 @@ document.addEventListener('DOMContentLoaded',paint)})();
     <a href="https://www.sefaria.org/Lamentations.3.20" target="_blank" rel="noopener">예레미야애가 3:20 원문 보기 ↗</a>
   </div>
   <div class="motto">
-    &ldquo;letter by letter, yod by stroke&rdquo;
+    <a href="#yod-note" onclick="document.getElementById('yod-note').open=true">&ldquo;letter by letter, yod by stroke&rdquo;</a>
   </div>
 </header>
 
@@ -744,6 +748,7 @@ document.addEventListener('DOMContentLoaded',paint)})();
         By Yerimworks Studio — Yerim Works Inc., Software Division.<br />
         Toward the whole text — letter by letter, yod by stroke.
       </p>
+      <details class="yw-note" id="yod-note"><summary>이 문구에 대하여</summary><p>예슈아께서는 율법의 일점일획도 없어지지 않으리라고 말씀하셨습니다(마태복음 5:18). 우리는 이 말씀을, 글자 하나도 가볍지 않다는 뜻으로 받습니다. 그런데 랍비 전승 스스로가 서기관들이 본문을 고쳐 적은 자리가 있다고 증언합니다. 그런 자리가 한 군데라도 있음을 확인한 이상 우리는 가만히 있을 수 없었습니다. 이 일은 우리가 옳다는 선언이 아니라, 글자 하나를 가볍게 여기지 않으려는 시도입니다. 십 년 뒤에는 오늘 우리가 낸 최선의 판단이 달라져 있을 수 있습니다. 그때에도 우리는 이 일을 계속하고 있을 것입니다.</p></details>
     </div>
     <div>
       <h4>Sources</h4>

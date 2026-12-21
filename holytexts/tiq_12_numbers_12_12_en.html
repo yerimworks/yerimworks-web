@@ -298,6 +298,10 @@ html[data-theme="light"] .hero .ref,html[data-theme="light"] .hero .motto{color:
 html[data-theme="light"] .callout{background:linear-gradient(180deg,#fbf3dc 0%,#f7eed3 100%)}
 html[data-theme="light"] tbody tr:nth-child(even){background:rgba(11,15,26,.035)}
 html[data-theme="light"] .idx-card.locked{background:rgba(11,15,26,.03)}
+.yw-note{margin:.2rem 0 1rem;max-width:46ch}
+.yw-note summary{cursor:pointer;color:var(--gold-soft);font-size:.82rem;letter-spacing:.04em}
+.yw-note p{margin:.7rem 0 0;color:#aeb4c4;font-size:.86rem;line-height:1.85}
+.hero .motto a{color:inherit;text-decoration:none;border-bottom:1px dotted currentColor}
 </style>
 <script src="/assets/yw-lang.js"></script>
 <script>
@@ -326,7 +330,7 @@ document.addEventListener('DOMContentLoaded',paint)})();
     <a href="https://www.sefaria.org/Numbers.12.12" target="_blank" rel="noopener">Read the original on Sefaria ↗</a>
   </div>
   <div class="motto">
-    &ldquo;letter by letter, yod by stroke&rdquo;
+    <a href="#yod-note" onclick="document.getElementById('yod-note').open=true">&ldquo;letter by letter, yod by stroke&rdquo;</a>
   </div>
 </header>
 
@@ -758,6 +762,7 @@ document.addEventListener('DOMContentLoaded',paint)})();
         By Yerimworks Studio — Yerim Works Inc., Software Division.<br />
         Toward the whole text — letter by letter, yod by stroke.
       </p>
+      <details class="yw-note" id="yod-note"><summary>About this phrase</summary><p>Yeshua said that not one yod or one stroke would pass from the Torah (Matthew 5:18). We take this to mean that no letter is a small thing. Yet rabbinic tradition itself testifies that there are places where the scribes altered the wording. Once we had confirmed that there is even one such place, we could not stand still. This work is not a declaration that we are right; it is an attempt not to treat a single letter lightly. Ten years from now our best judgment may have changed. We will still be at this work then.</p></details>
     </div>
     <div>
       <h4>Sources</h4>
