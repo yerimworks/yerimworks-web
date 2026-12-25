@@ -5,6 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>샬롬 타나크 · 사용 안내</title>
 <meta name="description" content="히브리어 성경(타나크) 원문을 읽고, 정통 세파르디 음성으로 듣고, 내 언어로 나란히 보는 앱 — 샬롬 타나크 사용 안내">
+<link rel="alternate" hreflang="ko" href="https://yerimworks.com/apps/ShalomTanach4/">
+<link rel="alternate" hreflang="en" href="https://yerimworks.com/apps/ShalomTanach4/index_en.html">
+<script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash);</script>
+<script src="/assets/yw-lang.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
 <style>
@@ -42,6 +46,9 @@
   .site-nav .logo em{color:#3b82f6;font-style:normal;}
   .site-nav .back{color:var(--muted);text-decoration:none;font-size:0.82rem;font-weight:600;transition:color .2s;}
   .site-nav .back:hover{color:var(--ink);}
+  .lang-toggle{display:inline-flex;gap:4px;margin-left:14px;}
+  .lang-toggle a{padding:3px 8px;border:1px solid rgba(255,255,255,.18);border-radius:6px;font-size:.7rem;font-weight:700;color:var(--muted);text-decoration:none;}
+  .lang-toggle a[aria-current="true"]{background:#3b82f6;color:#fff;border-color:#3b82f6;}
   @media (max-width:640px){.site-nav{padding:14px 20px;}}
 
   /* ── Hero ─────────────────────────────── */
@@ -186,11 +193,11 @@
 
 <nav class="site-nav">
   <a class="logo" href="../../index.html">Yerim<em>Works</em> Inc.</a>
-  <a class="back" href="../../index.html">← 홈으로</a>
+  <span><a class="back" href="../../index.html">← 홈으로</a><span class="lang-toggle" role="group" aria-label="Language"><a href="?lang=ko" data-yw-lang="ko">KO</a><a href="?lang=en" data-yw-lang="en">EN</a></span></span>
 </nav>
 
 <header class="hero">
-  <img class="app-icon" src="icon.png" alt="샴롬 타나크 앱 아이콘" width="96" height="96">
+  <img class="app-icon" src="icon.png" alt="샬롬 타나크 앱 아이콘" width="96" height="96">
   <div class="heb">שָׁלוֹם תַּנַ״ךְ</div>
   <h1>샬롬 타나크</h1>
   <p>히브리어 성경(타나크) <b>원문</b>을 읽고, 정통 <b>세파르디 음성</b>으로 듣고,<br>내 언어로 <b>나란히</b> 보는 성경 앱입니다.</p>
@@ -407,7 +414,7 @@
   <div style="background:linear-gradient(135deg,rgba(59,130,246,0.12),rgba(59,130,246,0.03));border:1px solid rgba(59,130,246,0.3);border-radius:20px;padding:38px 30px;text-align:center;">
     <div style="font-size:13px;font-weight:700;letter-spacing:2px;color:#3b82f6;text-transform:uppercase;margin-bottom:8px;">Yerim Works 소프트웨어 사업부</div>
     <h2 style="font-size:clamp(20px,4vw,28px);font-weight:800;margin-bottom:10px;">이 앱의 완성도가 마음에 드셨나요?</h2>
-    <p style="color:var(--muted);font-size:15px;max-width:540px;margin:0 auto 24px;line-height:1.8;">샴롬 타나크는 기획부터 디자인, 개발, AI 음성, 운영까지 예림웍스가 직접 만들었습니다.<br>여러분의 앱도 이런 완성도로 만들어 드립니다.</p>
+    <p style="color:var(--muted);font-size:15px;max-width:540px;margin:0 auto 24px;line-height:1.8;">샬롬 타나크는 기획부터 디자인, 개발, AI 음성, 운영까지 예림웍스가 직접 만들었습니다.<br>여러분의 앱도 이런 완성도로 만들어 드립니다.</p>
     <a href="../../products.html" style="display:inline-block;padding:13px 28px;background:#3b82f6;color:#fff;border-radius:10px;text-decoration:none;font-size:15px;font-weight:700;box-shadow:0 4px 20px rgba(59,130,246,0.4);">개발 의뢰하기 →</a>
     <div style="margin-top:14px;"><a href="../../apps.html" style="color:var(--muted);font-size:13.5px;text-decoration:none;">예림웍스의 다른 앱 보기 →</a></div>
   </div>
@@ -417,6 +424,7 @@
   <div class="heb">שָׁלוֹם</div>
   <div>샬롬 타나크 · Shalom Tanach</div>
   <div style="margin-top:8px;"><a href="https://yerimworks.com">yerimworks.com</a></div>
+  <div style="margin-top:8px;">문의 · 오류 제보: <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a></div>
   <div class="small">© 2026 예림웍스 주식회사 (Yerim Works Inc.) · Seoul, Korea</div>
 </footer>
 

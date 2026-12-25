@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shalom Tanach · User Guide</title>
+<meta name="description" content="Read the Hebrew Bible (Tanakh), hear it in the Sephardic tradition, and see it beside your own language — Shalom Tanach user guide">
+<link rel="alternate" hreflang="ko" href="https://yerimworks.com/apps/ShalomTanach4/">
+<link rel="alternate" hreflang="en" href="https://yerimworks.com/apps/ShalomTanach4/index_en.html">
+<script>if(/\/index\.html$/.test(location.pathname))history.replaceState(null,"",location.pathname.replace(/index\.html$/,"")+location.search+location.hash);</script>
+<script src="/assets/yw-lang.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0d0d18;
+    --navy2:#111120;
+    --gold:#d4a830;
+    --gold-soft:#e6c869;
+    --ink:#f0f0f8;
+    --paper:#07070d;
+    --paper2:#111120;
+    --line:rgba(212,168,48,.22);
+    --muted:#9a9ab8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html{scroll-behavior:smooth;}
+  body{
+    font-family:'Inter',-apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo","Malgun Gothic","Noto Sans KR",sans-serif;
+    color:var(--ink);
+    background:var(--paper);
+    line-height:1.75;
+    -webkit-font-smoothing:antialiased;
+  }
+  a{color:inherit;}
+
+  /* ── Nav ──────────────────────────────── */
+  .site-nav{
+    position:fixed;top:0;left:0;right:0;z-index:100;
+    display:flex;align-items:center;justify-content:space-between;
+    padding:16px 48px;
+    background:rgba(7,7,13,0.85);backdrop-filter:blur(16px);
+    border-bottom:1px solid rgba(255,255,255,0.07);
+  }
+  .site-nav .logo{font-size:1rem;font-weight:800;letter-spacing:0.04em;color:var(--ink);text-decoration:none;}
+  .site-nav .logo em{color:#3b82f6;font-style:normal;}
+  .site-nav .back{color:var(--muted);text-decoration:none;font-size:0.82rem;font-weight:600;transition:color .2s;}
+  .site-nav .back:hover{color:var(--ink);}
+  .lang-toggle{display:inline-flex;gap:4px;margin-left:14px;}
+  .lang-toggle a{padding:3px 8px;border:1px solid rgba(255,255,255,.18);border-radius:6px;font-size:.7rem;font-weight:700;color:var(--muted);text-decoration:none;}
+  .lang-toggle a[aria-current="true"]{background:#3b82f6;color:#fff;border-color:#3b82f6;}
+  @media (max-width:640px){.site-nav{padding:14px 20px;}}
+
+  /* ── Hero ─────────────────────────────── */
+  .hero{
+    background:radial-gradient(120% 120% at 50% 0%,rgba(212,168,48,0.10) 0%,var(--paper) 70%);
+    color:#fff;
+    text-align:center;
+    padding:120px 22px 56px;
+    border-bottom:1px solid var(--line);
+  }
+  .hero .app-icon{
+    width:96px;height:96px;
+    border-radius:24px;
+    border:1px solid rgba(212,168,48,0.45);
+    box-shadow:0 0 0 6px rgba(212,168,48,0.08),0 12px 36px rgba(0,0,0,0.55);
+    display:block;margin:0 auto;
+  }
+  .hero h1{
+    font-size:clamp(28px,6vw,44px);
+    letter-spacing:.5px;
+    margin:12px 0 6px;
+    font-weight:800;
+  }
+  .hero .heb{
+    font-family:"Times New Roman",serif;
+    direction:rtl;
+    font-size:clamp(22px,5vw,30px);
+    color:var(--gold-soft);
+    margin:20px 0 14px;
+  }
+  .hero p{
+    max-width:640px;margin:0 auto;
+    color:rgba(255,255,255,.82);
+    font-size:clamp(15px,2.4vw,18px);
+  }
+  .hero .tag{
+    display:inline-block;margin-top:22px;padding:7px 16px;
+    border:1px solid var(--gold);border-radius:30px;
+    color:var(--gold-soft);font-size:13px;letter-spacing:.4px;
+  }
+
+  /* ── Layout ───────────────────────────── */
+  .wrap{max-width:860px;margin:0 auto;padding:0 20px;}
+  section{padding:46px 0 6px;}
+  .kicker{
+    color:var(--gold);font-weight:700;font-size:13px;
+    letter-spacing:2px;text-transform:uppercase;margin-bottom:6px;
+  }
+  h2{
+    font-size:clamp(22px,4vw,30px);
+    color:var(--ink);margin-bottom:8px;font-weight:800;
+  }
+  .lead{color:var(--muted);font-size:16px;margin-bottom:22px;max-width:620px;}
+
+  /* ── Cards ────────────────────────────── */
+  .cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;}
+  .card{
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:16px;padding:22px 20px;
+    box-shadow:0 2px 14px rgba(0,0,0,.35);
+  }
+  .card .ic{font-size:26px;display:block;margin-bottom:10px;}
+  .card h3{font-size:17px;margin-bottom:6px;color:var(--ink);}
+  .card p{font-size:14.5px;color:var(--muted);line-height:1.68;}
+
+  /* ── Numbered steps ───────────────────── */
+  .steps{counter-reset:step;display:grid;gap:14px;}
+  .step{
+    display:flex;gap:16px;align-items:flex-start;
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:14px;padding:18px 20px;
+  }
+  .step::before{
+    counter-increment:step;content:counter(step);
+    flex:0 0 34px;height:34px;border-radius:50%;
+    background:var(--navy);color:var(--gold);
+    border:1px solid var(--line);
+    display:flex;align-items:center;justify-content:center;
+    font-weight:800;font-size:15px;
+  }
+  .step h3{font-size:16px;margin-bottom:3px;}
+  .step p{font-size:14.5px;color:var(--muted);}
+
+  /* ── Voice pills ──────────────────────── */
+  .voice-row{display:grid;gap:12px;}
+  .voice{
+    background:var(--navy2);border:1px solid var(--line);border-radius:14px;
+    padding:16px 18px;display:flex;gap:14px;align-items:flex-start;
+  }
+  .voice .badge{
+    flex:0 0 auto;font-size:12px;font-weight:700;
+    background:var(--navy);color:var(--gold);
+    border:1px solid var(--line);
+    padding:5px 11px;border-radius:20px;white-space:nowrap;
+  }
+  .voice h3{font-size:16px;margin-bottom:3px;}
+  .voice p{font-size:14px;color:var(--muted);}
+
+  /* ── Language chips ───────────────────── */
+  .chips{display:flex;flex-wrap:wrap;gap:9px;margin-top:4px;}
+  .chip{
+    background:var(--paper2);border:1px solid var(--line);
+    border-radius:22px;padding:8px 15px;font-size:14px;font-weight:600;
+  }
+  .chip small{color:var(--muted);font-weight:400;}
+
+  /* ── Callout ──────────────────────────── */
+  .note{
+    background:linear-gradient(180deg,var(--navy2),var(--navy));
+    border-left:4px solid var(--gold);
+    border-radius:10px;padding:16px 18px;margin:18px 0;
+    font-size:14.5px;color:var(--ink);
+  }
+  .note b{color:var(--ink);}
+
+  /* ── FAQ ──────────────────────────────── */
+  details{
+    background:var(--navy2);border:1px solid var(--line);
+    border-radius:12px;padding:4px 18px;margin-bottom:10px;
+  }
+  summary{
+    cursor:pointer;padding:14px 0;font-weight:700;font-size:15.5px;
+    list-style:none;display:flex;justify-content:space-between;align-items:center;
+  }
+  summary::-webkit-details-marker{display:none;}
+  summary::after{content:"+";color:var(--gold);font-size:22px;font-weight:400;}
+  details[open] summary::after{content:"–";}
+  details p{padding:0 0 16px;color:var(--muted);font-size:14.5px;}
+
+  /* ── Footer ───────────────────────────── */
+  footer{
+    background:var(--navy);color:rgba(255,255,255,.7);
+    text-align:center;padding:40px 20px;margin-top:50px;
+    border-top:1px solid var(--line);
+  }
+  footer .heb{font-family:"Times New Roman",serif;direction:rtl;color:var(--gold-soft);font-size:22px;margin-bottom:8px;}
+  footer a{color:var(--gold-soft);text-decoration:none;}
+  footer .small{font-size:12.5px;color:rgba(255,255,255,.45);margin-top:14px;}
+</style>
+</head>
+<body>
+
+<nav class="site-nav">
+  <a class="logo" href="../../index.html">Yerim<em>Works</em> Inc.</a>
+  <span><a class="back" href="../../index.html">← Home</a><span class="lang-toggle" role="group" aria-label="Language"><a href="?lang=ko" data-yw-lang="ko">KO</a><a href="?lang=en" data-yw-lang="en">EN</a></span></span>
+</nav>
+
+<header class="hero">
+  <img class="app-icon" src="icon.png" alt="Shalom Tanach app icon" width="96" height="96">
+  <div class="heb">שָׁלוֹם תַּנַ״ךְ</div>
+  <h1>Shalom Tanach</h1>
+  <p>Read the Hebrew Bible (Tanakh) in the <b>original</b>, hear it in the <b>Sephardic tradition</b>,<br>and see it <b>side by side</b> with your own language.</p>
+  <span class="tag">New here? This guide is all you need</span>
+</header>
+
+<main class="wrap">
+
+  <!-- About this app -->
+  <section>
+    <div class="kicker">About this app</div>
+    <h2>The ancient Hebrew Bible, for you today</h2>
+    <p class="lead">The whole Tanakh, from Genesis to Chronicles. You need not know Hebrew — see the original, hear it pronounced, and check the meaning in the language you know.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">📖</span>
+        <h3>The Tanakh in Hebrew</h3>
+        <p>The Masoretic text, verse by verse. Tap a word for its meaning and grammar.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🎙️</span>
+        <h3>Read aloud in the tradition</h3>
+        <p>Hear the Bible in the Sephardic pronunciation, by a recorded reader or an AI voice.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🌍</span>
+        <h3>Beside your language</h3>
+        <p>Seven languages can be shown and read verse by verse alongside the Hebrew.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 시작하기 -->
+  <section>
+    <div class="kicker">Start in three minutes</div>
+    <h2>How to use it</h2>
+    <p class="lead">Read and listen right away, with nothing to set up.</p>
+    <div class="steps">
+      <div class="step">
+        <div>
+          <h3>Choose a book, chapter and verse</h3>
+          <p>Pick a book and chapter from the list and the Hebrew text appears. The arrows take you to the previous or next chapter.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Tap a verse to listen</h3>
+          <p>Tap any verse and reading starts from there. The verse being read is highlighted, and at the end of a chapter the next one follows by itself.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Curious about a word?</h3>
+          <p>Tap a Hebrew word to open its dictionary meaning and grammar (part of speech and form). Especially useful if you are learning Hebrew.</p>
+        </div>
+      </div>
+      <div class="step">
+        <div>
+          <h3>Make it yours in Settings</h3>
+          <p>Combine fonts, colours, speed, voices and languages freely — and read the Tanakh in a way that is yours alone.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 히브리어 음성 -->
+  <section>
+    <div class="kicker">Hebrew voices (Heb Voices)</div>
+    <h2>Three ways to listen</h2>
+    <p class="lead">Settings → <b>Heb Voices</b>  tab: choose the voice you want. Tap a voice to hear a sample.</p>
+    <div class="voice-row">
+      <div class="voice">
+        <span class="badge">Recordings</span>
+        <div>
+          <h3>Recorded reading (Sephardic)</h3>
+          <p>A human reading in the Sephardic pronunciation — the most natural, and played in step with each verse. <small>(Some Aramaic passages in Daniel and Ezra have no recording.)</small></p>
+        </div>
+      </div>
+      <div class="voice">
+        <span class="badge">Sephardic&nbsp;TTS</span>
+        <div>
+          <h3>Built-in AI voice</h3>
+          <p>An AI voice built into the app. It works without the internet and reads any passage at once.</p>
+        </div>
+      </div>
+      <div class="voice">
+        <span class="badge">System&nbsp;TTS</span>
+        <div>
+          <h3>Your device's Hebrew voice</h3>
+          <p>Uses the Hebrew voice installed on your phone. <small>Synthetic voices sometimes misread Biblical Hebrew.</small></p>
+        </div>
+      </div>
+    </div>
+    <div class="note">💡 <b>Speed</b> — Use the control under each voice to change the reading speed — slow enough to follow along, or fast enough to read through.</div>
+  </section>
+
+  <!-- 제2언어 -->
+  <section>
+    <div class="kicker">Second language (2nd Lang)</div>
+    <h2>Read and listen side by side in your language</h2>
+    <p class="lead">Settings → <b>2nd Lang</b> tab: choose a language and the translation appears under the Hebrew. When reading aloud, the two alternate verse by verse.</p>
+    <div class="chips">
+      <span class="chip">🇰🇷 Korean</span>
+      <span class="chip">🇬🇧 English</span>
+      <span class="chip">🇷🇺 Русский <small>Russian</small></span>
+      <span class="chip">🇸🇦 العربية <small>Arabic</small></span>
+      <span class="chip">🇪🇹 አማርኛ <small>Amharic</small></span>
+      <span class="chip">🇫🇷 Français <small>French</small></span>
+      <span class="chip">✡ יידיש <small>Yiddish</small></span>
+    </div>
+    <div class="cards" style="margin-top:22px;">
+      <div class="card">
+        <span class="ic">🔊</span>
+        <h3>Hear the translation too</h3>
+        <p><b>Read 2nd language aloud</b> on reads the translation aloud after the Hebrew. Off reads the Hebrew only.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🔀</span>
+        <h3>Choose the order</h3>
+        <p><b>Hebrew first</b> on reads Hebrew then translation; off reads translation then Hebrew.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🎚️</span>
+        <h3>Translation voice and speed</h3>
+        <p>Choose a voice and speed for each language. Listen to a sample and pick the voice you like.</p>
+      </div>
+    </div>
+    <div class="note">✦ <b>Yiddish</b> uses Hebrew letters but is pronounced quite differently, so for now it is shown on screen only and is not read aloud. With Yiddish selected, only the Hebrew is read.</div>
+  </section>
+
+  <!-- 꾸미기 -->
+  <section>
+    <div class="kicker">Fonts · Theme</div>
+    <h2>A screen that suits your eyes</h2>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">🔠</span>
+        <h3>Text size and typeface</h3>
+        <p><b>Fonts</b>  tab: make the Hebrew larger or smaller and switch between sans-serif and serif.</p>
+      </div>
+      <div class="card">
+        <span class="ic">💎</span>
+        <h3>Colours of the Hoshen stones</h3>
+        <p><b>Theme</b>  tab: choose a colour theme inspired by the twelve stones of the High Priest's breastplate.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🔎</span>
+        <h3>Word search</h3>
+        <p>Search for a word, jump straight to the verse, and see the word highlighted.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 후원 -->
+  <section>
+    <div class="kicker">Support</div>
+    <h2>Help build this project</h2>
+    <p class="lead">Reading, search and translations are <b>all free</b>. Training the voice and adding languages costs GPU time and servers every day.</p>
+    <div class="cards">
+      <div class="card">
+        <span class="ic">🖥️</span>
+        <h3>Servers · streaming</h3>
+        <p>We run servers so the Tanakh can be heard quickly and reliably anywhere.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🧠</span>
+        <h3>Training the AI voice</h3>
+        <p>We train deep-learning models on GPUs for more natural Hebrew.</p>
+      </div>
+      <div class="card">
+        <span class="ic">🏛️</span>
+        <h3>Hall of Fame</h3>
+        <p>Supporters are recorded by name (or anonymously, if you prefer), so the readers you helped can know of it.</p>
+      </div>
+    </div>
+    <div class="note">"וְשִׁנַּנְתָּם לְבָנֶיךָ" — <b>"You shall teach them diligently to your children"</b> (Deuteronomy 6:7). Support goes to developing and running this Bible project.</div>
+  </section>
+
+  <!-- FAQ -->
+  <section>
+    <div class="kicker">Frequently asked questions</div>
+    <h2>Questions</h2>
+
+    <details>
+      <summary>Can I use it without knowing any Hebrew?</summary>
+      <p>Yes. Set the second language to your own and you see and hear the Hebrew and the translation together. You can also tap words for their meaning, which helps beginners.</p>
+    </details>
+
+    <details>
+      <summary>Can I listen without the internet?</summary>
+      <p>Yes. The built-in AI voice (Sephardic TTS) works offline. The recorded reading is streamed, and can be downloaded for offline listening.</p>
+    </details>
+
+    <details>
+      <summary>Reading stops, or the translation is not read aloud.</summary>
+      <p>If the translation voice does not respond, the app switches to Hebrew only and shows a short notice. Press play again a little later and it will try the translation voice again. If you are told there is no Hebrew voice, install Hebrew voice data in your phone's settings.</p>
+    </details>
+
+    <details>
+      <summary>I want to change the order of the translation.</summary>
+      <p>Settings → 2nd Lang tab <b>Hebrew first</b> on or off. On: Hebrew, then translation. Off: translation, then Hebrew.</p>
+    </details>
+
+    <details>
+      <summary>Is everything paid?</summary>
+      <p>No. Reading, search, translations and the built-in voice are free. Only the recorded reading and donations are optional.</p>
+    </details>
+  </section>
+
+</main>
+
+<!-- 개발 의뢰 CTA -->
+<section style="max-width:860px;margin:40px auto 0;padding:0 20px;">
+  <div style="background:linear-gradient(135deg,rgba(59,130,246,0.12),rgba(59,130,246,0.03));border:1px solid rgba(59,130,246,0.3);border-radius:20px;padding:38px 30px;text-align:center;">
+    <div style="font-size:13px;font-weight:700;letter-spacing:2px;color:#3b82f6;text-transform:uppercase;margin-bottom:8px;">Yerim Works Software</div>
+    <h2 style="font-size:clamp(20px,4vw,28px);font-weight:800;margin-bottom:10px;">Do you like how this app is made?</h2>
+    <p style="color:var(--muted);font-size:15px;max-width:540px;margin:0 auto 24px;line-height:1.8;">Shalom Tanach was made by Yerim Works from start to finish — planning, design, development, AI voice and operation.<br>We can build yours to the same standard.</p>
+    <a href="../../products.html" style="display:inline-block;padding:13px 28px;background:#3b82f6;color:#fff;border-radius:10px;text-decoration:none;font-size:15px;font-weight:700;box-shadow:0 4px 20px rgba(59,130,246,0.4);">Commission an app →</a>
+    <div style="margin-top:14px;"><a href="../../apps.html" style="color:var(--muted);font-size:13.5px;text-decoration:none;">See other Yerim Works apps →</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="heb">שָׁלוֹם</div>
+  <div>Shalom Tanach</div>
+  <div style="margin-top:8px;"><a href="https://yerimworks.com">yerimworks.com</a></div>
+  <div style="margin-top:8px;">Support · report a problem: <a href="mailto:teamsoft@yerimworks.com">teamsoft@yerimworks.com</a></div>
+  <div class="small">© 2026 Yerim Works Inc. · Seoul, Korea</div>
+</footer>
+
+</body>
+</html>
